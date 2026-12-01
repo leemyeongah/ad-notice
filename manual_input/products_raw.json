@@ -80,6 +80,19 @@
     "link": "https://drive.google.com/file/d/1yco7KJQRxRcsWs1QEpFnhwxYsv8XXPjE/view?usp=drivesdk"
   },
   {
+    "platform": "CJ메조미디어",
+    "category": "기타, DSP",
+    "summary": "통합 네트워크형 DSP 타겟픽과 유동인구 데이터 기반의 옥외광고(DOOH) 플래닝",
+    "description": "통합 네트워크형 DSP 타겟픽과 유동인구 데이터 기반의 옥외광고(DOOH) 플래닝",
+    "features": [
+      "자료: CJ 매조미디어 옥외광고 소개서",
+      "사내 자료명: https://nest.wisebirds.com/app/board/103/post/8542",
+      "최근 업데이트 기준: 26.11",
+      "비고: 국내 최초 통합 네트워크형 DSP 배너·비디오·CTV·메시지까지 풀퍼널 운영"
+    ],
+    "link": ""
+  },
+  {
     "platform": "Chat GPT",
     "category": "",
     "summary": "",
@@ -471,6 +484,18 @@
     "link": "https://drive.google.com/file/d/1b0RETWtIyUMnAR7Zchb9oeOVvb46F0GO/view?usp=drivesdk"
   },
   {
+    "platform": "배달의 민족",
+    "category": "DA",
+    "summary": "배달·퀵커머스 앱으로, 주문 직전의 구매 의도가 높은 유저에게 브랜드를 노출",
+    "description": "배달·퀵커머스 앱으로, 주문 직전의 구매 의도가 높은 유저에게 브랜드를 노출",
+    "features": [
+      "자료: 배달의민족_광고소개서_2026.11)",
+      "사내 자료명: https://nest.wisebirds.com/app/board/103/post/8597",
+      "최근 업데이트 기준: 26.11"
+    ],
+    "link": ""
+  },
+  {
     "platform": "번개장터",
     "category": "C2C 리테일 미디어",
     "summary": "리커머스 플랫폼",
@@ -576,6 +601,18 @@
       "자료: 아파트너 광고상품소개서_Q3",
       "최근 업데이트 기준: 26.11",
       "비고: 4,300단지, 360만 세대가\n함께하는 아파트 커뮤니티"
+    ],
+    "link": ""
+  },
+  {
+    "platform": "에브리타임",
+    "category": "DA",
+    "summary": "대학생 학교별 커뮤니티",
+    "description": "대학생 학교별 커뮤니티",
+    "features": [
+      "자료: 에브리타임_광고상품소개서_26.07",
+      "최근 업데이트 기준: 26.11",
+      "비고: 누적 가입자수 784만\n20대 비중 77%"
     ],
     "link": ""
   },
