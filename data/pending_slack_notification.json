@@ -73,5 +73,55 @@
     "is_new": false,
     "url": "https://tossads.toss.im/notice/26164",
     "platform": "토스애즈"
+  },
+  {
+    "id": 101131,
+    "title": "[상품] 동영상 네이티브 4:5 비율 소재 추가 지원 안내",
+    "category": "상품/서비스",
+    "date": "2026-11-30",
+    "is_pinned": false,
+    "is_new": true,
+    "url": "https://lounge-board.kakao.com/bulletin/list?serviceType=KAKAOMOMENT",
+    "platform": "카카오모먼트"
+  },
+  {
+    "id": 101130,
+    "title": "[상품] 디스플레이 광고 > 프로필 URL 채널 연동 기능 변경 안내 (12/2)",
+    "category": "상품/서비스",
+    "date": "2026-11-30",
+    "is_pinned": false,
+    "is_new": true,
+    "url": "https://lounge-board.kakao.com/bulletin/list?serviceType=KAKAOMOMENT",
+    "platform": "카카오모먼트"
+  },
+  {
+    "id": 101129,
+    "title": "[상품] 상품 카탈로그>URL 설정에 따른 카카오쇼핑 지면 노출 안내 (12/2)",
+    "category": "상품/서비스",
+    "date": "2026-11-26",
+    "is_pinned": false,
+    "is_new": true,
+    "url": "https://lounge-board.kakao.com/bulletin/list?serviceType=KAKAOMOMENT",
+    "platform": "카카오모먼트"
+  },
+  {
+    "id": 101119,
+    "title": "[상품] 카카오톡 > 숏폼 광고 노출 위치 변경 안내 (11/23 예정)",
+    "category": "상품/서비스",
+    "date": "2026-11-20",
+    "is_pinned": false,
+    "is_new": true,
+    "url": "https://lounge-board.kakao.com/bulletin/list?serviceType=KAKAOMOMENT",
+    "platform": "카카오모먼트"
+  },
+  {
+    "id": 101116,
+    "title": "[상품] 카카오 비즈보드 오픈채팅 CPT 상품 정식 출시 안내",
+    "category": "상품/서비스",
+    "date": "2026-11-19",
+    "is_pinned": false,
+    "is_new": true,
+    "url": "https://lounge-board.kakao.com/bulletin/list?serviceType=KAKAOMOMENT",
+    "platform": "카카오모먼트"
   }
 ]
