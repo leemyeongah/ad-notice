@@ -165,7 +165,8 @@ def run():
             prev = json.loads(PRODUCTS_PATH.read_text(encoding="utf-8"))
         except json.JSONDecodeError:
             pass
-    prev_by_name = {p["platform"]: p for p in prev.get("products", [])}
+    prev_entries = prev.get("products", [])
+    prev_by_name = {p["platform"]: p for p in prev_entries}
 
     # CSV로 게시하면 셀에 파일명으로 걸려있는 구글 드라이브 하이퍼링크는 못 가져온다
     # (CSV엔 서식이 안 남음). 그래서 텍스트로 된 URL이 없으면, 이전에 수동으로 복구해둔
@@ -193,7 +194,13 @@ def run():
             {"category": p["category"], "summary": p["summary"], "features": p["features"], "link": p["link"]},
             ensure_ascii=False, sort_keys=True,
         )
-        prev_entry = prev_by_name.get(p["platform"])
+        # 시트에 같은 매체명이 두 줄 이상 있으면(예: 마미톡, 챌린저스) 이름만으로 짝을 지으면
+        # 엉뚱한 줄과 비교돼서 매주 "변경됨"으로 잘못 잡힌다. 같은 이름 중 내용이 똑같은 이전 항목이
+        # 있으면 그걸 우선 짝으로 쓴다.
+        prev_entry = next(
+            (e for e in prev_entries if e["platform"] == p["platform"] and e.get("_signature") == signature),
+            prev_by_name.get(p["platform"]),
+        )
         if is_bootstrap_run:
             p["last_changed_at"] = ""
         elif prev_entry is None or prev_entry.get("_signature") != signature:

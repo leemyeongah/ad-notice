@@ -91,9 +91,14 @@ def run():
         pending += [n for n in newly_added if (n["platform"], n["id"]) not in pending_ids]
         save_json(PENDING_SLACK_PATH, pending)
 
-    # 기존 notices.json에서 다른 플랫폼 데이터는 유지하고, 카카오모먼트만 이번 걸로 교체
+    # 기존 notices.json에서 다른 플랫폼 데이터는 유지하고, 카카오모먼트는 이번에 붙여넣은 것으로 갱신하되
+    # 붙여넣은 목록(보통 첫 페이지 10~20건)에 없는 예전 카카오 공지는 지우지 않고 그대로 남긴다.
+    # (예전엔 통째로 교체해서, 첫 페이지만 붙여넣으면 과거 공지가 대시보드에서 사라졌음)
     other_platform_notices = [n for n in existing.get("notices", []) if n.get("platform") != PLATFORM_NAME]
-    all_notices = other_platform_notices + kakao_notices
+    pasted_ids = {n["id"] for n in kakao_notices}
+    kept_old_kakao = [n for n in existing.get("notices", [])
+                      if n.get("platform") == PLATFORM_NAME and n.get("id") not in pasted_ids]
+    all_notices = other_platform_notices + kakao_notices + kept_old_kakao
     all_notices.sort(key=lambda n: n["date"], reverse=True)
 
     output = {
