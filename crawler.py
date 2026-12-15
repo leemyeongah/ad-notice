@@ -83,6 +83,8 @@ KAKAO_SLACK_TAGS = ("[플랫폼]", "[상품]")
 def _slack_allowed(n):
     if n.get("platform") in SLACK_EXCLUDED_PLATFORMS:
         return False
+    if any(p.search(n.get("title") or "") for p in SLACK_EXCLUDED_TITLE_PATTERNS):
+        return False
     if n.get("platform") == "카카오모먼트":
         return (n.get("title") or "").lstrip().startswith(KAKAO_SLACK_TAGS)
     return True
@@ -128,8 +130,10 @@ NEW_WINDOW_DAYS = 5
 # "rss" (표준 RSS 피드) / "nasmedia" (나스미디어 블로그 post-item 목록)
 # 메타(Facebook)는 자동 요청을 막아서(400 에러) 여기 넣지 않음 -> merge_meta.py로 반자동 처리
 SOURCES = [
-    {"platform": "네이버 GFA", "type": "gfa_json", "excerpt_top_n": 20,
-     "url": "https://ads.naver.com/notice?categoryId=148&page=1"},
+    # 네이버 광고 공지는 카테고리별로 나뉘어 있어서(첫 페이지에 ~10건씩) 카테고리마다 따로 받아 id로 합친다.
+    # 148=디스플레이(GFA) / 226=공통 / 147=검색광고 / 270=보장형 디스플레이 / 271=디지털옥외광고
+    {"platform": "네이버 광고", "type": "gfa_json", "excerpt_top_n": 10,
+     "urls": [f"https://ads.naver.com/notice?categoryId={cid}&page=1" for cid in (148, 226, 147, 270, 271)]},
     {"platform": "나스미디어 뉴스클리핑", "type": "nasmedia", "category_label": "뉴스클리핑", "highlight_top_n": 20,
      "url": "https://blog.nasmedia.co.kr/category/%EB%94%94%EC%A7%80%ED%84%B8%20%EB%AF%B8%EB%94%94%EC%96%B4%20%EC%9D%B4%EC%8A%88/%EB%89%B4%EC%8A%A4%ED%81%B4%EB%A6%AC%ED%95%91"},
     {"platform": "나스미디어 광고상품업데이트", "type": "nasmedia", "category_label": "광고 상품 업데이트",
@@ -143,8 +147,21 @@ SOURCES = [
     # (그 이상 과거 글은 "더 보기"가 로그인 세션이 있어야 동작하는 것으로 보임)
     {"platform": "틱톡 for Business", "type": "tiktok",
      "url": "https://ads.tiktok.com/business/ko/blog/category/Announcements"},
+    # 구글 애즈 고객센터 "새로운 기능 및 공지 사항" 페이지. 서버에서 완성된 HTML로 내려와서 바로 파싱
+    {"platform": "구글 애즈", "type": "google_ads", "top_n": 20,
+     "url": "https://support.google.com/google-ads/announcements/9048695?hl=ko"},
     # {"platform": "NOSP", "type": "gfa_json", "url": "..."},  # URL 확인되면 추가
 ]
+
+# 예전 이름으로 저장된 데이터는 크롤링 때 새 이름 데이터로 갈아끼운다 (네이버 GFA -> 네이버 광고, 2026-12)
+LEGACY_PLATFORM_NAMES = {"네이버 GFA": "네이버 광고"}
+
+# Slack 노이즈: 매주 반복되는 단순 키워드그룹 추가 공지 등은 대시보드에만 두고 Slack에서는 뺀다.
+SLACK_EXCLUDED_TITLE_PATTERNS = [re.compile(r"신제품검색.*키워드그룹")]
+
+# 새로 처음 잡힌 소식이라도 오래된 글(카테고리/매체를 새로 추가했을 때 과거 글이 한꺼번에 잡히는 경우 등)은
+# Slack 대기열에 넣지 않는다. 화요일 실행 기준 직전 주 월요일(8일 전)까지 + 여유분.
+SLACK_RECENT_DAYS = 10
 
 NASMEDIA_POST_ITEM = re.compile(
     r'<div class="post-item">\s*<a href="(?P<href>/entry/[^"]+)".*?'
@@ -494,6 +511,46 @@ def extract_toss_faq_notices(raw_json: str):
     return notices
 
 
+GOOGLE_ADS_POST = re.compile(
+    r'<h2 class="announcement__post-title" id="title-(?P<id>\d+)">(?P<title>.*?)</h2>\s*</div>\s*'
+    r'<h3 class="announcement__post-sub-head"[^>]*>(?P<date>.*?)</h3>.*?'
+    r'<div class="announcement__post-body-content">(?P<body>.*?)</div>',
+    re.DOTALL
+)
+KOREAN_DATE_PATTERN = re.compile(r'(\d{4})년\s*(\d{1,2})월\s*(\d{1,2})일')
+
+
+def extract_google_ads_notices(raw_html: str, top_n: int = 20):
+    """구글 애즈 고객센터 '새로운 기능 및 공지 사항' 파싱. 최신 글이 위에 오고, 전체 히스토리(수백 건)가
+    한 페이지에 다 있어서 최근 top_n건만 쓴다. isNew 개념이 없어서 NEW_WINDOW_DAYS 기준."""
+    notices = []
+    now_kst = datetime.now(KST)
+    for m in GOOGLE_ADS_POST.finditer(raw_html):
+        date_iso, is_new = "", False
+        dm = KOREAN_DATE_PATTERN.search(m.group("date"))
+        if dm:
+            try:
+                pub_dt = datetime(*(int(g) for g in dm.groups()), tzinfo=KST)
+                date_iso = pub_dt.strftime("%Y-%m-%d")
+                is_new = (now_kst - pub_dt) <= timedelta(days=NEW_WINDOW_DAYS)
+            except ValueError:
+                pass
+        post_id = m.group("id")
+        notices.append({
+            "id": int(post_id),
+            "title": html.unescape(_clean_html_text(m.group("title"))),
+            "excerpt": html.unescape(_clean_html_text(m.group("body")))[:300],
+            "category": "새로운 기능 및 공지",
+            "date": date_iso,
+            "is_pinned": False,
+            "is_new": is_new,
+            "url": f"https://support.google.com/google-ads/answer/{post_id}?hl=ko",
+        })
+        if len(notices) >= top_n:
+            break
+    return notices
+
+
 def fetch(url: str) -> str:
     headers = {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
@@ -505,20 +562,50 @@ def fetch(url: str) -> str:
 
 
 def run():
-    crawled_platforms = {s["platform"] for s in SOURCES}
+    crawled_platforms = set()
     fresh_notices = []
 
     for source in SOURCES:
         platform = source["platform"]
         source_type = source["type"]
+
+        if source_type == "gfa_json" and source.get("urls"):
+            # 카테고리별 목록을 각각 받아서 id 기준으로 합친다. 본문 요약은 합친 뒤 최신순으로 excerpt_top_n건만.
+            merged, failed = {}, 0
+            for url in source["urls"]:
+                try:
+                    for n in extract_gfa_notices(fetch(url), 0):
+                        merged.setdefault(n["id"], n)
+                except requests.RequestException as e:
+                    failed += 1
+                    print(f"[에러] {platform} 요청 실패 ({url}): {e}")
+            if not merged:
+                continue
+            if failed:
+                print(f"[경고] {platform} 일부 카테고리 실패 - 성공한 카테고리만 반영")
+            notices = sorted(merged.values(), key=lambda n: n["date"], reverse=True)
+            for n in [n for n in notices if not n["is_pinned"]][:source.get("excerpt_top_n", 0)]:
+                excerpt = fetch_gfa_notice_excerpt(n["id"])
+                if excerpt:
+                    n["excerpt"] = excerpt
+            for n in notices:
+                n["platform"] = platform
+            fresh_notices.extend(notices)
+            crawled_platforms.add(platform)
+            print(f"[{platform}] {len(notices)}건 수집, 신규(NEW 배지) {sum(1 for n in notices if n['is_new'])}건")
+            continue
+
         try:
             raw = fetch(source["url"])
         except requests.RequestException as e:
+            # 요청 실패한 매체는 crawled_platforms에 안 넣어서 기존 데이터를 그대로 유지한다.
             print(f"[에러] {platform} 요청 실패: {e}")
             continue
 
         try:
-            if source_type == "rss":
+            if source_type == "google_ads":
+                notices = extract_google_ads_notices(raw, source.get("top_n", 20))
+            elif source_type == "rss":
                 notices = extract_rss_notices(raw)
             elif source_type == "nasmedia":
                 notices = extract_nasmedia_notices(raw, source.get("category_label", ""), source.get("highlight_top_n", 0))
@@ -538,13 +625,15 @@ def run():
         for n in notices:
             n["platform"] = platform
         fresh_notices.extend(notices)
+        crawled_platforms.add(platform)
         print(f"[{platform}] {len(notices)}건 수집, 신규(NEW 배지) {sum(1 for n in notices if n['is_new'])}건")
 
     # notices.json에 다른 방식(예: merge_kakao.py)으로 들어간 다른 플랫폼 데이터는 그대로 유지
     existing = {}
     if NOTICES_PATH.exists():
         existing = json.loads(NOTICES_PATH.read_text(encoding="utf-8"))
-    kept = [n for n in existing.get("notices", []) if n.get("platform") not in crawled_platforms]
+    replaced = crawled_platforms | {old for old, cur in LEGACY_PLATFORM_NAMES.items() if cur in crawled_platforms}
+    kept = [n for n in existing.get("notices", []) if n.get("platform") not in replaced]
     existing_urls = {n.get("url") for n in existing.get("notices", [])}
 
     all_notices = kept + fresh_notices
@@ -563,7 +652,21 @@ def run():
     # 여기서는 바로 보내지 않고 다음 발송 때 쓸 수 있게 파일에 남겨둔다.
     newly_added = [n for n in fresh_notices if n.get("url") not in existing_urls]
     print(f"이번 크롤링에서 새로 추가된 소식: {len(newly_added)}건")
-    PENDING_SLACK_PATH.write_text(json.dumps(newly_added, ensure_ascii=False, indent=2), encoding="utf-8")
+
+    # 아직 Slack으로 안 보낸 대기 소식(notify_slack.py가 보내고 나면 비워짐)은 지우지 않고 이어붙인다.
+    # 너무 오래된 글은 대기열에 넣지 않는다.
+    cutoff = (datetime.now(KST) - timedelta(days=SLACK_RECENT_DAYS)).strftime("%Y-%m-%d")
+    pending = []
+    if PENDING_SLACK_PATH.exists():
+        try:
+            pending = json.loads(PENDING_SLACK_PATH.read_text(encoding="utf-8"))
+        except json.JSONDecodeError:
+            pending = []
+    pending_urls = {n.get("url") for n in pending}
+    pending += [n for n in newly_added if n.get("url") not in pending_urls]
+    pending = [n for n in pending if (n.get("date") or "") >= cutoff]
+    print(f"Slack 대기 소식: {len(pending)}건")
+    PENDING_SLACK_PATH.write_text(json.dumps(pending, ensure_ascii=False, indent=2), encoding="utf-8")
 
 
 if __name__ == "__main__":
