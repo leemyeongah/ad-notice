@@ -21,6 +21,7 @@
     --accent-dim: rgba(47,111,237,0.08);
     /* 매체별 고유색: 서로 겹치지 않는 하나의 계통색 세트에서만 골라 쓴다(파란색은 accent 전용). */
     --gfa: #059669;
+    --google: #ea4335;
     --nosp: #0d9488;
     --kakao: #b45309;
     --meta: #7c3aed;
@@ -693,6 +694,7 @@
     flex-shrink: 0;
   }
   .platform-tag.gfa { background: rgba(5,150,105,0.12); color: var(--gfa); }
+  .platform-tag.google { background: rgba(234,67,53,0.12); color: var(--google); }
   .platform-tag.nosp { background: rgba(13,148,136,0.12); color: var(--nosp); }
   .platform-tag.kakao { background: rgba(180,83,9,0.12); color: var(--kakao); }
   .platform-tag.meta { background: rgba(124,58,237,0.12); color: var(--meta); }
@@ -845,7 +847,9 @@
 
 <script>
 const PLATFORM_CLASS = {
+  '네이버 광고': 'gfa',
   '네이버 GFA': 'gfa',
+  '구글 애즈': 'google',
   'NOSP': 'nosp',
   '카카오모먼트': 'kakao',
   '메타 for Business': 'meta',
@@ -857,7 +861,7 @@ const PLATFORM_CLASS = {
 const CLIPPING_PLATFORM = '나스미디어 뉴스클리핑';
 // 나스미디어 소식 2건(광고상품 업데이트, 뉴스클리핑)은 개별 매체가 아니라 요약성 소식이라
 // 정렬 시 항상 맨 뒤로 보낸다.
-const SOURCE_ORDER = ['네이버 GFA', '토스애즈', '카카오모먼트', 'NOSP', '메타 for Business', '틱톡 for Business', '나스미디어 광고상품업데이트', '나스미디어 뉴스클리핑'];
+const SOURCE_ORDER = ['네이버 광고', '네이버 GFA', '토스애즈', '카카오모먼트', '구글 애즈', 'NOSP', '메타 for Business', '틱톡 for Business', '나스미디어 광고상품업데이트', '나스미디어 뉴스클리핑'];
 // 매체 이름은 원본 데이터(n.platform) 그대로 두고, 화면 표시용 짧은 이름만 따로 매핑한다.
 const PLATFORM_LABEL = {
   '나스미디어 뉴스클리핑': '업계소식',
