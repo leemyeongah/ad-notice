@@ -160,5 +160,25 @@
     "url": "https://ads.naver.com/notice/35957",
     "excerpt": "안녕하세요. 12/8(화)에 입찰 오픈하는 202701회차 (12/28 노출 개시) 부터 다음과 같이 1개 키워드그룹이 추가되어 안내드립니다. ​ == 식품 > 건강식품 > 크레아틴 == ​ ※ 세부 키워드의 경우 별도 공지 없이 변동될 수 있습니다. 단, 이미 입찰이 열린 회차에 대해서는 추가/변동되지 않습니다. 2:[\"$\",\"div\",null,{\"className\":\"post_wrap\",\"children\":[[\"$\",\"div\",null,{\"className\":\"post_top\",\"children\":[\"$\",\"div\",null,{",
     "platform": "네이버 광고"
+  },
+  {
+    "id": 101148,
+    "title": "[상품] 카카오 비즈보드 광고 노출 영역 확대 안내",
+    "category": "상품/서비스",
+    "date": "2026-12-11",
+    "is_pinned": false,
+    "is_new": true,
+    "url": "https://lounge-board.kakao.com/bulletin/list?serviceType=KAKAOMOMENT",
+    "platform": "카카오모먼트"
+  },
+  {
+    "id": 101121,
+    "title": "[상품] 비즈니스폼+ 작성 완료 폼 수정 및 업종 항목 추가 안내",
+    "category": "상품/서비스",
+    "date": "2026-12-08",
+    "is_pinned": false,
+    "is_new": true,
+    "url": "https://lounge-board.kakao.com/bulletin/list?serviceType=KAKAOMOMENT",
+    "platform": "카카오모먼트"
   }
 ]
