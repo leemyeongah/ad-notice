@@ -1,7 +1,71 @@
 {
-  "generated_at": "2026-12-08T19:59:55+09:00",
-  "new_count": 12,
+  "generated_at": "2026-12-15T11:51:45+09:00",
+  "new_count": 11,
   "notices": [
+    {
+      "id": "/entry/20261207-news-clipping",
+      "title": "2026년 12월 7일주 뉴스클리핑",
+      "excerpt": "한 주 간의 <mark>디지털 미디어와 마케팅</mark> 관련 주요 뉴스를 모아 전해드립니다. <mark>메타, AI 에이전트 '뮤즈' 국내 출시…첫날 이용자 27만 명 확보</mark> 메타가 AI 에이전트 ‘뮤즈’를 국내에 출시하고, 무신사·요기요·쏘카 등 국내 주요 플랫폼 9곳과 공식 제휴해 쇼핑·여행·배달 등 일상 업무를 대신 처리하는 서비스를 제공함. 이용자는 인스타그램에 저장한 게시물이나 이전 대화에서 파악한 취향을 바탕으로 상품 비교, 여행 일정 구성, 장보기 목록 작성 등을 요청할 수 있음. 출시 첫날 일간 이용자 수 27만 명을 기록한 가운데, 메타는 매주 최대 1억 토큰을 무료로 제공하며 이용자를 적극적으로 확보할 방침임.🔗메타 '뮤즈' 첫날 27만 명 썼다…불붙는 AI 비서 경쟁 <mark>네이버, 개인용 AI 에이전트 '버드' 이달 출시…국내 AI 에이전트 경쟁 합류</mark> 네이버가 개인용 AI 에이전트의 명칭을 ‘버드’로 확정하고 이달 중 별도 앱으로 출시하기 위한 막바지 개발 작업을 진행 중임. 버드는 네이버 쇼핑·플레이스·예약·지도·페이…",
+      "platforms": [
+        "인스타그램",
+        "네이버",
+        "메타"
+      ],
+      "category": "뉴스클리핑",
+      "date": "2026-12-14",
+      "is_pinned": false,
+      "is_new": true,
+      "url": "https://blog.nasmedia.co.kr/entry/20261207-news-clipping",
+      "highlights": [
+        {
+          "platform": "메타",
+          "headline": "메타, AI 에이전트 '뮤즈' 국내 출시…첫날 이용자 27만 명 확보"
+        },
+        {
+          "platform": "네이버",
+          "headline": "네이버, 개인용 AI 에이전트 '버드' 이달 출시…국내 AI 에이전트 경쟁 합류"
+        },
+        {
+          "platform": "유튜브",
+          "headline": "유튜브, 오디오북 사업 진출"
+        },
+        {
+          "platform": "틱톡",
+          "headline": "틱톡, 2027년 3월 국내 '틱톡샵' 출시…콘텐츠 기반 커머스 확대"
+        },
+        {
+          "platform": "구글",
+          "headline": "구글, 이미지 부분 편집 지원하는 AI 모델 '나노 바나나 3' 공개"
+        },
+        {
+          "platform": "OTT",
+          "headline": "OTT 업계, 애니메이션 전문 서비스 강화…글로벌 팬덤 공략"
+        }
+      ],
+      "platform": "나스미디어 뉴스클리핑"
+    },
+    {
+      "id": 26318,
+      "title": "직접 타겟팅 '타겟 최적화' 광고 운영 종료 안내",
+      "excerpt": "'타겟 최적화'는 방문 유도하기와 구매 유도하기 (직접 등록) 캠페인에서 광고세트 타겟을 직접 타겟팅으로 설정할 때 함께 켤 수 있던 기능이에요.이 기능을 켜 둔 광고세트의 소재가 2026년 12월 22일(화)에 종료될 예정이에요.계속 집행하려면 종료 전에 타겟 최적화를 꺼주세요.종료 일시2026년 12월 22일(화) 오후 7시종료 일시가 지나면 대상 소재는 집행이 자동으로 종료 및 제재 처리되고, 디스플레이 광고 대시보드에서 ‘소재 제재’로 노출돼요.종료된 소재는 다시 운영하거나 심사 제출할 수 없어요.1. 종료 대상방문 유도하기",
+      "category": "공지",
+      "date": "2026-12-10",
+      "is_pinned": true,
+      "is_new": false,
+      "url": "https://tossads.toss.im/notice/26318",
+      "platform": "토스애즈"
+    },
+    {
+      "id": 26316,
+      "title": "[버튼 누르기] 시간 미지정 구좌 최대 부킹 트래픽 확대 안내(50만→200만)",
+      "excerpt": "안녕하세요, 토스애즈입니다.버튼 누르기 '시간 미지정' 구좌의 최대 부킹 트래픽이 늘어나 공지드립니다.적용 일자 : 2026년 12월 10일(목)부터대상 : 모든 광고주/대행사내용 : 시간 미지정 최대 부킹 트래픽 50만 → 200만 확대* 최소 10만부터 10만 단위로 부킹하는 방식은 기존과 같음* 단가는 변동 없음이제 시간 미지정으로 최대 200만 트래픽까지 한 번에 부킹하실 수 있습니다.시간 미지정 구좌는 하루 동안 여러 시간대에 나눠 노출되며, 일별 잔여 트래픽에 따라 선착순으로 부킹됩니다.궁금한 점이 있으시면 토스애즈 채널",
+      "category": "공지",
+      "date": "2026-12-09",
+      "is_pinned": false,
+      "is_new": false,
+      "url": "https://tossads.toss.im/notice/26316",
+      "platform": "토스애즈"
+    },
     {
       "id": "/entry/20261130-news-clipping",
       "title": "2026년 11월 30일주 뉴스클리핑",
@@ -10,7 +74,7 @@
       "category": "뉴스클리핑",
       "date": "2026-12-07",
       "is_pinned": false,
-      "is_new": true,
+      "is_new": false,
       "url": "https://blog.nasmedia.co.kr/entry/20261130-news-clipping",
       "highlights": [
         {
@@ -58,7 +122,7 @@
       "category": "디스플레이 광고",
       "date": "2026-12-02",
       "is_pinned": false,
-      "is_new": true,
+      "is_new": false,
       "url": "https://ads.naver.com/notice/35807",
       "excerpt": "안녕하세요. 네이버애즈 운영자입니다. ​ AI 대화형 검색 서비스가 고도화되면서, 이용자가 상품을 탐색하고 구매를 결정하는 방식도 빠르게 변화하고 있습니다. 네이버 광고는 이러한 변화에 발맞추어 네이버 AI탭의 쇼핑 관련 답변에 광고를 노출하는 테스트를 진행합니다. 테스트 기간 AI탭 지면에서 발생한 노출 및 클릭에는 광고비가 과금되지 않습니다. 광고 운영 시 아래 내용 참고 부탁드립니다. ​ ​ ■ 테스트 일정 - 2026년 12월 14일(월) ~ 2027년 1월 25일(월) 약 6주 ※ 테스트 일정은 변동될 수 있으며 변동 시 ",
       "platform": "네이버 GFA"
@@ -447,17 +511,6 @@
         }
       ],
       "platform": "나스미디어 뉴스클리핑"
-    },
-    {
-      "id": "/business/ko/blog/tiktok-symphony-ai-creative-suite",
-      "title": "Meet TikTok Symphony, our creative AI suite",
-      "excerpt": "Powered by generative AI, our new suite of creative solutions is designed to enhance every step of your TikTok content creation journey.",
-      "category": "공지사항",
-      "date": "2026-11-08",
-      "is_pinned": false,
-      "is_new": false,
-      "url": "https://ads.tiktok.com/business/ko/blog/tiktok-symphony-ai-creative-suite",
-      "platform": "틱톡 for Business"
     },
     {
       "id": 101096,
@@ -887,17 +940,6 @@
       "platform": "카카오모먼트"
     },
     {
-      "id": 25700,
-      "title": "[토스애즈] 광고 성과 조회 Open API 출시 안내",
-      "excerpt": "안녕하세요, 토스애즈입니다.2026년 10월 6일부터 토스애즈 개발자센터를 통해 Open API를 이용하실 수 있습니다.어떤 기능인가요?토스애즈 Open API는 광고주센터에 접속하지 않아도, 광고 성과 데이터를 원하는 주기마다 자동으로 받아볼 수 있는 기능입니다.사내 시스템이나 자주 쓰는 분석 툴에 토스애즈 성과 데이터를 바로 연결할 수 있어, 매번 리포트를 내려받는 번거로움을 줄일 수 있습니다.Open API로 조회한 성과는 같은 조건으로 조회한 광고주센터 맞춤 보고서와 같은 데이터와 기준으로 집계됩니다.무엇을 할 수 있나요?A",
-      "category": "공지",
-      "date": "2026-10-07",
-      "is_pinned": false,
-      "is_new": false,
-      "url": "https://tossads.toss.im/notice/25700",
-      "platform": "토스애즈"
-    },
-    {
       "id": 101045,
       "title": "[상품] 카카오 커머스 > 상품 카탈로그 캠페인 노출 지면 확장 안내 (10/7)",
       "category": "상품/서비스",
@@ -979,17 +1021,6 @@
       "is_new": false,
       "url": "https://lounge-board.kakao.com/bulletin/list?serviceType=KAKAOMOMENT",
       "platform": "카카오모먼트"
-    },
-    {
-      "id": 25680,
-      "title": "채널톡 상담 운영 시간 변경 안내",
-      "excerpt": "안녕하세요, 토스애즈입니다.항상 토스애즈를 이용해주시는 광고주 여러분께 진심으로 감사드립니다.보다 원활한 상담 서비스를 제공하기 위해 채널톡 상담 운영 시간이 아래와 같이 변경될 예정으로 안내드립니다.적용 일시: 2026년 10월 1일 (목)변경 내용:기존 운영 시간 : 월~금 10:00 ~ 19:00 (주말, 공휴일 휴무)변경 운영 시간 : 월~금 10:00 ~ 18:00 (주말, 공휴일 휴무)변경된 운영 시간을 확인하시어 상담 이용 시 참고 부탁드립니다.감사합니다.토스애즈 드림",
-      "category": "공지",
-      "date": "2026-09-29",
-      "is_pinned": false,
-      "is_new": false,
-      "url": "https://tossads.toss.im/notice/25680",
-      "platform": "토스애즈"
     },
     {
       "id": "/business/ko/blog/kantar-media-reactions",
@@ -1170,59 +1201,6 @@
       "is_new": false,
       "url": "https://lounge-board.kakao.com/bulletin/list?serviceType=KAKAOMOMENT",
       "platform": "카카오모먼트"
-    },
-    {
-      "id": "/entry/20260914-news-clipping",
-      "title": "2026년 9월 14일주 뉴스클리핑",
-      "excerpt": "한 주 간의 <mark>디지털 미디어와 마케팅</mark> 관련 주요 뉴스를 모아 전해드립니다. <mark>넷플릭스, 광고 성과 핵심 지표로 '주목도' 제시…데이터 기반 광고 전략 강화</mark> 넷플릭스가 단순 도달·조회보다 이용자의 몰입 수준을 보여주는 ‘주목도’의 중요성을 강조하며 광고 전략을 공유함. 넷플릭스는 이용자의 시청 데이터를 분석해 광고 캠페인에 활용하고 인터랙티브 등 다양한 광고 상품을 운영 중이며, DSP 사업자와 협력을 확대해 광고 운영 효율과 데이터 기반 광고 집행 환경을 강화할 예정임.🔗\"광고 많이 보여주는 게 끝 아니다\"...넷플릭스가 주목한 새 지표 <mark>네이버·챗GPT, 이용자층 빠르게 겹쳐…포털·AI 병행 이용 확산</mark> 모바일 인덱스 조사 결과 챗GPT 이용자의 91.52%가 네이버도 이용하는 것으로 나타났으며, 네이버 이용자 중 챗GPT 교차 이용 비율도 지난해 2월 7.75%에서 지난달 33.12%까지 상승함. 두 서비스의 교차 이용자가 1년 반 만에 약 4.5배 증가하는 가운데, 이용 목적에 따라 생성형 AI와 포털을…",
-      "platforms": [
-        "챗GPT",
-        "네이버"
-      ],
-      "category": "뉴스클리핑",
-      "date": "2026-09-21",
-      "is_pinned": false,
-      "is_new": false,
-      "url": "https://blog.nasmedia.co.kr/entry/20260914-news-clipping",
-      "highlights": [
-        {
-          "platform": "챗GPT",
-          "headline": "네이버·챗GPT, 이용자층 빠르게 겹쳐…포털·AI 병행 이용 확산"
-        },
-        {
-          "platform": "카카오",
-          "headline": "카카오, 외부 앱에 '제휴 친구 피커' 개방…카톡 친구 기반 서비스 참여 확대"
-        },
-        {
-          "platform": "메타",
-          "headline": "메타, SNS·AI 기능 통합 구독 '메타 원' 출시"
-        },
-        {
-          "platform": "당근",
-          "headline": "당근, AI로 광고 데이터 조회·분석하는 '광고 MCP' 도입"
-        },
-        {
-          "platform": "카카오페이",
-          "headline": "카카오페이, AI가 자율 결제하는 '에이전틱 결제' 실증"
-        },
-        {
-          "platform": "구글",
-          "headline": "구글, AI 네이티브 앱 다운로드·지출 2배 증가"
-        },
-        {
-          "platform": "네이버",
-          "headline": "네이버, 중고거래 'AI 시세 추천' 도입"
-        },
-        {
-          "platform": "틱톡",
-          "headline": "틱톡, 국내 브랜드 대상 '미국 틱톡샵 부트캠프' 운영"
-        },
-        {
-          "platform": "유튜브",
-          "headline": "CJ온스타일, 유튜브 예능·K찹 IP 활용한 '콘텐츠 커머스' 확대"
-        }
-      ],
-      "platform": "나스미디어 뉴스클리핑"
     },
     {
       "id": 34253,
@@ -1815,6 +1793,17 @@
       "is_pinned": false,
       "is_new": false,
       "url": "https://ads.tiktok.com/business/ko/blog/tiktok-growth-max-mini-games",
+      "platform": "틱톡 for Business"
+    },
+    {
+      "id": "/business/ko/blog/introducing-topreach",
+      "title": "피드 최상단 광고를 새롭게 정의하는 TopReach",
+      "excerpt": "탑뷰와 탑피드의 강점을 하나로 모은 틱톡의 새로운 최대 도달 솔루션이 프리미엄 노출과 독보적인 도달을 제공합니다.",
+      "category": "공지사항",
+      "date": "2026-05-13",
+      "is_pinned": false,
+      "is_new": false,
+      "url": "https://ads.tiktok.com/business/ko/blog/introducing-topreach",
       "platform": "틱톡 for Business"
     },
     {

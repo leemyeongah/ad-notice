@@ -365,6 +365,18 @@
     "link": "https://drive.google.com/file/d/1M6dlacsrYl7I_8jk5AS5fLCnDG9Tk34D/view?usp=drivesdk"
   },
   {
+    "platform": "더리치",
+    "category": "DA",
+    "summary": "소셜 투자 플랫폼",
+    "description": "소셜 투자 플랫폼",
+    "features": [
+      "자료: 더리치_광고상품소개서_20261012",
+      "최근 업데이트 기준: 26.12",
+      "수수료율: 15% · 영역: DA"
+    ],
+    "link": ""
+  },
+  {
     "platform": "데이블",
     "category": "DA, 네이티브",
     "summary": "개인화 컨텐츠 추천 플랫폼",
@@ -412,6 +424,19 @@
       "최근 업데이트 기준: 26.09"
     ],
     "link": "https://drive.google.com/file/d/1i66CSmR8o-vubNalpgUyMAp3rlOB0aar/view"
+  },
+  {
+    "platform": "링커리어",
+    "category": "DA, 커뮤니티, SNS",
+    "summary": "대학생·취준생 공모전·대외활동·채용 플랫폼 (스펙업 운영)",
+    "description": "대학생·취준생 공모전·대외활동·채용 플랫폼 (스펙업 운영)",
+    "features": [
+      "자료: [링커리어] 상품소개서_2609",
+      "사내 자료명: https://nest.wisebirds.com/app/board/103/post/2573",
+      "최근 업데이트 기준: 26.12",
+      "수수료율: 10% (공모전·대외활동) \n 20% (채용) · 영역: DA, 커뮤니티, SNS"
+    ],
+    "link": ""
   },
   {
     "platform": "링크드인",
@@ -861,6 +886,18 @@
     "link": "https://drive.google.com/file/d/1xxrCq5Vi605xrSEDCZleCLBct65JRmHT/view"
   },
   {
+    "platform": "캠퍼스픽",
+    "category": "DA, 커뮤니티",
+    "summary": "학교 인증 대학생 기반 커리어 플랫폼 (에브리타임 운영사 비누커리어, 공모전·대외활동·채용)",
+    "description": "학교 인증 대학생 기반 커리어 플랫폼 (에브리타임 운영사 비누커리어, 공모전·대외활동·채용)",
+    "features": [
+      "자료: 캠퍼스픽_광고상품소개서",
+      "사내 자료명: https://nest.wisebirds.com/app/board/103/post/5819",
+      "최근 업데이트 기준: 26.12"
+    ],
+    "link": ""
+  },
+  {
     "platform": "쿨메신저",
     "category": "DA",
     "summary": "학교·교직원 대상 광고 플랫폼",
@@ -979,5 +1016,18 @@
       "비고: NHN AD 미디어솔루션팀"
     ],
     "link": "https://drive.google.com/file/d/1guCRBZjk24DITMlb-sArwJjciYblkueM/view"
+  },
+  {
+    "platform": "포스타입",
+    "category": "DA, 커뮤니티",
+    "summary": "Z세대 중심의\n콘텐츠 창작 플랫폼",
+    "description": "Z세대 중심의\n콘텐츠 창작 플랫폼",
+    "features": [
+      "자료: [포스타입]광고 상품 소개서(26.11)",
+      "최근 업데이트 기준: 26.12",
+      "비고: 최소 집행 기간과 금액 제한이\n 없어 소규모 예산으로도 \n테스트 집행 가능",
+      "수수료율: 20% · 영역: DA, 커뮤니티"
+    ],
+    "link": ""
   }
 ]
