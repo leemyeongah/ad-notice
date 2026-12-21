@@ -130,10 +130,12 @@ NEW_WINDOW_DAYS = 5
 # "rss" (표준 RSS 피드) / "nasmedia" (나스미디어 블로그 post-item 목록)
 # 메타(Facebook)는 자동 요청을 막아서(400 에러) 여기 넣지 않음 -> merge_meta.py로 반자동 처리
 SOURCES = [
-    # 네이버 광고 공지는 카테고리별로 나뉘어 있어서(첫 페이지에 ~10건씩) 카테고리마다 따로 받아 id로 합친다.
-    # 148=디스플레이(GFA) / 226=공통 / 147=검색광고 / 270=보장형 디스플레이 / 271=디지털옥외광고
-    {"platform": "네이버 광고", "type": "gfa_json", "excerpt_top_n": 10,
-     "urls": [f"https://ads.naver.com/notice?categoryId={cid}&page=1" for cid in (148, 226, 147, 270, 271)]},
+    # 네이버 광고 공지: 전체 목록 1~3페이지(카테고리 없는 '전체' 공지는 여기서만 보임) + 카테고리 탭별 1페이지를 받아 id로 합친다.
+    # 카테고리 탭은 네이버가 수시로 개편해서(2026-12: 공통/보장형 폐지, 프로모션 신설) 전체 목록 페이지의
+    # 탭 링크에서 categoryId를 매번 자동으로 찾는다. 아래 숫자는 탭을 못 찾았을 때의 기본값.
+    {"platform": "네이버 광고", "type": "gfa_json", "excerpt_top_n": 10, "discover_categories": True,
+     "urls": [f"https://ads.naver.com/notice?page={n}" for n in (1, 2, 3)]
+             + [f"https://ads.naver.com/notice?categoryId={cid}&page=1" for cid in (147, 148, 271, 274)]},
     {"platform": "나스미디어 뉴스클리핑", "type": "nasmedia", "category_label": "뉴스클리핑", "highlight_top_n": 20,
      "url": "https://blog.nasmedia.co.kr/category/%EB%94%94%EC%A7%80%ED%84%B8%20%EB%AF%B8%EB%94%94%EC%96%B4%20%EC%9D%B4%EC%8A%88/%EB%89%B4%EC%8A%A4%ED%81%B4%EB%A6%AC%ED%95%91"},
     {"platform": "나스미디어 광고상품업데이트", "type": "nasmedia", "category_label": "광고 상품 업데이트",
@@ -572,13 +574,37 @@ def run():
         if source_type == "gfa_json" and source.get("urls"):
             # 카테고리별 목록을 각각 받아서 id 기준으로 합친다. 본문 요약은 합친 뒤 최신순으로 excerpt_top_n건만.
             merged, failed = {}, 0
-            for url in source["urls"]:
+            urls = list(source["urls"])
+            pending_urls = list(urls)
+            while pending_urls:
+                url = pending_urls.pop(0)
                 try:
-                    for n in extract_gfa_notices(fetch(url), 0):
-                        merged.setdefault(n["id"], n)
+                    raw_page = fetch(url)
                 except requests.RequestException as e:
                     failed += 1
                     print(f"[에러] {platform} 요청 실패 ({url}): {e}")
+                    continue
+                if source.get("discover_categories") and url == urls[0]:
+                    base = url.split("?")[0]
+                    found = re.findall(r'categoryId=(\d+)&(?:amp;)?page=1"', raw_page)
+                    known = {u for u in urls}
+                    for cid in dict.fromkeys(found):
+                        cat_url = f"{base}?categoryId={cid}&page=1"
+                        if cat_url not in known:
+                            print(f"[{platform}] 새 카테고리 탭 발견: categoryId={cid}")
+                            urls.append(cat_url)
+                            pending_urls.append(cat_url)
+                    if found:
+                        stale = [u for u in urls if "categoryId=" in u
+                                 and u.split("categoryId=")[1].split("&")[0] not in found]
+                        for u in stale:
+                            if u in pending_urls:
+                                pending_urls.remove(u)
+                page_notices = extract_gfa_notices(raw_page, 0)
+                if not page_notices:
+                    print(f"[경고] {platform} 0건 ({url}) - 페이지 구조나 카테고리가 바뀌었을 수 있음")
+                for n in page_notices:
+                    merged.setdefault(n["id"], n)
             if not merged:
                 continue
             if failed:
