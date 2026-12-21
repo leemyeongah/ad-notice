@@ -17,6 +17,7 @@ import html
 import json
 import os
 import re
+import time
 from pathlib import Path
 from datetime import datetime, timedelta
 from email.utils import parsedate_to_datetime
@@ -65,6 +66,64 @@ def _week_label(now):
     return f"{last_sunday.month}월 {week_of_month}주차 ({date_range})"
 
 
+# Slack에는 "딱 중요한 것만" 보낸다. 제목 키워드로 중요도 점수를 매겨 높은 순으로 SLACK_MAX_ITEMS건만 보내고,
+# 나머지는 "외 N건은 대시보드에서"로 묶는다. (점수는 대략적인 기준이라 대기열을 직접 손봐도 됨)
+SLACK_MAX_ITEMS = 5
+PRIORITY_RULES = [
+    # (점수, 키워드들) - 캠페인 세팅을 바꿔야 하거나 집행에 바로 영향 주는 공지가 가장 높음
+    (5, ["종료", "중단", "폐지", "필수", "조치", "전환 안내", "차단"]),
+    (4, ["신규 광고", "신규 노출", "광고 영역", "지면", "노출 확대", "출시", "오픈", "런칭", "신규 상품"]),
+    (3, ["변경", "개편", "정책", "심사", "가이드", "타겟팅", "소재"]),
+    (2, ["기능", "추가", "확대", "개선", "BETA", "베타"]),
+]
+PRIORITY_PENALTIES = [
+    # 이미 해결됐거나 운영 영향이 적은 공지는 뒤로
+    (-4, ["복구완료", "복구 완료", "장애 해소"]),
+    (-3, ["프로모션", "이벤트", "세미나", "계산서", "약관", "점검 안내", "아이디"]),
+]
+
+
+def priority_score(n):
+    title = n.get("title") or ""
+    score = max([pts for pts, kws in PRIORITY_RULES if any(k in title for k in kws)], default=1)
+    score += sum(pts for pts, kws in PRIORITY_PENALTIES if any(k in title for k in kws))
+    return score
+
+
+SLACK_SENT_PATH = DATA_DIR / "slack_sent.json"
+
+
+def load_sent_urls():
+    """이미 Slack으로 보낸 소식 URL 기록. 대시보드 데이터에서 잠깐 빠졌다가 다시 잡혀도 두 번 보내지 않게 한다."""
+    try:
+        return set(json.loads(SLACK_SENT_PATH.read_text(encoding="utf-8")))
+    except (FileNotFoundError, json.JSONDecodeError):
+        return set()
+
+
+def _week_range(now):
+    today = now.date()
+    last_monday = today - timedelta(days=today.weekday() + 7)
+    return last_monday.isoformat(), (last_monday + timedelta(days=6)).isoformat()
+
+
+def select_slack_targets(pending, now=None):
+    """대기열에서 이번에 보낼 것만 고른다. 반환: (보낼 것, 대시보드로 미룬 개수, 다음 주로 넘길 것)
+    - 제외 매체/제목 패턴 제거, 이미 보낸 URL 제거
+    - 발송 주차(직전 월~일)보다 뒤 날짜 글은 다음 주 발송분으로 남겨둔다
+    - 중요도 높은 순으로 SLACK_MAX_ITEMS건"""
+    now = now or datetime.now(KST)
+    _, week_end = _week_range(now)
+    sent = load_sent_urls()
+    candidates, later = [], []
+    for n in pending:
+        if not _slack_allowed(n) or n.get("url") in sent:
+            continue
+        (later if (n.get("date") or "") > week_end else candidates).append(n)
+    candidates.sort(key=lambda n: (priority_score(n), n.get("date") or ""), reverse=True)
+    return candidates[:SLACK_MAX_ITEMS], max(0, len(candidates) - SLACK_MAX_ITEMS), later
+
+
 def _slack_item_line(n):
     mark = "⚠️ " if is_important_title(n["title"]) else ""
     return f"• {mark}<{n['url']}|[{n['platform']}]> {n['title']}"
@@ -90,14 +149,14 @@ def _slack_allowed(n):
     return True
 
 
-def notify_slack(newly_added):
-    """이번 크롤링에서 새로 발견된 소식 중 대시보드 '주요 매체 소식'에 해당하는 것(제외 플랫폼 빼고)을 전부 Slack으로 보낸다."""
+def notify_slack(newly_added, skipped_count=0):
+    """고른 소식(select_slack_targets 결과)을 Slack으로 보낸다. 성공하면 True."""
     if not SLACK_WEBHOOK_URL or not newly_added:
-        return
+        return False
 
     targets = [n for n in newly_added if _slack_allowed(n)]
     if not targets:
-        return
+        return False
 
     targets.sort(key=lambda n: n["date"], reverse=True)
     launch = [n for n in targets if is_launch_title(n["title"])]
@@ -113,6 +172,7 @@ def notify_slack(newly_added):
     text = (
         f"*📌 매체 신규 소식 {period} {len(targets)}건*\n\n"
         + "\n\n".join(sections)
+        + (f"\n\n그 외 {skipped_count}건은 대시보드에서 확인하세요." if skipped_count else "")
         + f"\n\n👉 <{DASHBOARD_URL}|대시보드 바로가기>"
     )
     payload = {"text": text, "unfurl_links": False, "unfurl_media": False}
@@ -120,8 +180,10 @@ def notify_slack(newly_added):
         res = requests.post(SLACK_WEBHOOK_URL, json=payload, timeout=10)
         res.raise_for_status()
         print(f"[Slack] 알림 전송 완료 ({len(targets)}건)")
+        return True
     except requests.RequestException as e:
         print(f"[에러] Slack 알림 전송 실패: {e}")
+        return False
 
 # 며칠 이내 발행된 글까지 NEW로 볼지 (RSS 소스처럼 자체 NEW 표시가 없는 경우에 사용)
 NEW_WINDOW_DAYS = 5
@@ -553,14 +615,29 @@ def extract_google_ads_notices(raw_html: str, top_n: int = 20):
     return notices
 
 
-def fetch(url: str) -> str:
+def fetch(url: str, retries: int = 3) -> str:
+    """접속 시간 초과/일시 오류(예: 나스미디어 블로그가 GitHub Actions에서 가끔 타임아웃)에 대비해
+    대기 시간을 늘려가며 최대 retries번 시도한다. 4xx는 재시도해도 소용없어서 바로 실패 처리."""
     headers = {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
                       " (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
     }
-    resp = requests.get(url, headers=headers, timeout=15)
-    resp.raise_for_status()
-    return resp.text
+    last_error = None
+    for attempt in range(1, retries + 1):
+        try:
+            resp = requests.get(url, headers=headers, timeout=(10 * attempt, 30))
+            resp.raise_for_status()
+            return resp.text
+        except requests.HTTPError as e:
+            if e.response is not None and 400 <= e.response.status_code < 500:
+                raise
+            last_error = e
+        except requests.RequestException as e:
+            last_error = e
+        if attempt < retries:
+            print(f"[재시도] {url[:80]} ({attempt}/{retries}) - {type(last_error).__name__}")
+            time.sleep(3 * attempt)
+    raise last_error
 
 
 def run():
@@ -689,7 +766,8 @@ def run():
         except json.JSONDecodeError:
             pending = []
     pending_urls = {n.get("url") for n in pending}
-    pending += [n for n in newly_added if n.get("url") not in pending_urls]
+    sent_urls = load_sent_urls()
+    pending += [n for n in newly_added if n.get("url") not in pending_urls and n.get("url") not in sent_urls]
     pending = [n for n in pending if (n.get("date") or "") >= cutoff]
     print(f"Slack 대기 소식: {len(pending)}건")
     PENDING_SLACK_PATH.write_text(json.dumps(pending, ensure_ascii=False, indent=2), encoding="utf-8")

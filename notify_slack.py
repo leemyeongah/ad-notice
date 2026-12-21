@@ -25,8 +25,17 @@ def run():
         print("보낼 소식 없음")
         return
 
-    crawler.notify_slack(pending)
-    PENDING_PATH.write_text("[]", encoding="utf-8")
+    targets, skipped, later = crawler.select_slack_targets(pending)
+    if not targets:
+        print("보낼 소식 없음 (제외 대상/이미 보낸 것/다음 주 발송분만 있음)")
+        return
+    if not crawler.notify_slack(targets, skipped):
+        return  # 실패하면 대기열을 그대로 둬서 다시 보낼 수 있게 한다
+
+    # 보낸 것은 발송 기록에 남기고, 대기열에는 다음 주 발송분(발송 주차 이후 날짜)만 남긴다.
+    sent = crawler.load_sent_urls() | {n["url"] for n in targets}
+    crawler.SLACK_SENT_PATH.write_text(json.dumps(sorted(sent), ensure_ascii=False, indent=2), encoding="utf-8")
+    PENDING_PATH.write_text(json.dumps(later, ensure_ascii=False, indent=2), encoding="utf-8")
 
 
 if __name__ == "__main__":

@@ -22,7 +22,7 @@ jobs:
           python-version: '3.11'
 
       - name: 의존성 설치
-        run: pip install requests
+        run: pip install requests openpyxl
 
       - name: 크롤러 실행
         run: python crawler.py

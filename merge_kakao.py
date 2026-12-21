@@ -30,6 +30,8 @@ PLATFORM_NAME = "카카오모먼트"
 # 개별 공지 상세 URL 패턴이 아직 확인되지 않아서, 일단 목록 페이지로 연결합니다.
 # (상세 페이지 URL 패턴을 알게 되면 아래를 "https://lounge-board.kakao.com/bulletin/view/{id}" 식으로 바꿀 수 있어요)
 LIST_URL = "https://lounge-board.kakao.com/bulletin/list?serviceType=KAKAOMOMENT"
+# 공지별 상세 주소 (로그인한 브라우저에서 열림). 공지마다 URL이 달라야 Slack 중복 발송 방지가 제대로 동작한다.
+DETAIL_URL = "https://lounge-board.kakao.com/bulletin/{id}?serviceType=KAKAOMOMENT"
 
 
 def load_json(path: Path, default):
@@ -55,7 +57,7 @@ def parse_kakao_notices(raw: dict):
             "date": date,
             "is_pinned": bool(item.get("pin", False)),
             "is_new": bool(item.get("isNewBadge", False)),
-            "url": LIST_URL,
+            "url": DETAIL_URL.format(id=item["id"]),
         })
     return notices
 

@@ -9,6 +9,13 @@ CSV 게시 링크는 코드에 직접 적지 않고 환경변수 PRODUCTS_SHEET_
 (이 저장소는 퍼블릭이라, 링크를 코드에 넣으면 그 자체로 공개되기 때문 -
  GitHub Actions에서는 secrets.PRODUCTS_SHEET_URL로 주입한다)
 
+[xlsx 보조 읽기]
+- 같은 게시 링크를 output=xlsx로 바꿔 한 번 더 받아서(openpyxl 필요) CSV에서 빠지는
+  (1) 파일명에 걸린 하이퍼링크 → 미리보기 링크, (2) 노란색 음영(신규/업데이트 표시) 을 읽는다.
+- "이번 주 업데이트" 표시는 노란색 행만 대상으로 한다: 노란 행이 새로 생겼거나, 새로 노랗게 칠해졌거나,
+  노란 상태에서 내용이 바뀐 경우에만 last_changed_at을 오늘로. (노란색이 아닌 행은 내용이 바뀌어도 표시 안 함)
+- xlsx를 못 읽으면(라이브러리 없음/게시 범위 문제 등) 예전처럼 CSV만으로 동작한다.
+
 주의:
 - CSV는 서식이 빠지기 때문에, 셀에 파일명만 링크로 걸려있는 경우엔 실제 URL을 못 가져온다.
   "자료" 칸에 파일명 대신 실제 URL을 텍스트로 적어두면 그 링크는 그대로 살아남는다.
@@ -73,6 +80,67 @@ def fetch_rows(csv_text: str):
     return rows
 
 
+YELLOW_RGB = {"FFFFFF00", "00FFFF00", "FFFF00"}
+
+
+def _xlsx_url(csv_url: str) -> str:
+    if "output=csv" in csv_url:
+        return csv_url.replace("output=csv", "output=xlsx")
+    if "format=csv" in csv_url:
+        return csv_url.replace("format=csv", "format=xlsx")
+    return ""
+
+
+def fetch_xlsx_meta(csv_url: str):
+    """xlsx 게시본에서 행별 {링크, 노란색 여부}를 읽는다. 키: (매체명, 자료 칸 텍스트). 실패하면 None."""
+    url = _xlsx_url(csv_url)
+    if not url:
+        return None
+    try:
+        import openpyxl  # 선택 의존성
+        resp = requests.get(url, timeout=30)
+        resp.raise_for_status()
+        wb = openpyxl.load_workbook(io.BytesIO(resp.content), data_only=True)
+    except Exception as e:  # noqa: BLE001 - 보조 기능이라 어떤 실패든 CSV만으로 계속 진행
+        print(f"[안내] xlsx 보조 읽기 건너뜀: {type(e).__name__}: {e}")
+        return None
+
+    def is_yellow(cell):
+        fill = cell.fill
+        if not fill or fill.fill_type != "solid":
+            return False
+        rgb = getattr(fill.fgColor, "rgb", None)
+        return isinstance(rgb, str) and rgb.upper() in YELLOW_RGB
+
+    for ws in ([wb["매체 업데이트"]] if "매체 업데이트" in wb.sheetnames else wb.worksheets):
+        header_row, cols = None, {}
+        for row in ws.iter_rows(min_row=1, max_row=15):
+            texts = {str(c.value).strip(): c.column for c in row if c.value is not None}
+            if "매체" in texts and "상품소개서 및 관련 자료" in texts:
+                header_row, cols = row[0].row, texts
+                break
+        if not header_row:
+            continue
+        meta = {}
+        c_name, c_mat = cols["매체"], cols["상품소개서 및 관련 자료"]
+        for row in ws.iter_rows(min_row=header_row + 1):
+            name_cell = row[c_name - 1] if len(row) >= c_name else None
+            if name_cell is None or not name_cell.value:
+                continue
+            mat_cell = row[c_mat - 1] if len(row) >= c_mat else None
+            link = ""
+            if mat_cell is not None and mat_cell.hyperlink is not None:
+                link = mat_cell.hyperlink.target or ""
+            meta[(str(name_cell.value).strip(), str(mat_cell.value or "").strip() if mat_cell else "")] = {
+                "link": link, "highlighted": is_yellow(name_cell),
+            }
+        print(f"[안내] xlsx 보조 읽기: {len(meta)}행, 링크 {sum(1 for m in meta.values() if m['link'])}건, "
+              f"노란색 {sum(1 for m in meta.values() if m['highlighted'])}건")
+        return meta
+    print("[안내] xlsx에서 '매체 업데이트' 헤더를 찾지 못해 건너뜀")
+    return None
+
+
 def build_products(rows):
     products = []
     for row in rows:
@@ -121,6 +189,7 @@ def build_products(rows):
             "features": features,
             "link": link,
             "_material": material,  # 중복 판별용, 저장 직전에 제거
+            "_meta_key": (name, material),
         })
 
     # 같은 "자료" 파일을 가리키는 항목이 여러 개면(빈 스텁 + 상세 버전 등) 정보가 더 많은 쪽만 남긴다.
@@ -138,6 +207,16 @@ def build_products(rows):
     for p in deduped:
         del p["_material"]
     return deduped
+
+
+def apply_xlsx_meta(products, meta):
+    for p in products:
+        key = p.pop("_meta_key", None)
+        m = meta.get(key) if meta else None
+        if meta is not None:
+            p["_highlighted"] = bool(m and m["highlighted"])
+        if m and m["link"] and not p["link"]:
+            p["link"] = m["link"]
 
 
 def run():
@@ -158,6 +237,8 @@ def run():
         return
 
     products = build_products(rows)
+    meta = fetch_xlsx_meta(SHEET_URL)
+    apply_xlsx_meta(products, meta)
 
     prev = {}
     if PRODUCTS_PATH.exists():
@@ -201,20 +282,25 @@ def run():
             (e for e in prev_entries if e["platform"] == p["platform"] and e.get("_signature") == signature),
             prev_by_name.get(p["platform"]),
         )
+        changed = prev_entry is None or prev_entry.get("_signature") != signature
+        if "_highlighted" in p:
+            # 노란색 기준: 노란 행이 신규/새로 칠해짐/노란 상태로 내용 변경일 때만 표시
+            newly_yellow = p["_highlighted"] and not (prev_entry or {}).get("_highlighted", False)
+            changed = p["_highlighted"] and (changed or newly_yellow)
         if is_bootstrap_run:
             p["last_changed_at"] = ""
-        elif prev_entry is None or prev_entry.get("_signature") != signature:
+        elif changed:
             p["last_changed_at"] = today
             changed_count += 1
         else:
-            p["last_changed_at"] = prev_entry.get("last_changed_at", "")
+            p["last_changed_at"] = (prev_entry or {}).get("last_changed_at", "")
         p["_signature"] = signature
         p["updated_at"] = today
     print(f"[안내] 이번 동기화에서 실제로 내용이 바뀐 매체: {changed_count}건")
     products.sort(key=lambda p: p["platform"])
 
     MANUAL_INPUT_PATH.parent.mkdir(exist_ok=True)
-    INTERNAL_ONLY_FIELDS = {"updated_at", "last_changed_at", "_signature"}
+    INTERNAL_ONLY_FIELDS = {"updated_at", "last_changed_at", "_signature", "_highlighted"}
     MANUAL_INPUT_PATH.write_text(
         json.dumps(
             [{k: v for k, v in p.items() if k not in INTERNAL_ONLY_FIELDS} for p in products],
