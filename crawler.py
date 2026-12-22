@@ -210,7 +210,6 @@ def notify_slack(newly_added, skipped_count=0, clipping=None):
     text = (
         f"*📌 매체 신규 소식 {period} {len(targets)}건*\n\n"
         + "\n\n".join(sections)
-        + (f"\n\n그 외 {skipped_count}건은 대시보드에서 확인하세요." if skipped_count else "")
         + f"\n\n👉 <{DASHBOARD_URL}|대시보드 바로가기>"
     )
     payload = {"text": text, "unfurl_links": False, "unfurl_media": False}
