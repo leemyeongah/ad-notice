@@ -6,7 +6,6 @@
       "title": "[공지] 픽셀,SDK 도메인 변경에 따른 업데이트 요청 안내(~12/31)",
       "pin": true,
       "displayStartAt": "2026-11-05T00:00:00",
-      "createdAt": "2026-11-05T00:00:00",
       "category": {
         "name": "공지/이벤트"
       },
@@ -17,99 +16,80 @@
       "title": "[상품] 상품 카탈로그 전체 오픈 및 변경 안내 (9/1)",
       "pin": true,
       "displayStartAt": "2026-08-25T00:00:00",
-      "createdAt": "2026-08-25T00:00:00",
       "category": {
         "name": "상품/서비스"
       },
       "isNewBadge": false
     },
     {
-      "id": 101156,
-      "title": "[시스템오류] 일부 광고 보고서 집계 누락 및 광고비 과금 재처리 안내",
+      "id": 101162,
+      "title": "라운지AI 실시간 자동답변 오픈 안내 (12/21)",
       "pin": false,
-      "displayStartAt": "2026-12-15T00:00:00",
-      "createdAt": "2026-12-15T00:00:00",
-      "category": {
-        "name": "오류/장애"
-      },
-      "isNewBadge": true
-    },
-    {
-      "id": 101148,
-      "title": "[상품] 카카오 비즈보드 광고 노출 영역 확대 안내",
-      "pin": false,
-      "displayStartAt": "2026-12-11T00:00:00",
-      "createdAt": "2026-12-11T00:00:00",
-      "category": {
-        "name": "상품/서비스"
-      },
-      "isNewBadge": true
-    },
-    {
-      "id": 101147,
-      "title": "[시스템] 행정구역 타겟팅 변동사항 안내(2027/1/12)",
-      "pin": false,
-      "displayStartAt": "2026-12-11T00:00:00",
-      "createdAt": "2026-12-11T00:00:00",
+      "displayStartAt": "2026-12-21T00:00:00",
       "category": {
         "name": "시스템/개선"
       },
       "isNewBadge": true
     },
     {
-      "id": 101143,
-      "title": "[공지] 카카오비즈니스 이용약관 개정 안내(12/17)",
+      "id": 101161,
+      "title": "[상품] 받은 선물 개편에 따른 디스플레이 광고 유형 확대 안내 (12/22)",
       "pin": false,
-      "displayStartAt": "2026-12-10T00:00:00",
-      "createdAt": "2026-12-10T00:00:00",
-      "category": {
-        "name": "공지/이벤트"
-      },
-      "isNewBadge": true
-    },
-    {
-      "id": 101139,
-      "title": "[심사] 카카오 비즈보드 및 CPT 제작가이드 변경 및 주요 심사 보류 사례 안내",
-      "pin": false,
-      "displayStartAt": "2026-12-08T00:00:00",
-      "createdAt": "2026-12-08T00:00:00",
-      "category": {
-        "name": "정책/심사"
-      },
-      "isNewBadge": true
-    },
-    {
-      "id": 101121,
-      "title": "[상품] 비즈니스폼+ 작성 완료 폼 수정 및 업종 항목 추가 안내",
-      "pin": false,
-      "displayStartAt": "2026-12-08T00:00:00",
-      "createdAt": "2026-12-08T00:00:00",
+      "displayStartAt": "2026-12-18T00:00:00",
       "category": {
         "name": "상품/서비스"
       },
       "isNewBadge": true
     },
     {
-      "id": 101138,
-      "title": "[카카오모먼트] 대시보드 / 보고서 집계 기준(광고 집행일) 선택 기능 추가 안내",
+      "id": 101160,
+      "title": "[시스템] 카카오톡 채널 정보성 메시지 전환 데이터 활용 종료 (12/30)",
       "pin": false,
-      "displayStartAt": "2026-12-07T00:00:00",
-      "createdAt": "2026-12-07T00:00:00",
+      "displayStartAt": "2026-12-17T00:00:00",
       "category": {
-        "name": "공지/이벤트"
+        "name": "시스템/개선"
       },
       "isNewBadge": true
     },
     {
-      "id": 101134,
-      "title": "[계산서] 2026년 11월 세금계산서 발행 및 수정발행 안내",
+      "id": 101156,
+      "title": "[시스템오류] 일부 광고 보고서 집계 누락 및 광고비 과금 재처리 안내",
       "pin": false,
-      "displayStartAt": "2026-12-03T00:00:00",
-      "createdAt": "2026-12-03T00:00:00",
+      "displayStartAt": "2026-12-15T00:00:00",
       "category": {
-        "name": "회계"
+        "name": "오류/장애"
       },
-      "isNewBadge": true
+      "isNewBadge": false
+    },
+    {
+      "id": 101148,
+      "title": "[상품] 카카오 비즈보드 광고 노출 영역 확대 안내",
+      "pin": false,
+      "displayStartAt": "2026-12-11T00:00:00",
+      "category": {
+        "name": "상품/서비스"
+      },
+      "isNewBadge": false
+    },
+    {
+      "id": 101147,
+      "title": "[시스템] 행정구역 타겟팅 변동사항 안내(2027/1/12)",
+      "pin": false,
+      "displayStartAt": "2026-12-11T00:00:00",
+      "category": {
+        "name": "시스템/개선"
+      },
+      "isNewBadge": false
+    },
+    {
+      "id": 101143,
+      "title": "[공지] 카카오비즈니스 이용약관 개정 안내(12/17)",
+      "pin": false,
+      "displayStartAt": "2026-12-10T00:00:00",
+      "category": {
+        "name": "공지/이벤트"
+      },
+      "isNewBadge": false
     }
   ]
 }

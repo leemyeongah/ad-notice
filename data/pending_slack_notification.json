@@ -161,5 +161,25 @@
     "is_new": true,
     "url": "https://tossads.toss.im/notice/26356",
     "platform": "토스애즈"
+  },
+  {
+    "id": 101161,
+    "title": "[상품] 받은 선물 개편에 따른 디스플레이 광고 유형 확대 안내 (12/22)",
+    "category": "상품/서비스",
+    "date": "2026-12-18",
+    "is_pinned": false,
+    "is_new": true,
+    "url": "https://lounge-board.kakao.com/bulletin/101161?serviceType=KAKAOMOMENT",
+    "platform": "카카오모먼트"
+  },
+  {
+    "id": 101160,
+    "title": "[시스템] 카카오톡 채널 정보성 메시지 전환 데이터 활용 종료 (12/30)",
+    "category": "시스템/개선",
+    "date": "2026-12-17",
+    "is_pinned": false,
+    "is_new": true,
+    "url": "https://lounge-board.kakao.com/bulletin/101160?serviceType=KAKAOMOMENT",
+    "platform": "카카오모먼트"
   }
 ]
