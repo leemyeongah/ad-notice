@@ -72,7 +72,7 @@ SLACK_MAX_ITEMS = 5
 PRIORITY_RULES = [
     # (점수, 키워드들) - 캠페인 세팅을 바꿔야 하거나 집행에 바로 영향 주는 공지가 가장 높음
     (5, ["종료", "중단", "폐지", "필수", "조치", "전환 안내", "차단"]),
-    (4, ["신규 광고", "신규 노출", "광고 영역", "지면", "노출 확대", "출시", "오픈", "런칭", "신규 상품"]),
+    (4, ["신규 광고", "신규 노출", "광고 영역", "광고 유형", "지면", "노출 확대", "출시", "오픈", "런칭", "신규 상품"]),
     (3, ["변경", "개편", "정책", "심사", "가이드", "타겟팅", "소재"]),
     (2, ["기능", "추가", "확대", "개선", "BETA", "베타"]),
 ]
@@ -124,6 +124,34 @@ def select_slack_targets(pending, now=None):
     return candidates[:SLACK_MAX_ITEMS], max(0, len(candidates) - SLACK_MAX_ITEMS), later
 
 
+CLIPPING_SLACK_HEADLINES = 3
+
+
+def select_clipping(pending, now=None):
+    """나스미디어 뉴스클리핑은 개별 소식 대신 '📰 업계 소식' 한 단락으로 헤드라인 몇 줄만 붙인다.
+    발송 주차(월~일) 시작일 이후에 올라온 가장 최근 클리핑 1건 (보통 월요일에 지난주분이 올라옴)."""
+    now = now or datetime.now(KST)
+    week_start, _ = _week_range(now)
+    sent = load_sent_urls()
+    clips = [n for n in pending if n.get("platform") == CLIPPING_PLATFORM
+             and (n.get("date") or "") >= week_start and n.get("url") not in sent and n.get("highlights")]
+    return max(clips, key=lambda n: n["date"]) if clips else None
+
+
+def _clipping_section(clip):
+    lines = []
+    for h in clip.get("highlights", []):
+        headline = (h.get("headline") or "").strip()
+        if not headline or headline.startswith("…"):
+            continue
+        lines.append(f"• [{h['platform']}] {headline}")
+        if len(lines) >= CLIPPING_SLACK_HEADLINES:
+            break
+    if not lines:
+        return ""
+    return f"📰 업계 소식 (<{clip['url']}|나스미디어 뉴스클리핑>)\n" + "\n".join(lines)
+
+
 def _slack_item_line(n):
     mark = "⚠️ " if is_important_title(n["title"]) else ""
     return f"• {mark}<{n['url']}|[{n['platform']}]> {n['title']}"
@@ -145,11 +173,15 @@ def _slack_allowed(n):
     if any(p.search(n.get("title") or "") for p in SLACK_EXCLUDED_TITLE_PATTERNS):
         return False
     if n.get("platform") == "카카오모먼트":
-        return (n.get("title") or "").lstrip().startswith(KAKAO_SLACK_TAGS)
+        title = (n.get("title") or "").lstrip()
+        # [시스템] 공지 중 기능 종료/중단처럼 집행에 직접 영향 주는 것은 예외로 포함
+        if title.startswith("[시스템]") and any(k in title for k in ("종료", "중단", "폐지")):
+            return True
+        return title.startswith(KAKAO_SLACK_TAGS)
     return True
 
 
-def notify_slack(newly_added, skipped_count=0):
+def notify_slack(newly_added, skipped_count=0, clipping=None):
     """고른 소식(select_slack_targets 결과)을 Slack으로 보낸다. 성공하면 True."""
     if not SLACK_WEBHOOK_URL or not newly_added:
         return False
@@ -168,6 +200,10 @@ def notify_slack(newly_added, skipped_count=0):
         sections.append("🆕 신상품\n" + "\n".join(_slack_item_line(n) for n in launch))
     if updates:
         sections.append("🚩 업데이트\n" + "\n".join(_slack_item_line(n) for n in updates))
+    if clipping:
+        clip_text = _clipping_section(clipping)
+        if clip_text:
+            sections.append(clip_text)
 
     text = (
         f"*📌 매체 신규 소식 {period} {len(targets)}건*\n\n"
@@ -735,8 +771,19 @@ def run():
     existing = {}
     if NOTICES_PATH.exists():
         existing = json.loads(NOTICES_PATH.read_text(encoding="utf-8"))
-    replaced = crawled_platforms | {old for old, cur in LEGACY_PLATFORM_NAMES.items() if cur in crawled_platforms}
-    kept = [n for n in existing.get("notices", []) if n.get("platform") not in replaced]
+    # 지난 소식은 지우지 않고 계속 쌓는다 (대시보드에서 8월부터 월별로 다 볼 수 있어야 함).
+    # 매체 목록 페이지는 최근 글 몇 개만 보여줘서, 예전엔 크롤링할 때마다 오래된 글이 밀려나 사라졌다.
+    # 이번에 새로 받은 글(같은 URL)은 최신 내용으로 덮어쓰고, 목록에서 밀려난 예전 글은 그대로 둔다.
+    fresh_urls = {n.get("url") for n in fresh_notices}
+    kept = []
+    for n in existing.get("notices", []):
+        if n.get("url") in fresh_urls:
+            continue
+        if n.get("platform") in LEGACY_PLATFORM_NAMES:
+            n["platform"] = LEGACY_PLATFORM_NAMES[n["platform"]]
+        if n.get("platform") in crawled_platforms:
+            n["is_new"] = False  # 목록에서 빠진 글은 더 이상 NEW가 아님
+        kept.append(n)
     existing_urls = {n.get("url") for n in existing.get("notices", [])}
 
     all_notices = kept + fresh_notices

@@ -13,6 +13,8 @@
     5. git add . && git commit -m "카카오 공지 갱신" && git push
 """
 import json
+
+from crawler import _slack_allowed as _crawler_slack_allowed
 from pathlib import Path
 from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
@@ -32,6 +34,10 @@ PLATFORM_NAME = "카카오모먼트"
 LIST_URL = "https://lounge-board.kakao.com/bulletin/list?serviceType=KAKAOMOMENT"
 # 공지별 상세 주소 (로그인한 브라우저에서 열림). 공지마다 URL이 달라야 Slack 중복 발송 방지가 제대로 동작한다.
 DETAIL_URL = "https://lounge-board.kakao.com/bulletin/{id}?serviceType=KAKAOMOMENT"
+
+
+def crawler_allowed(n):
+    return _crawler_slack_allowed({**n, "platform": PLATFORM_NAME})
 
 
 def load_json(path: Path, default):
@@ -86,7 +92,7 @@ def run():
     # 슬랙에는 제목이 [플랫폼]/[상품]으로 시작하는 것만 보낸다 (crawler.KAKAO_SLACK_TAGS와 동일 기준)
     newly_added = [n for n in kakao_notices
                    if n["id"] not in known_ids and n["date"] >= cutoff
-                   and n["title"].startswith(("[플랫폼]", "[상품]"))]
+                   and crawler_allowed(n)]
     if newly_added:
         pending = load_json(PENDING_SLACK_PATH, [])
         pending_ids = {(x.get("platform"), x.get("id")) for x in pending}

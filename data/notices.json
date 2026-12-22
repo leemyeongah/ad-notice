@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T11:10:15+09:00",
-  "new_count": 28,
+  "generated_at": "2026-12-22T11:12:17+09:00",
+  "new_count": 27,
   "notices": [
     {
       "id": 36256,
@@ -89,6 +89,26 @@
       "platform": "토스애즈"
     },
     {
+      "id": 101162,
+      "title": "라운지AI 실시간 자동답변 오픈 안내 (12/21)",
+      "category": "시스템/개선",
+      "date": "2026-12-21",
+      "is_pinned": false,
+      "is_new": true,
+      "url": "https://lounge-board.kakao.com/bulletin/101162?serviceType=KAKAOMOMENT",
+      "platform": "카카오모먼트"
+    },
+    {
+      "id": 101161,
+      "title": "[상품] 받은 선물 개편에 따른 디스플레이 광고 유형 확대 안내 (12/22)",
+      "category": "상품/서비스",
+      "date": "2026-12-18",
+      "is_pinned": false,
+      "is_new": true,
+      "url": "https://lounge-board.kakao.com/bulletin/101161?serviceType=KAKAOMOMENT",
+      "platform": "카카오모먼트"
+    },
+    {
       "id": 35978,
       "title": "[안내] 네이버 비즈니스 아이디 출시에 따른 네이버애즈 지원 안내 (2026년 12월 16일 출시)",
       "category": "전체",
@@ -98,6 +118,16 @@
       "url": "https://ads.naver.com/notice/35978",
       "excerpt": "안녕하세요. 네이버애즈 운영자입니다. ​ 2026년 12월 16일(수) 네이버 비즈니스 아이디가 출시되었으며, 네이버애즈에서도 비즈니스 아이디를 단체 아이디와 동일하게 이용하실 수 있습니다. 기존 네이버 아이디와 단체 아이디로 이용 중이신 광고주·파트너사께서는 별도로 하실 일이 없으며, 기존 이용 방식에도 변경이 없습니다. ​ 비즈니스 아이디로 이용하시는 경우 참고하실 수 있도록 안내드립니다. 비즈니스 아이디의 상세 내용은 네이버 회원정보 고객센터 도움말에서 확인하실 수 있습니다. ​ 이용 안내 구분 내용 회원 가입 비즈니스 아이디",
       "platform": "네이버 광고"
+    },
+    {
+      "id": 101160,
+      "title": "[시스템] 카카오톡 채널 정보성 메시지 전환 데이터 활용 종료 (12/30)",
+      "category": "시스템/개선",
+      "date": "2026-12-17",
+      "is_pinned": false,
+      "is_new": true,
+      "url": "https://lounge-board.kakao.com/bulletin/101160?serviceType=KAKAOMOMENT",
+      "platform": "카카오모먼트"
     },
     {
       "id": 36144,
@@ -144,16 +174,6 @@
       "platform": "네이버 광고"
     },
     {
-      "id": 101156,
-      "title": "[시스템오류] 일부 광고 보고서 집계 누락 및 광고비 과금 재처리 안내",
-      "category": "오류/장애",
-      "date": "2026-12-15",
-      "is_pinned": false,
-      "is_new": true,
-      "url": "https://lounge-board.kakao.com/bulletin/101156?serviceType=KAKAOMOMENT",
-      "platform": "카카오모먼트"
-    },
-    {
       "id": 26332,
       "title": "집행 중 소재 수정 기능 안내",
       "excerpt": "집행 중인 소재를 끄지 않고 수정할 수 있어요심사 제출한 소재를 수정하는 방식이 바뀌어요.소재를 새로 만들지 않아도, 문구·이미지·연결 페이지를 바로 수정해 심사받을 수 있어요.수정한 내용이 승인되기 전까지는 지금 노출 중인 내용이 그대로 노출돼요.변경 일시2026년 12월 22일(화)변경 사항 요약구분현재변경 후심사 제출한 소재 수정수정 불가소재 수정 후 재심사 신청 가능심사 중 노출새 소재가 승인될 때까지 노출 없음가장 최근 승인받은 내용으로 계속 노출소재 화면소재 하나의 내용만 확인'원본 소재'와 '수정한 소재' 탭으로 나눠 ",
@@ -163,6 +183,16 @@
       "is_new": false,
       "url": "https://tossads.toss.im/notice/26332",
       "platform": "토스애즈"
+    },
+    {
+      "id": 101156,
+      "title": "[시스템오류] 일부 광고 보고서 집계 누락 및 광고비 과금 재처리 안내",
+      "category": "오류/장애",
+      "date": "2026-12-15",
+      "is_pinned": false,
+      "is_new": false,
+      "url": "https://lounge-board.kakao.com/bulletin/101156?serviceType=KAKAOMOMENT",
+      "platform": "카카오모먼트"
     },
     {
       "id": 36115,
@@ -234,7 +264,7 @@
       "category": "상품/서비스",
       "date": "2026-12-11",
       "is_pinned": false,
-      "is_new": true,
+      "is_new": false,
       "url": "https://lounge-board.kakao.com/bulletin/101148?serviceType=KAKAOMOMENT",
       "platform": "카카오모먼트"
     },
@@ -244,18 +274,8 @@
       "category": "시스템/개선",
       "date": "2026-12-11",
       "is_pinned": false,
-      "is_new": true,
+      "is_new": false,
       "url": "https://lounge-board.kakao.com/bulletin/101147?serviceType=KAKAOMOMENT",
-      "platform": "카카오모먼트"
-    },
-    {
-      "id": 101143,
-      "title": "[공지] 카카오비즈니스 이용약관 개정 안내(12/17)",
-      "category": "공지/이벤트",
-      "date": "2026-12-10",
-      "is_pinned": false,
-      "is_new": true,
-      "url": "https://lounge-board.kakao.com/bulletin/101143?serviceType=KAKAOMOMENT",
       "platform": "카카오모먼트"
     },
     {
@@ -298,6 +318,16 @@
       "is_new": false,
       "url": "https://tossads.toss.im/notice/26318",
       "platform": "토스애즈"
+    },
+    {
+      "id": 101143,
+      "title": "[공지] 카카오비즈니스 이용약관 개정 안내(12/17)",
+      "category": "공지/이벤트",
+      "date": "2026-12-10",
+      "is_pinned": false,
+      "is_new": false,
+      "url": "https://lounge-board.kakao.com/bulletin/101143?serviceType=KAKAOMOMENT",
+      "platform": "카카오모먼트"
     },
     {
       "id": 35979,
@@ -348,16 +378,6 @@
       "is_pinned": false,
       "is_new": true,
       "url": "https://lounge-board.kakao.com/bulletin/101121?serviceType=KAKAOMOMENT",
-      "platform": "카카오모먼트"
-    },
-    {
-      "id": 101138,
-      "title": "[카카오모먼트] 대시보드 / 보고서 집계 기준(광고 집행일) 선택 기능 추가 안내",
-      "category": "공지/이벤트",
-      "date": "2026-12-07",
-      "is_pinned": false,
-      "is_new": true,
-      "url": "https://lounge-board.kakao.com/bulletin/101138?serviceType=KAKAOMOMENT",
       "platform": "카카오모먼트"
     },
     {
@@ -431,6 +451,16 @@
       "platform": "나스미디어 뉴스클리핑"
     },
     {
+      "id": 101138,
+      "title": "[카카오모먼트] 대시보드 / 보고서 집계 기준(광고 집행일) 선택 기능 추가 안내",
+      "category": "공지/이벤트",
+      "date": "2026-12-07",
+      "is_pinned": false,
+      "is_new": true,
+      "url": "https://lounge-board.kakao.com/bulletin/101138?serviceType=KAKAOMOMENT",
+      "platform": "카카오모먼트"
+    },
+    {
       "id": 35877,
       "title": "검색광고 '반응수' 지표 제공 종료 안내",
       "category": "전체",
@@ -439,16 +469,6 @@
       "is_new": false,
       "url": "https://ads.naver.com/notice/35877",
       "platform": "네이버 광고"
-    },
-    {
-      "id": 101134,
-      "title": "[계산서] 2026년 11월 세금계산서 발행 및 수정발행 안내",
-      "category": "회계",
-      "date": "2026-12-03",
-      "is_pinned": false,
-      "is_new": true,
-      "url": "https://lounge-board.kakao.com/bulletin/101134?serviceType=KAKAOMOMENT",
-      "platform": "카카오모먼트"
     },
     {
       "id": 35824,
@@ -499,6 +519,16 @@
       "is_new": false,
       "url": "https://ads.naver.com/notice/35882",
       "platform": "네이버 광고"
+    },
+    {
+      "id": 101134,
+      "title": "[계산서] 2026년 11월 세금계산서 발행 및 수정발행 안내",
+      "category": "회계",
+      "date": "2026-12-03",
+      "is_pinned": false,
+      "is_new": true,
+      "url": "https://lounge-board.kakao.com/bulletin/101134?serviceType=KAKAOMOMENT",
+      "platform": "카카오모먼트"
     },
     {
       "id": 35807,
@@ -561,26 +591,6 @@
       "is_new": false,
       "url": "https://tossads.toss.im/notice/26218",
       "platform": "토스애즈"
-    },
-    {
-      "id": 101131,
-      "title": "[상품] 동영상 네이티브 4:5 비율 소재 추가 지원 안내",
-      "category": "상품/서비스",
-      "date": "2026-11-30",
-      "is_pinned": false,
-      "is_new": true,
-      "url": "https://lounge-board.kakao.com/bulletin/101131?serviceType=KAKAOMOMENT",
-      "platform": "카카오모먼트"
-    },
-    {
-      "id": 101130,
-      "title": "[상품] 디스플레이 광고 > 프로필 URL 채널 연동 기능 변경 안내 (12/2)",
-      "category": "상품/서비스",
-      "date": "2026-11-30",
-      "is_pinned": false,
-      "is_new": true,
-      "url": "https://lounge-board.kakao.com/bulletin/101130?serviceType=KAKAOMOMENT",
-      "platform": "카카오모먼트"
     },
     {
       "id": 35801,
@@ -646,6 +656,26 @@
       "platform": "토스애즈"
     },
     {
+      "id": 101131,
+      "title": "[상품] 동영상 네이티브 4:5 비율 소재 추가 지원 안내",
+      "category": "상품/서비스",
+      "date": "2026-11-30",
+      "is_pinned": false,
+      "is_new": true,
+      "url": "https://lounge-board.kakao.com/bulletin/101131?serviceType=KAKAOMOMENT",
+      "platform": "카카오모먼트"
+    },
+    {
+      "id": 101130,
+      "title": "[상품] 디스플레이 광고 > 프로필 URL 채널 연동 기능 변경 안내 (12/2)",
+      "category": "상품/서비스",
+      "date": "2026-11-30",
+      "is_pinned": false,
+      "is_new": true,
+      "url": "https://lounge-board.kakao.com/bulletin/101130?serviceType=KAKAOMOMENT",
+      "platform": "카카오모먼트"
+    },
+    {
       "id": 35727,
       "title": "2026년 11월 세무일자의 세금계산서 발행일 안내",
       "category": "전체",
@@ -664,26 +694,6 @@
       "is_new": false,
       "url": "https://ads.naver.com/notice/35744",
       "platform": "네이버 광고"
-    },
-    {
-      "id": 101129,
-      "title": "[상품] 상품 카탈로그>URL 설정에 따른 카카오쇼핑 지면 노출 안내 (12/2)",
-      "category": "상품/서비스",
-      "date": "2026-11-26",
-      "is_pinned": false,
-      "is_new": true,
-      "url": "https://lounge-board.kakao.com/bulletin/101129?serviceType=KAKAOMOMENT",
-      "platform": "카카오모먼트"
-    },
-    {
-      "id": 101127,
-      "title": "[시스템] 자동입찰 비용 목표 동작 변경 및 상태 표기 개선 안내 (12/2)",
-      "category": "시스템/개선",
-      "date": "2026-11-26",
-      "is_pinned": false,
-      "is_new": true,
-      "url": "https://lounge-board.kakao.com/bulletin/101127?serviceType=KAKAOMOMENT",
-      "platform": "카카오모먼트"
     },
     {
       "id": 35690,
@@ -705,6 +715,36 @@
       "is_new": false,
       "url": "https://tossads.toss.im/notice/26184",
       "platform": "토스애즈"
+    },
+    {
+      "id": 35660,
+      "title": "파워컨텐츠 UX 변경 안내",
+      "category": "전체",
+      "date": "2026-11-26",
+      "is_pinned": false,
+      "is_new": false,
+      "url": "https://ads.naver.com/notice/35660",
+      "platform": "네이버 광고"
+    },
+    {
+      "id": 101129,
+      "title": "[상품] 상품 카탈로그>URL 설정에 따른 카카오쇼핑 지면 노출 안내 (12/2)",
+      "category": "상품/서비스",
+      "date": "2026-11-26",
+      "is_pinned": false,
+      "is_new": true,
+      "url": "https://lounge-board.kakao.com/bulletin/101129?serviceType=KAKAOMOMENT",
+      "platform": "카카오모먼트"
+    },
+    {
+      "id": 101127,
+      "title": "[시스템] 자동입찰 비용 목표 동작 변경 및 상태 표기 개선 안내 (12/2)",
+      "category": "시스템/개선",
+      "date": "2026-11-26",
+      "is_pinned": false,
+      "is_new": true,
+      "url": "https://lounge-board.kakao.com/bulletin/101127?serviceType=KAKAOMOMENT",
+      "platform": "카카오모먼트"
     },
     {
       "id": 26164,
@@ -775,6 +815,16 @@
       "platform": "나스미디어 뉴스클리핑"
     },
     {
+      "id": 35650,
+      "title": "네이버 '신제품검색' 202651회차 1개 키워드그룹 추가 안내",
+      "category": "검색광고",
+      "date": "2026-11-23",
+      "is_pinned": false,
+      "is_new": false,
+      "url": "https://ads.naver.com/notice/35650",
+      "platform": "네이버 광고"
+    },
+    {
       "id": 101119,
       "title": "[상품] 카카오톡 > 숏폼 광고 노출 위치 변경 안내 (11/23 예정)",
       "category": "상품/서비스",
@@ -782,16 +832,6 @@
       "is_pinned": false,
       "is_new": true,
       "url": "https://lounge-board.kakao.com/bulletin/101119?serviceType=KAKAOMOMENT",
-      "platform": "카카오모먼트"
-    },
-    {
-      "id": 101116,
-      "title": "[상품] 카카오 비즈보드 오픈채팅 CPT 상품 정식 출시 안내",
-      "category": "상품/서비스",
-      "date": "2026-11-19",
-      "is_pinned": false,
-      "is_new": true,
-      "url": "https://lounge-board.kakao.com/bulletin/101116?serviceType=KAKAOMOMENT",
       "platform": "카카오모먼트"
     },
     {
@@ -814,6 +854,16 @@
       "platform": "나스미디어 광고상품업데이트"
     },
     {
+      "id": 101116,
+      "title": "[상품] 카카오 비즈보드 오픈채팅 CPT 상품 정식 출시 안내",
+      "category": "상품/서비스",
+      "date": "2026-11-19",
+      "is_pinned": false,
+      "is_new": true,
+      "url": "https://lounge-board.kakao.com/bulletin/101116?serviceType=KAKAOMOMENT",
+      "platform": "카카오모먼트"
+    },
+    {
       "id": 26108,
       "title": "일주일 방문 미션(협력광고) 라이브 상품 담기 오픈 안내",
       "excerpt": "안녕하세요, 토스애즈입니다.2026년 11월 18일, 일주일 방문 미션(협력광고)에 새 미션 유형 '라이브 상품 담기'가 오픈됩니다.상품 안내1. 오픈 일정2026년 11월 18일 14시 30분 ~11월 18일 14시 30분부터 일주일 방문 미션(협력광고) 소재를 등록할 때 '라이브 상품 담기'를 선택할 수 있습니다.올리브영에 입점 + 올영라이브 방송이 예약된 브랜드만 집행할 수 있습니다.2. '라이브 상품 담기' 소개라이브 상품 담기는 올리브영 라이브 방송에 나오는 브랜드 상품을 사용자가 장바구니에 담도록 하는 미션입니다.라이브 ",
@@ -823,6 +873,16 @@
       "is_new": false,
       "url": "https://tossads.toss.im/notice/26108",
       "platform": "토스애즈"
+    },
+    {
+      "id": 35577,
+      "title": "(수정2) [파워링크] 확장검색 제외 검색어 ‘단어 포함’ 기능 안내",
+      "category": "검색광고",
+      "date": "2026-11-18",
+      "is_pinned": false,
+      "is_new": false,
+      "url": "https://ads.naver.com/notice/35577",
+      "platform": "네이버 광고"
     },
     {
       "id": 35479,
@@ -875,6 +935,17 @@
       "platform": "나스미디어 뉴스클리핑"
     },
     {
+      "id": 26094,
+      "title": "잠재고객 모으기 ‘리드폼’ (구.고객 수집 양식) 관리·심사 방식 변경 안내",
+      "excerpt": "잠재고객 모으기 ‘리드폼’(구. 고객 수집 양식) 관리·심사 방식이 바뀌어요잠재고객 모으기 캠페인(토스 리드폼)에서 리드폼을 관리하고 심사하는 방식이 바뀌어요.리드폼을 소재와 따로 만들고 심사받을 수 있고, 리드폼 하나를 여러 소재에 연결해 쓸 수 있어요.지금 집행 중인 캠페인과 소재는 그대로 유지돼요. 다만 일부 임시 저장 소재는 리드폼을 다시 연결해야 하니 아래 내용을 미리 확인해주세요.※ 이번 변경과 함께 '고객 수집 양식'의 이름이 '리드폼'으로 바뀌어요.변경 일시2026년 11월 26일(목) 오후 7시변경 사항 요약구분현재",
+      "category": "공지",
+      "date": "2026-11-13",
+      "is_pinned": true,
+      "is_new": false,
+      "url": "https://tossads.toss.im/notice/26094",
+      "platform": "토스애즈"
+    },
+    {
       "id": 101110,
       "title": "[행사] 카카오 비즈니스 페어 2026 참가 신청 안내",
       "category": "공지/이벤트",
@@ -893,17 +964,6 @@
       "is_new": false,
       "url": "https://lounge-board.kakao.com/bulletin/101111?serviceType=KAKAOMOMENT",
       "platform": "카카오모먼트"
-    },
-    {
-      "id": 26094,
-      "title": "잠재고객 모으기 ‘리드폼’ (구.고객 수집 양식) 관리·심사 방식 변경 안내",
-      "excerpt": "잠재고객 모으기 ‘리드폼’(구. 고객 수집 양식) 관리·심사 방식이 바뀌어요잠재고객 모으기 캠페인(토스 리드폼)에서 리드폼을 관리하고 심사하는 방식이 바뀌어요.리드폼을 소재와 따로 만들고 심사받을 수 있고, 리드폼 하나를 여러 소재에 연결해 쓸 수 있어요.지금 집행 중인 캠페인과 소재는 그대로 유지돼요. 다만 일부 임시 저장 소재는 리드폼을 다시 연결해야 하니 아래 내용을 미리 확인해주세요.※ 이번 변경과 함께 '고객 수집 양식'의 이름이 '리드폼'으로 바뀌어요.변경 일시2026년 11월 26일(목) 오후 7시변경 사항 요약구분현재",
-      "category": "공지",
-      "date": "2026-11-13",
-      "is_pinned": true,
-      "is_new": false,
-      "url": "https://tossads.toss.im/notice/26094",
-      "platform": "토스애즈"
     },
     {
       "id": 26092,
@@ -965,14 +1025,15 @@
       "platform": "나스미디어 뉴스클리핑"
     },
     {
-      "id": 101096,
-      "title": "[공지] 픽셀,SDK 도메인 변경에 따른 업데이트 요청 안내(~12/31)",
-      "category": "공지/이벤트",
-      "date": "2026-11-05",
-      "is_pinned": true,
+      "id": "/business/ko/blog/tiktok-symphony-ai-creative-suite",
+      "title": "Meet TikTok Symphony, our creative AI suite",
+      "excerpt": "Powered by generative AI, our new suite of creative solutions is designed to enhance every step of your TikTok content creation journey.",
+      "category": "공지사항",
+      "date": "2026-11-08",
+      "is_pinned": false,
       "is_new": false,
-      "url": "https://lounge-board.kakao.com/bulletin/101096?serviceType=KAKAOMOMENT",
-      "platform": "카카오모먼트"
+      "url": "https://ads.tiktok.com/business/ko/blog/tiktok-symphony-ai-creative-suite",
+      "platform": "틱톡 for Business"
     },
     {
       "id": 34852,
@@ -983,6 +1044,16 @@
       "is_new": false,
       "url": "https://ads.naver.com/notice/34852",
       "platform": "네이버 광고"
+    },
+    {
+      "id": 101096,
+      "title": "[공지] 픽셀,SDK 도메인 변경에 따른 업데이트 요청 안내(~12/31)",
+      "category": "공지/이벤트",
+      "date": "2026-11-05",
+      "is_pinned": true,
+      "is_new": false,
+      "url": "https://lounge-board.kakao.com/bulletin/101096?serviceType=KAKAOMOMENT",
+      "platform": "카카오모먼트"
     },
     {
       "id": "/business/ko/blog/pangle-event-2026",
@@ -1316,24 +1387,15 @@
       "platform": "네이버 광고"
     },
     {
-      "id": 101057,
-      "title": "[상품] 카카오톡 서브 디바이스 내 광고 노출 확대 안내 (10/19)",
-      "category": "상품/서비스",
-      "date": "2026-10-12",
+      "id": 25718,
+      "title": "잠재고객 모으기 정보 확인 화면 변경사항 안내",
+      "excerpt": "안녕하세요, 토스애즈입니다.잠재고객 모으기 캠페인에서 사용자가 제출 전 정보를 확인하는 '정보 확인 화면'이 10월 16일(금) 오후 3시부터 변경되어 사용자가 직접 수정할 수 있는 항목이 이메일 주소로 한정되고, 디자인이 개선됩니다.이런 점이 좋아집니다더 정확한 리드를 받으실 수 있습니다.이름, 성별, 생년월일, 휴대전화번호는 토스에 등록된 정보가 수정 없이 그대로 전달됩니다. 사용자가 임의로 고친 정보로 연락하게 되는 상황을 줄일 수 있습니다.주요 변경 사항구분기존 변경 후사용자 수정 가능 항목이름, 성별, 생년월일, 이메일 주",
+      "category": "공지",
+      "date": "2026-10-13",
       "is_pinned": false,
       "is_new": false,
-      "url": "https://lounge-board.kakao.com/bulletin/101057?serviceType=KAKAOMOMENT",
-      "platform": "카카오모먼트"
-    },
-    {
-      "id": 101055,
-      "title": "[안내] 10월 카카오비즈니스 세미나 일정",
-      "category": "공지/이벤트",
-      "date": "2026-10-12",
-      "is_pinned": false,
-      "is_new": false,
-      "url": "https://lounge-board.kakao.com/bulletin/101055?serviceType=KAKAOMOMENT",
-      "platform": "카카오모먼트"
+      "url": "https://tossads.toss.im/notice/25718",
+      "platform": "토스애즈"
     },
     {
       "id": 34656,
@@ -1387,6 +1449,26 @@
       "platform": "나스미디어 뉴스클리핑"
     },
     {
+      "id": 101057,
+      "title": "[상품] 카카오톡 서브 디바이스 내 광고 노출 확대 안내 (10/19)",
+      "category": "상품/서비스",
+      "date": "2026-10-12",
+      "is_pinned": false,
+      "is_new": false,
+      "url": "https://lounge-board.kakao.com/bulletin/101057?serviceType=KAKAOMOMENT",
+      "platform": "카카오모먼트"
+    },
+    {
+      "id": 101055,
+      "title": "[안내] 10월 카카오비즈니스 세미나 일정",
+      "category": "공지/이벤트",
+      "date": "2026-10-12",
+      "is_pinned": false,
+      "is_new": false,
+      "url": "https://lounge-board.kakao.com/bulletin/101055?serviceType=KAKAOMOMENT",
+      "platform": "카카오모먼트"
+    },
+    {
       "id": 28168,
       "title": "(수정10) 플레이스광고 디지털옥외광고(ADVoost Screen) 상품 출시 안내",
       "category": "디지털옥외광고",
@@ -1397,6 +1479,28 @@
       "platform": "네이버 광고"
     },
     {
+      "id": 25708,
+      "title": "잠재고객 모으기·앱 설치 유도하기 이전 버전 캠페인 운영 종료 안내",
+      "excerpt": "안녕하세요, 토스애즈입니다.잠재고객 모으기와 앱 설치 유도하기 캠페인 중 이전 버전으로 운영 중인 캠페인이 2026년 11월 9일(월)에 종료될 예정입니다.1. 종료 일시2026년 11월 9일(월) 오후 7시종료 일시 이후 대상 캠페인은 집행이 자동으로 중단됩니다.집행이 중단된 캠페인은 다시 운영할 수 없습니다.2. 운영 종료 대상1) 잠재고객 모으기 > 토스 양식 사용2026년 9월 15일 이전에 생성된 캠페인소개 화면이 포함되지 않은 고객 수집 양식을 사용하는 캠페인변경 전 소개 화면이 포함된 고객 수집 양식을 사용하는 캠페인2",
+      "category": "공지",
+      "date": "2026-10-08",
+      "is_pinned": false,
+      "is_new": false,
+      "url": "https://tossads.toss.im/notice/25708",
+      "platform": "토스애즈"
+    },
+    {
+      "id": 25700,
+      "title": "[토스애즈] 광고 성과 조회 Open API 출시 안내",
+      "excerpt": "안녕하세요, 토스애즈입니다.2026년 10월 6일부터 토스애즈 개발자센터를 통해 Open API를 이용하실 수 있습니다.어떤 기능인가요?토스애즈 Open API는 광고주센터에 접속하지 않아도, 광고 성과 데이터를 원하는 주기마다 자동으로 받아볼 수 있는 기능입니다.사내 시스템이나 자주 쓰는 분석 툴에 토스애즈 성과 데이터를 바로 연결할 수 있어, 매번 리포트를 내려받는 번거로움을 줄일 수 있습니다.Open API로 조회한 성과는 같은 조건으로 조회한 광고주센터 맞춤 보고서와 같은 데이터와 기준으로 집계됩니다.무엇을 할 수 있나요?A",
+      "category": "공지",
+      "date": "2026-10-07",
+      "is_pinned": false,
+      "is_new": false,
+      "url": "https://tossads.toss.im/notice/25700",
+      "platform": "토스애즈"
+    },
+    {
       "id": 101047,
       "title": "[상품] 참여형 광고 PC 지면 업데이트 사항 안내",
       "category": "상품/서비스",
@@ -1404,26 +1508,6 @@
       "is_pinned": false,
       "is_new": false,
       "url": "https://lounge-board.kakao.com/bulletin/101047?serviceType=KAKAOMOMENT",
-      "platform": "카카오모먼트"
-    },
-    {
-      "id": 101045,
-      "title": "[상품] 카카오 커머스 > 상품 카탈로그 캠페인 노출 지면 확장 안내 (10/7)",
-      "category": "상품/서비스",
-      "date": "2026-10-06",
-      "is_pinned": false,
-      "is_new": false,
-      "url": "https://lounge-board.kakao.com/bulletin/101045?serviceType=KAKAOMOMENT",
-      "platform": "카카오모먼트"
-    },
-    {
-      "id": 101043,
-      "title": "[계산서] 2026년 3분기 (7월~9월)세금계산서 발행 및 수정발행 안내",
-      "category": "회계",
-      "date": "2026-10-06",
-      "is_pinned": false,
-      "is_new": false,
-      "url": "https://lounge-board.kakao.com/bulletin/101043?serviceType=KAKAOMOMENT",
       "platform": "카카오모먼트"
     },
     {
@@ -1480,13 +1564,23 @@
       "platform": "나스미디어 뉴스클리핑"
     },
     {
-      "id": 101042,
-      "title": "[상품] 비즈니스폼 랜딩 유형 및 비즈니스폼 연동 관리 지원 종료 안내(11/3)",
+      "id": 101045,
+      "title": "[상품] 카카오 커머스 > 상품 카탈로그 캠페인 노출 지면 확장 안내 (10/7)",
       "category": "상품/서비스",
-      "date": "2026-10-02",
+      "date": "2026-10-06",
       "is_pinned": false,
       "is_new": false,
-      "url": "https://lounge-board.kakao.com/bulletin/101042?serviceType=KAKAOMOMENT",
+      "url": "https://lounge-board.kakao.com/bulletin/101045?serviceType=KAKAOMOMENT",
+      "platform": "카카오모먼트"
+    },
+    {
+      "id": 101043,
+      "title": "[계산서] 2026년 3분기 (7월~9월)세금계산서 발행 및 수정발행 안내",
+      "category": "회계",
+      "date": "2026-10-06",
+      "is_pinned": false,
+      "is_new": false,
+      "url": "https://lounge-board.kakao.com/bulletin/101043?serviceType=KAKAOMOMENT",
       "platform": "카카오모먼트"
     },
     {
@@ -1500,6 +1594,26 @@
       "platform": "네이버 광고"
     },
     {
+      "id": 101042,
+      "title": "[상품] 비즈니스폼 랜딩 유형 및 비즈니스폼 연동 관리 지원 종료 안내(11/3)",
+      "category": "상품/서비스",
+      "date": "2026-10-02",
+      "is_pinned": false,
+      "is_new": false,
+      "url": "https://lounge-board.kakao.com/bulletin/101042?serviceType=KAKAOMOMENT",
+      "platform": "카카오모먼트"
+    },
+    {
+      "id": 34475,
+      "title": "네이버웹툰 보장형 광고 상품명 변경 안내",
+      "category": "보장형 디스플레이 광고",
+      "date": "2026-10-01",
+      "is_pinned": false,
+      "is_new": false,
+      "url": "https://ads.naver.com/notice/34475",
+      "platform": "네이버 광고"
+    },
+    {
       "id": "/business/ko/blog/kantar-media-reactions",
       "title": "틱톡, 마케터들이 향후 광고비를 늘릴 계획인 플랫폼 1위·재미있고 즐거운 광고 플랫폼 1위",
       "excerpt": "Kantar의 연례 Media Reactions 보고서는 틱톡이 미디어 계획에 어떤 변화를 만들고 전 세계 오디언스와 어떻게 소통하고 있는지 새롭게 조명합니다.",
@@ -1509,6 +1623,77 @@
       "is_new": false,
       "url": "https://ads.tiktok.com/business/ko/blog/kantar-media-reactions",
       "platform": "틱톡 for Business"
+    },
+    {
+      "id": 25680,
+      "title": "채널톡 상담 운영 시간 변경 안내",
+      "excerpt": "안녕하세요, 토스애즈입니다.항상 토스애즈를 이용해주시는 광고주 여러분께 진심으로 감사드립니다.보다 원활한 상담 서비스를 제공하기 위해 채널톡 상담 운영 시간이 아래와 같이 변경될 예정으로 안내드립니다.적용 일시: 2026년 10월 1일 (목)변경 내용:기존 운영 시간 : 월~금 10:00 ~ 19:00 (주말, 공휴일 휴무)변경 운영 시간 : 월~금 10:00 ~ 18:00 (주말, 공휴일 휴무)변경된 운영 시간을 확인하시어 상담 이용 시 참고 부탁드립니다.감사합니다.토스애즈 드림",
+      "category": "공지",
+      "date": "2026-09-29",
+      "is_pinned": false,
+      "is_new": false,
+      "url": "https://tossads.toss.im/notice/25680",
+      "platform": "토스애즈"
+    },
+    {
+      "id": "/business/ko/blog/premier-agency-partners",
+      "title": "최고의 대행사를 더욱 돋보이게 — 'Premier Agency Partner'를 소개합니다",
+      "excerpt": "TikTok 에이전시 배지 프로그램을 2단계로 개편하여, 우수한 성과와 전문성을 갖춘 대행사의 차별화된 경쟁력을 부각합니다.",
+      "category": "공지사항",
+      "date": "2026-09-28",
+      "is_pinned": false,
+      "is_new": false,
+      "url": "https://ads.tiktok.com/business/ko/blog/premier-agency-partners",
+      "platform": "틱톡 for Business"
+    },
+    {
+      "id": "/entry/20260921-news-clipping",
+      "title": "2026년 9월 21일주 뉴스클리핑",
+      "excerpt": "한 주 간의 <mark>디지털 미디어와 마케팅</mark> 관련 주요 뉴스를 모아 전해드립니다. <mark>메타, AI 에이전트 '뮤즈' 미국 출시 후 흥행…한국 출시는 미정</mark> 뮤즈는 메타 AI 전담 조직 MSL이 개발한 AI 에이전트로 사용자 이메일, 캘린더, 브라우저와 연동되어 실생활 업무를 수행함. 기본 버전은 무료이며 매주 최대 1억 토큰 사용량이 제공되어 접근성이 용이함. 뮤즈는 노션 등 외부 플랫폼들과도 연결될 예정이며 메타 AI 글래스에도 탑재될 예정임. 🔗\"1주일마다 1억 토큰\"…메타 AI에이전트 '뮤즈' 돌풍 <mark>네이버 '클립', 쇼핑 전환 매출 5.8배 증가…콘텐츠·커머스 연계 강화</mark> 지난 8월 네이버 클립의 쇼핑 전환 매출이 전년 동월 대비 5.8배 증가했으며, 쇼핑커넥트 태그 발행량도 15.7배 늘어남. 네이버는 클립 콘텐츠를 네이버 쇼핑, 플레이스, 예약 등과 연결해 영상 시청에서 상품 구매와 장소 예약까지 이어지는 구조를 구축함. 네이버TV 콘텐츠 이전과 장편 영상 지원, 아시안게임 현장 콘텐츠 등을 통해 클립의 콘텐…",
+      "platforms": [
+        "네이버",
+        "메타"
+      ],
+      "category": "뉴스클리핑",
+      "date": "2026-09-28",
+      "is_pinned": false,
+      "is_new": false,
+      "url": "https://blog.nasmedia.co.kr/entry/20260921-news-clipping",
+      "highlights": [
+        {
+          "platform": "메타",
+          "headline": "메타, AI 에이전트 '뮤즈' 미국 출시 후 흥행…한국 출시는 미정"
+        },
+        {
+          "platform": "네이버",
+          "headline": "네이버 '클립', 쇼핑 전환 매출 5.8배 증가…콘텐츠·커머스 연계 강화"
+        },
+        {
+          "platform": "카카오",
+          "headline": "카카오, 멤버십 소프트런칭 오픈 알림 신청 시작…10월 1일 시범 출시"
+        },
+        {
+          "platform": "유튜브",
+          "headline": "유튜브, 먹방·다이어트 콘텐츠에 수익 창출 제한"
+        },
+        {
+          "platform": "네이버지도",
+          "headline": "네이버, 일본 맛집 탐색·예약 수요 급증…네이버지도까지 서비스 확대 추진"
+        },
+        {
+          "platform": "오픈AI",
+          "headline": "오픈AI, 'GPT-6 솔·루나' 출시…성능 높이고 API 가격 50% 인하"
+        },
+        {
+          "platform": "구글",
+          "headline": "구글, 음성·문화적 맥락까지 이해하는 '네이티브 오디오 AI' 고도화"
+        },
+        {
+          "platform": "카카오페이",
+          "headline": "카카오웹툰, 카카오페이지로 연내 통합"
+        }
+      ],
+      "platform": "나스미디어 뉴스클리핑"
     },
     {
       "id": 101035,
@@ -1531,15 +1716,26 @@
       "platform": "카카오모먼트"
     },
     {
-      "id": "/business/ko/blog/premier-agency-partners",
-      "title": "최고의 대행사를 더욱 돋보이게 — 'Premier Agency Partner'를 소개합니다",
-      "excerpt": "TikTok 에이전시 배지 프로그램을 2단계로 개편하여, 우수한 성과와 전문성을 갖춘 대행사의 차별화된 경쟁력을 부각합니다.",
-      "category": "공지사항",
-      "date": "2026-09-28",
+      "id": 34386,
+      "title": "[신규 노출 영역] 네이버+ > 카페 홈 피드 디스플레이광고/쇼핑검색광고 노출 안내",
+      "category": "디스플레이 광고",
+      "date": "2026-09-23",
       "is_pinned": false,
       "is_new": false,
-      "url": "https://ads.tiktok.com/business/ko/blog/premier-agency-partners",
-      "platform": "틱톡 for Business"
+      "url": "https://ads.naver.com/notice/34386",
+      "excerpt": "안녕하세요, 네이버 디스플레이 광고 운영자입니다. ​ 카페 APP/WEB 홈 피드 영역에 네이티브 이미지 피드 광고와 쇼핑검색광고가 신규 노출됩니다. 카페 진입 시 가장 먼저 만나는 홈 화면에서, 피드 스크롤에 따라 일정 간격으로 광고가 노출됩니다. 콘텐츠 탐색 흐름에 자연스럽게 녹아드는 신규 지면에서 더욱 효과적인 광고 성과를 경험해 보세요. ​ ​ ■ 적용 일정 - 2026년 9월 30일(수) 모바일 웹(mw) 배포 예정 - 2026년 10월 7일(수) 카페 앱(app) 배포 예정 * 상기 일정은 내부 사정에 따라 변동될 수 있",
+      "platform": "네이버 광고"
+    },
+    {
+      "id": 25674,
+      "title": "앱 설치 유도하기 캠페인 변경 사항 안내 (OS별 '광고 대상' 앱 등록, 소개 화면 직접 편집)",
+      "excerpt": "안녕하세요, 토스애즈입니다.2026년 10월 12일(월) 오후 3시부터 앱 설치 유도하기 캠페인의 세팅 방식이 변경됩니다.캠페인에서 광고할 앱을 Android 또는 iOS 중 하나로 등록해 선택하고, 소개 화면(브릿지 페이지)을 직접 입력·수정하실 수 있게 됩니다. 이에 따라 한쪽 OS에만 출시된 앱도 광고를 집행하실 수 있으며, 광고 고지 문구가 필요한 앱도 소개 화면에 문구를 넣어 집행하실 수 있습니다.기존에 운영 중이신 캠페인은 그대로 유지되지만, 10월 12일 이후에는 이전 버전으로 캠페인을 새로 만드시거나 광고세트·소재를 ",
+      "category": "공지",
+      "date": "2026-09-23",
+      "is_pinned": false,
+      "is_new": false,
+      "url": "https://tossads.toss.im/notice/25674",
+      "platform": "토스애즈"
     },
     {
       "id": 101032,
@@ -1562,6 +1758,36 @@
       "platform": "카카오모먼트"
     },
     {
+      "id": "/entry/2609adissue",
+      "title": "2026년 9월 - 네이버 모바일 광고주센터 리뉴얼 외",
+      "excerpt": "2026년 9월 디지털 미디어 애드 이슈 월간 디지털 미디어 상품 이슈와 주요 업데이트를 전해드립니다. 📢주요 이슈네이버, 모바일 광고주센터 리뉴얼 및 검색·디스플레이 광고 관리 지원네이버가 9월 16일 모바일 광고주센터를 리뉴얼하며 모바일 광고 관리 범위를 확대했습니다. 기존에는 모바일에서 일부 검색광고 관리가 가능했다면, 리뉴얼 이후에는 검색광고뿐 아니라 디스플레이 광고까지 모바일에서 통합 관리할 수 있습니다.새로운 모바일 통합 광고주센터에서는 광고 현황을 확인하고 캠페인 ON/OFF, 예산·입찰가 수정, 캠페인 검색 등 주요 운영 기능을 이용할 수 있습니다. 또한 대시보드에서 비즈머니 잔액과 광고비 집중 사용 캠페인, 공지사항 등을 확인할 수 ..",
+      "platforms": [
+        "네이버",
+        "카카오",
+        "당근",
+        "메타",
+        "구글",
+        "토스"
+      ],
+      "category": "광고 상품 업데이트",
+      "date": "2026-09-22",
+      "is_pinned": false,
+      "is_new": false,
+      "url": "https://blog.nasmedia.co.kr/entry/2609adissue",
+      "platform": "나스미디어 광고상품업데이트"
+    },
+    {
+      "id": 25670,
+      "title": "디스플레이 광고 형태 확대 안내",
+      "excerpt": "안녕하세요, 토스애즈입니다.9월 29일(화), 디스플레이 광고에서 노출되는 광고 형태가 추가됩니다.기존에 집행 중이신 캠페인과 소재는 그대로 유지됩니다. 캠페인 목적에 따라 준비하실 내용이 다르니 아래를 확인해 주세요.1. 변경 일시2026년 9월 29일(화) 오후 3시신규 지면은 지면별로 점진적으로 배포됩니다.2. 새롭게 노출되는 광고 형태9월 29일부터 새로운 광고 형태 4종이 추가됩니다.소재 등록 화면의 미리보기에서 아래 이름으로 실제 노출 모습을 확인하실 수 있습니다.소재광고 형태지원하는 소재 유형구매 유도하기(카탈로그 연동",
+      "category": "공지",
+      "date": "2026-09-22",
+      "is_pinned": false,
+      "is_new": false,
+      "url": "https://tossads.toss.im/notice/25670",
+      "platform": "토스애즈"
+    },
+    {
       "id": 101021,
       "title": "카카오비즈니스 이용약관 개정 안내 (9/29, 10/22)",
       "category": "공지/이벤트",
@@ -1582,23 +1808,57 @@
       "platform": "카카오모먼트"
     },
     {
-      "id": "/entry/2609adissue",
-      "title": "2026년 9월 - 네이버 모바일 광고주센터 리뉴얼 외",
-      "excerpt": "2026년 9월 디지털 미디어 애드 이슈 월간 디지털 미디어 상품 이슈와 주요 업데이트를 전해드립니다. 📢주요 이슈네이버, 모바일 광고주센터 리뉴얼 및 검색·디스플레이 광고 관리 지원네이버가 9월 16일 모바일 광고주센터를 리뉴얼하며 모바일 광고 관리 범위를 확대했습니다. 기존에는 모바일에서 일부 검색광고 관리가 가능했다면, 리뉴얼 이후에는 검색광고뿐 아니라 디스플레이 광고까지 모바일에서 통합 관리할 수 있습니다.새로운 모바일 통합 광고주센터에서는 광고 현황을 확인하고 캠페인 ON/OFF, 예산·입찰가 수정, 캠페인 검색 등 주요 운영 기능을 이용할 수 있습니다. 또한 대시보드에서 비즈머니 잔액과 광고비 집중 사용 캠페인, 공지사항 등을 확인할 수 ..",
+      "id": "/entry/20260914-news-clipping",
+      "title": "2026년 9월 14일주 뉴스클리핑",
+      "excerpt": "한 주 간의 <mark>디지털 미디어와 마케팅</mark> 관련 주요 뉴스를 모아 전해드립니다. <mark>넷플릭스, 광고 성과 핵심 지표로 '주목도' 제시…데이터 기반 광고 전략 강화</mark> 넷플릭스가 단순 도달·조회보다 이용자의 몰입 수준을 보여주는 ‘주목도’의 중요성을 강조하며 광고 전략을 공유함. 넷플릭스는 이용자의 시청 데이터를 분석해 광고 캠페인에 활용하고 인터랙티브 등 다양한 광고 상품을 운영 중이며, DSP 사업자와 협력을 확대해 광고 운영 효율과 데이터 기반 광고 집행 환경을 강화할 예정임.🔗\"광고 많이 보여주는 게 끝 아니다\"...넷플릭스가 주목한 새 지표 <mark>네이버·챗GPT, 이용자층 빠르게 겹쳐…포털·AI 병행 이용 확산</mark> 모바일 인덱스 조사 결과 챗GPT 이용자의 91.52%가 네이버도 이용하는 것으로 나타났으며, 네이버 이용자 중 챗GPT 교차 이용 비율도 지난해 2월 7.75%에서 지난달 33.12%까지 상승함. 두 서비스의 교차 이용자가 1년 반 만에 약 4.5배 증가하는 가운데, 이용 목적에 따라 생성형 AI와 포털을…",
       "platforms": [
-        "네이버",
-        "카카오",
-        "당근",
-        "메타",
-        "구글",
-        "토스"
+        "챗GPT",
+        "네이버"
       ],
-      "category": "광고 상품 업데이트",
-      "date": "2026-09-22",
+      "category": "뉴스클리핑",
+      "date": "2026-09-21",
       "is_pinned": false,
       "is_new": false,
-      "url": "https://blog.nasmedia.co.kr/entry/2609adissue",
-      "platform": "나스미디어 광고상품업데이트"
+      "url": "https://blog.nasmedia.co.kr/entry/20260914-news-clipping",
+      "highlights": [
+        {
+          "platform": "챗GPT",
+          "headline": "네이버·챗GPT, 이용자층 빠르게 겹쳐…포털·AI 병행 이용 확산"
+        },
+        {
+          "platform": "카카오",
+          "headline": "카카오, 외부 앱에 '제휴 친구 피커' 개방…카톡 친구 기반 서비스 참여 확대"
+        },
+        {
+          "platform": "메타",
+          "headline": "메타, SNS·AI 기능 통합 구독 '메타 원' 출시"
+        },
+        {
+          "platform": "당근",
+          "headline": "당근, AI로 광고 데이터 조회·분석하는 '광고 MCP' 도입"
+        },
+        {
+          "platform": "카카오페이",
+          "headline": "카카오페이, AI가 자율 결제하는 '에이전틱 결제' 실증"
+        },
+        {
+          "platform": "구글",
+          "headline": "구글, AI 네이티브 앱 다운로드·지출 2배 증가"
+        },
+        {
+          "platform": "네이버",
+          "headline": "네이버, 중고거래 'AI 시세 추천' 도입"
+        },
+        {
+          "platform": "틱톡",
+          "headline": "틱톡, 국내 브랜드 대상 '미국 틱톡샵 부트캠프' 운영"
+        },
+        {
+          "platform": "유튜브",
+          "headline": "CJ온스타일, 유튜브 예능·K찹 IP 활용한 '콘텐츠 커머스' 확대"
+        }
+      ],
+      "platform": "나스미디어 뉴스클리핑"
     },
     {
       "id": 101027,
@@ -1631,6 +1891,28 @@
       "platform": "카카오모먼트"
     },
     {
+      "id": 25624,
+      "title": "토스 애즈 전환 집계 기준(Attribution Window) 변경 안내",
+      "excerpt": "안녕하세요, 토스 애즈입니다.토스 애즈의 기본 전환 집계 기준을 2026년 9월 28일부터 클릭 후 90일에서 30일로 변경합니다.무엇이 바뀌나요전환 집계 기준의 기본 값이 변경됩니다: 클릭 후 90일 → 30일대시보드: 30일 기준으로 노출맞춤 보고서: 30일 기준으로 노출되며, 1/7/30/90일 기간을 선택해 성과 조회 가능적용일: 2026년 9월 28일(월)리포팅에 어떤 영향이 있나요캠페인 광고 성과 자체가 달라지는 것이 아니라, 전환을 인정하는 기간이 변경되는 것입니다. 광고 노출이나 유입 품질과는 무관합니다.대부분의 캠페",
+      "category": "공지",
+      "date": "2026-09-17",
+      "is_pinned": false,
+      "is_new": false,
+      "url": "https://tossads.toss.im/notice/25624",
+      "platform": "토스애즈"
+    },
+    {
+      "id": 25622,
+      "title": "버튼누르기 광고 개편 안내",
+      "excerpt": "안녕하세요, 토스애즈입니다.버튼누르기 광고 개편이 오늘(9월 17일) 오전 9시에 오픈되었습니다.지금부터 토스애즈 플랫폼에서 원하는 트래픽만큼 부킹하실 수 있습니다.이런 점이 좋아집니다.180만 원부터, 발생한 트래픽 만큼만 과금됩니다.최소 10만~최대 100만 트래픽까지, 10만 단위로 구매하실 수 있습니다.캠페인 성격에 맞춰 예산을 조절해보세요.캠페인에 적합한 시간을 직접 고르실 수 있습니다.하루가 3시간 단위, 총 8개 슬롯으로 나뉩니다. 출근길(06~09시)이나 저녁 골든타임(18~21시)처럼 브랜드에 맞는 시간대에 노출하세",
+      "category": "공지",
+      "date": "2026-09-17",
+      "is_pinned": false,
+      "is_new": false,
+      "url": "https://tossads.toss.im/notice/25622",
+      "platform": "토스애즈"
+    },
+    {
       "id": 34253,
       "title": "[디스플레이 광고] 쇼핑단계분석 개편에 따른 '고객여정 타겟' 명칭 및 데이터 기준 변경 안내",
       "category": "디스플레이 광고",
@@ -1639,6 +1921,17 @@
       "is_new": false,
       "url": "https://ads.naver.com/notice/34253",
       "platform": "네이버 광고"
+    },
+    {
+      "id": 25616,
+      "title": "추석 연휴 검수 일정 안내",
+      "excerpt": "안녕하세요, 토스애즈입니다.추석 연휴에 따른 소재 검수 운영 일정을 안내드립니다.검수 운영 일정9월 23일 수요일 18시까지 제출되는 소재에 한해 당일 검수 진행 예정9월 28일 월요일부터 검수 정상 운영 참고 안내 소재 검수는 순차 검수를 원칙으로 하며, 토스애즈 가이드에 부합하지 않는 경우 보류될 수 있습니다.원활한 광고 운영을 위해서 집행일 기준 2-3영업일 전 소재를 제출해주시기 바랍니다.소재 검수 운영 시간은 평일 10:00 ~ 19:00이며, 주말 및 공휴일은 검수되지 않습니다.감사합니다.토스애즈 드림",
+      "category": "공지",
+      "date": "2026-09-15",
+      "is_pinned": false,
+      "is_new": false,
+      "url": "https://tossads.toss.im/notice/25616",
+      "platform": "토스애즈"
     },
     {
       "id": 101018,
@@ -1651,6 +1944,51 @@
       "platform": "카카오모먼트"
     },
     {
+      "id": "/entry/20260907-news-clipping",
+      "title": "2026년 9월 7일주 뉴스클리핑",
+      "excerpt": "한 주 간의 <mark>디지털 미디어와 마케팅</mark> 관련 주요 뉴스를 모아 전해드립니다. <mark>카카오, '카카오툴즈'에 외부 파트너사 10곳 추가</mark><mark>…에이전틱 AI 활용 영역 확대</mark> 카카오가 챗 지피티 포 카카오 내 AI 에이전트 서비스 '카카오툴즈'에 3월 확대 개편 이후 두 번째 파트너 협업을 진행함. 기존 연동된 OP.GG, 직방, 하나투어 3곳에 이어 다이소몰, 신세계면세점, 신한카드 등 7곳을 추가 연동함. 카카오는 게임·금융·여행·쇼핑 등 다양한 분야의 서비스를 연결해 일상 속 AI 활용 접점을 확대할 계획임.🔗카카오, ‘카카오툴즈’에 새로운 파트너 서비스 연동…에이전틱 AI 생태계 확산 지속 <mark>네이버, 9월 16일 오후 모바일 광고주 센터 리뉴얼 오픈</mark> 네이버가 9월 16일부터 모바일 광고주 센터를 리뉴얼해 검색 광고뿐만 아니라 디스플레이 광고까지 모바일에서 관리할 수 있도록 개편함. 광고 ON/OFF, 예산·입찰가 수정 등 주요 광고 관리 기능을 모바일에서 지원하며, 검색 광고를 모바일에서 바로…",
+      "platforms": [
+        "네이버",
+        "카카오"
+      ],
+      "category": "뉴스클리핑",
+      "date": "2026-09-14",
+      "is_pinned": false,
+      "is_new": false,
+      "url": "https://blog.nasmedia.co.kr/entry/20260907-news-clipping",
+      "highlights": [
+        {
+          "platform": "카카오",
+          "headline": "카카오, '카카오툴즈'에 외부 파트너사 10곳 추가"
+        },
+        {
+          "platform": "네이버",
+          "headline": "네이버, 9월 16일 오후 모바일 광고주 센터 리뉴얼 오픈"
+        },
+        {
+          "platform": "챗GPT",
+          "headline": "오픈AI, 한국 진출 1년 만에 기업용 챗GPT 이용자 28배 증가…광고 사업 확대"
+        },
+        {
+          "platform": "메타",
+          "headline": "메타, '청소년 SNS 이용 시간 제한' 등 보호 조치 한국 정부와 협의"
+        },
+        {
+          "platform": "쿠팡",
+          "headline": "쿠팡, 내달 '쿠팡쇼츠' 론칭…셀러 상품 숏폼 영상 직접 제작"
+        },
+        {
+          "platform": "네이버지도",
+          "headline": "네이버, 네이버지도에 대화형 AI 검색 도입"
+        },
+        {
+          "platform": "OTT",
+          "headline": "…OTT 업계 긴장"
+        }
+      ],
+      "platform": "나스미디어 뉴스클리핑"
+    },
+    {
       "id": 101016,
       "title": "보고서 신규 지표(노출 기반 구매 전환 지표) 제공 안내 (26.09.28)",
       "category": "공지/이벤트",
@@ -1661,6 +1999,50 @@
       "platform": "카카오모먼트"
     },
     {
+      "id": 25600,
+      "title": "[사전 안내] 행운퀴즈 구좌 개편 안내",
+      "excerpt": "안녕하세요, 토스애즈입니다.행운퀴즈 광고 상품에 1,500만 원 구좌가 새롭게 추가되고, 기존 2,000만 원 구좌는 9월 21일(월) 집행분부터 판매가 종료됩니다.신규 1,500만 원 구좌는 9월 14일(월) 저녁 7시부터 토스애즈 플랫폼에서 부킹하실 수 있습니다.이런 점이 좋아집니다.더 낮은 금액으로 행운퀴즈를 집행하실 수 있습니다.1,500만 원(VAT 별도) 구좌로 84시간 노출, 예상 참여자 수 최대 55만 명 수준의 참여 유저를 안정적으로 확보하실 수 있습니다.기존 2,000만 원 구좌 대비 25% 낮은 금액으로, 캠페인",
+      "category": "공지",
+      "date": "2026-09-11",
+      "is_pinned": false,
+      "is_new": false,
+      "url": "https://tossads.toss.im/notice/25600",
+      "platform": "토스애즈"
+    },
+    {
+      "id": 25602,
+      "title": "라이브 마켓 '플러스·프리미엄 상품' 운영 정책 변경 안내",
+      "excerpt": "안녕하세요, 토스애즈입니다.라이브 마켓 '플러스 상품'과 '프리미엄 상품'의 운영 정책이 아래와 같이 변경되어 공지드립니다.적용 일시 : 2026년 9월 14일(월)부터1. 플러스 상품 : 최대 트래픽 한도 제거기존 최대 트래픽 한도(20만)가 제거되어, 트래픽 한도 없이 운영됩니다.캠페인 부킹 시점과 관계없이 9월 14일(월) 이후 진행되는 모든 플러스 상품 방송에 적용됩니다.2. 프리미엄 상품 : 최소 라이브 시간 변경라이브 시간 '1시간' 옵션이 사라지고, 최소 1시간 30분부터 설정할 수 있습니다.9월 14일(월) 이후 방송",
+      "category": "공지",
+      "date": "2026-09-11",
+      "is_pinned": false,
+      "is_new": false,
+      "url": "https://tossads.toss.im/notice/25602",
+      "platform": "토스애즈"
+    },
+    {
+      "id": 25598,
+      "title": "네이티브 광고 노출 지면 및 광고 형태 확대에 따른 성과 지표 구성 변경 안내",
+      "excerpt": "안녕하세요, 토스애즈입니다.9월 15일(화)부터 광고주 센터에서 보시는 디스플레이 광고의 성과 지표 구성이 바뀌어요.1. 변경 일시2026년 9월 15일(화) 오후 3시2. 무엇이 바뀌나요?토스애즈가 제공하는 소재 유형과 노출 지면이 늘어남에 따라 광고 퍼널이 다변화돼요. 이에 따른 성과를 보실 수 있도록 지표를 새로 제공해요.소재 유형과 지면 확장에 대한 공지는 여기서 확인해주세요.■ 광고 퍼널 다변화란?광고 퍼널은 사용자가 광고를 누른 뒤 광고주 사이트나 잠재고객 양식에 닿기까지 거치는 단계예요. 지면에 따라 단계의 수가 달라지",
+      "category": "공지",
+      "date": "2026-09-10",
+      "is_pinned": false,
+      "is_new": false,
+      "url": "https://tossads.toss.im/notice/25598",
+      "platform": "토스애즈"
+    },
+    {
+      "id": 25594,
+      "title": "[사전 안내] 머니알림 키워드형 판매 종료 안내",
+      "excerpt": "안녕하세요, 토스 광고주센터입니다.머니알림 키워드형 상품의 판매가 2026년 10월 8일(수) 종료 예정입니다.머니알림 일반형·라이브형은 종료 없이 그대로 운영되니 참고해 주세요.주요 사항키워드형 캠페인은 10월 7일(화)까지 집행하실 수 있고, 10월 8일(수)부터는 신규 등록이 불가능해요.이미 진행한 광고 성과는 그대로 확인하실 수 있어요.머니알림 대시보드에서 제공하는 캠페인 집행 목록은 11월 10일(화) 이후로는 확인하실 수 없으니, 필요하신 경우 그 전에 성과를 다운로드해 두시길 권해드려요.또한 맞춤보고서에서 기존 집행 성",
+      "category": "공지",
+      "date": "2026-09-10",
+      "is_pinned": false,
+      "is_new": false,
+      "url": "https://tossads.toss.im/notice/25594",
+      "platform": "토스애즈"
+    },
+    {
       "id": 101005,
       "title": "[공지] 추석 연휴 고객센터/광고 심사 휴무(9/24~9/25) 안내",
       "category": "기타",
@@ -1669,6 +2051,97 @@
       "is_new": false,
       "url": "https://lounge-board.kakao.com/bulletin/101005?serviceType=KAKAOMOMENT",
       "platform": "카카오모먼트"
+    },
+    {
+      "id": 25590,
+      "title": "상품명 AI 최적화 기능 적용 안내 (9/15 오픈)",
+      "excerpt": "안녕하세요, 토스애즈입니다.2026년 9월 15일부터 카탈로그 광고에 노출되는 상품명이 상품 간 통일된 형태로 정리되어 노출됩니다.어떤 기능인가요?상품명 AI 최적화는 원본 상품명을 최대한 유지하면서, 광고에 노출될 상품명을 정리하는 기능입니다.변환된 상품명의 노출 여부는 광고주센터에서 상품별로 관리하실 수 있습니다.브랜드·규격·수량처럼 상품을 특정하는 정보는 그대로 유지하며, 표기 순서와 구분만 정돈합니다.여러 상품이 나란히 노출되는 화면에서 표기 형태가 통일되면, 고객이 상품을 비교하고 이해하기 쉬워집니다.어떻게 달라지나요?변경",
+      "category": "공지",
+      "date": "2026-09-09",
+      "is_pinned": false,
+      "is_new": false,
+      "url": "https://tossads.toss.im/notice/25590",
+      "platform": "토스애즈"
+    },
+    {
+      "id": 25586,
+      "title": "행정구역 개편에 따른 타겟팅 변경 및 대응 안내",
+      "excerpt": "안녕하세요, 토스애즈입니다.2026년 7월 1일 시행된 행정구역 개편에 따라 2026년 9월 22일(화) 오후 7시부터 지역 타겟팅의 일부 지역 항목이 변경됩니다.9월 22일 이후에는 '전라남도'와 '광주광역시', 인천광역시의 '서구', '중구', '동구', '남구'를 선택하실 수 없어, 변경된 행정구역으로 변경해주셔야 합니다.기존에 해당 지역으로 설정하신 타겟팅은 모수가 0명으로 변경되어 광고 노출이 중단될 수 있으니, 아래 내용을 미리 확인하고 대응해주시기 바랍니다.변경 일시2026년 9월 22일(화) 오후 7시1. 행정구역 개",
+      "category": "공지",
+      "date": "2026-09-08",
+      "is_pinned": false,
+      "is_new": false,
+      "url": "https://tossads.toss.im/notice/25586",
+      "platform": "토스애즈"
+    },
+    {
+      "id": "/entry/20260831-news-clipping",
+      "title": "2026년 8월 31일주 뉴스클리핑",
+      "excerpt": "한 주 간의 <mark>디지털 미디어와 마케팅</mark> 관련 주요 뉴스를 모아 전해드립니다. <mark>카카오, 주요 계열사 묶는 통합 멤버십 출시 준비</mark><mark>…생활 서비스 연결 추진</mark> 카카오가 카카오톡을 중심으로 모빌리티·콘텐츠·커머스·결제 등 주요 계열사 서비스를 연계한 통합 멤버십 출시를 준비 중임. 외부 서비스까지 협업 범위를 넓혀 카카오톡을 일상 소비와 거래의 출발점으로 구축하려는 전략으로 풀이되며, 구체적인 혜택과 참여 서비스, 출시 시점은 아직 정해지지 않았음. 🔗카카오, 통합 멤버십 준비…\"택시·음악·쇼핑·웹툰 혜택 묶는다\" <mark>오픈AI, 챗GPT 광고 연 환산 매출 10억달러 기록</mark> 오픈AI가 챗GPT 광고 출시 약 200일 만에 연 환산 매출 10억달러를 기록하며 주요 수익원으로 키우고 있음. 향후 광고 운영 국가와 형식, 구매·성과 측정 기능을 확대할 계획임.🔗챗GPT, 200일 만에 연간 환산 광고매출 10억달러 돌파 <mark>구글, 국내 모바일 앱 MAU 두 달 연속 네이버 앞서</mark><mar…",
+      "platforms": [
+        "챗GPT",
+        "오픈AI",
+        "카카오톡",
+        "카카오"
+      ],
+      "category": "뉴스클리핑",
+      "date": "2026-09-07",
+      "is_pinned": false,
+      "is_new": false,
+      "url": "https://blog.nasmedia.co.kr/entry/20260831-news-clipping",
+      "highlights": [
+        {
+          "platform": "카카오",
+          "headline": "카카오, 주요 계열사 묶는 통합 멤버십 출시 준비"
+        },
+        {
+          "platform": "챗GPT",
+          "headline": "오픈AI, 챗GPT 광고 연 환산 매출 10억달러 기록"
+        },
+        {
+          "platform": "네이버",
+          "headline": "구글, 국내 모바일 앱 MAU 두 달 연속 네이버 앞서"
+        },
+        {
+          "platform": "카카오톡",
+          "headline": "카카오, 10월 일본 카카오톡 광고 출시…K컬처 관심층 공략"
+        },
+        {
+          "platform": "인스타그램",
+          "headline": "인스타그램, 한국인 SNS 앱 사용 시간 1위"
+        },
+        {
+          "platform": "오픈AI",
+          "headline": "오픈AI, 'GPT-6 아스트라' 공개"
+        },
+        {
+          "platform": "유튜브",
+          "headline": "유튜브, 아마존과 손잡고 쇼핑 사업 확대"
+        }
+      ],
+      "platform": "나스미디어 뉴스클리핑"
+    },
+    {
+      "id": 25578,
+      "title": "토스애즈 약관 개정 안내",
+      "excerpt": "안녕하세요. 토스애즈입니다.2026년 10월 7일부로 토스애즈 이용약관이 변경됨을 공지드립니다.주요 변경사항은 아래와 같으며, 변경약관의 전문은 아래의 링크에서 확인할 수 있습니다.1. 주요 변경사항 및 개정사유광고매체별 광고 소재 최적화를 위한 조정, 활용 방식에 관한 설명 추가 (제10조 제4항, 제17조 제5항)광고 타겟 설정 관련 책임 소재 명확화 (제11조 제1항 및 제2항)토스 광고 서비스 운영 목적 내 광고 소재의 활용 범위에 관한 설명 추가 (제16조 제5항)기타 오기 등 수정2. 변경 전, 후 약관 전문[변경 전 약",
+      "category": "공지",
+      "date": "2026-09-07",
+      "is_pinned": false,
+      "is_new": false,
+      "url": "https://tossads.toss.im/notice/25578",
+      "platform": "토스애즈"
+    },
+    {
+      "id": 25574,
+      "title": "라이브 마켓 베이직 상품 반값 할인 프로모션 연장 안내(~26. 12. 31.)",
+      "excerpt": "안녕하세요, 토스애즈입니다.라이브 마켓 '베이직 상품'에 대한 반값 할인 프로모션이 연장되어 공지드립니다.기간 : 2026년 4월 1일 ~ 12월 31일(예정)운영 기간은 변동될 수 있으며, 변동 시 추가 공지 예정입니다.대상 : 모든 광고주/대행사 적용 가격 : 30만원(기존 60만원에서 50% 할인)평일(일반/골든타임), 주말 관계 없이 모든 시간에 적용토스 라이브 마켓 제품을 사랑해 주셔서 감사드리며,앞으로도 좋은 프로모션으로 찾아뵙는 토스 광고팀이 되고자 노력하겠습니다.토스애즈 드림",
+      "category": "공지",
+      "date": "2026-09-07",
+      "is_pinned": false,
+      "is_new": false,
+      "url": "https://tossads.toss.im/notice/25574",
+      "platform": "토스애즈"
     },
     {
       "id": 101003,
@@ -1731,6 +2204,28 @@
       "platform": "카카오모먼트"
     },
     {
+      "id": 33980,
+      "title": "[테스트안내] 네이버앱 메인 홈 피드 신규 광고 영역 (9/8~)",
+      "category": "디스플레이 광고",
+      "date": "2026-09-03",
+      "is_pinned": false,
+      "is_new": false,
+      "url": "https://ads.naver.com/notice/33980",
+      "excerpt": "안녕하세요, 네이버 디스플레이 광고 운영자입니다. ​ 오는 9월 8일(화)부터 네이버앱 메인 홈 피드에 신규 광고 영역이 추가됩니다. 정식 적용 전 효율을 검증하는 단계로 일부 트래픽에만 노출하는 테스트로 운영됩니다. ​ ​ ■ 노출 영역 및 광고 예시 - 네이버앱 진입 후 사용자가 빠르게 마주하는 홈 피드의 상단 영역입니다. - 주변 콘텐츠 카드와 유사한 네이티브 형상으로 노출되어, 이용자의 서비스 사용 흐름 안에서 광고를 자연스럽게 만날 수 있습니다. - 탐색 니즈가 시작되는 시점에 광고 노출 기회를 확보하는 만큼, 신규 도달 ",
+      "platform": "네이버 광고"
+    },
+    {
+      "id": 25568,
+      "title": "네이티브 광고 노출 지면 및 광고 형태 확대 안내",
+      "excerpt": "안녕하세요, 토스애즈입니다.9월 15일(화), 네이티브 광고에서 등록하실 수 있는 소재 유형이 늘어납니다. 등록하신 소재 유형에 따라 광고가 노출되는 지면도 함께 넓어집니다.기존에 집행 중이신 캠페인과 소재는 그대로 유지됩니다. 캠페인 목적에 따라 준비하실 내용이 다르니 아래를 확인해 주세요.1. 변경 일시2026년 9월 15일(화) 오후 3시신규 지면은 지면별로 점진적으로 배포됩니다.2. 등록하실 수 있는 소재 유형과 노출 지면이 늘어납니다앱 설치 유도하기와 잠재고객 모으기에서 기존 문구형에 더해 이미지형과 비디오형을 등록하실 수",
+      "category": "공지",
+      "date": "2026-09-03",
+      "is_pinned": false,
+      "is_new": false,
+      "url": "https://tossads.toss.im/notice/25568",
+      "platform": "토스애즈"
+    },
+    {
       "id": 100993,
       "title": "[계산서] 2026년 8월 세금계산서 발행 및 수정발행 안내",
       "category": "회계",
@@ -1751,16 +2246,6 @@
       "platform": "카카오모먼트"
     },
     {
-      "id": 100981,
-      "title": "9월 15일 모먼트 성과형 광고의 카카오톡 게재지면이 개선되어 안내드립니다.",
-      "category": "공지/이벤트",
-      "date": "2026-08-31",
-      "is_pinned": false,
-      "is_new": false,
-      "url": "https://lounge-board.kakao.com/bulletin/100981?serviceType=KAKAOMOMENT",
-      "platform": "카카오모먼트"
-    },
-    {
       "id": 33851,
       "title": "동영상 광고 전환수 집계 반영 안내",
       "category": "디스플레이 광고",
@@ -1771,14 +2256,96 @@
       "platform": "네이버 광고"
     },
     {
-      "id": 100978,
-      "title": "[상품] 카카오 선물하기 홈 CPT 비즈보드 등록 소재 규격 변경 안내",
-      "category": "상품/서비스",
-      "date": "2026-08-27",
+      "id": "/entry/20260824-news-clipping",
+      "title": "2026년 8월 24일주 뉴스클리핑",
+      "excerpt": "한 주 간의 <mark>디지털 미디어와 마케팅</mark> 관련 주요 뉴스를 모아 전해드립니다. <mark>메타, 청소년 SNS 이용 제한 강화…플랫폼 전반으로 확대되나</mark> 메타가 청소년의 SNS 중독을 유도했다는 의혹으로 미국 47개 주 등과 소송 합의에 나서며, 인스타그램·페이스북의 18세 미만 이용자에 하루 2시간 이용 제한과 자정~오전 6시 접속 차단 등을 도입할 예정임. 향후 6개월 내에는 좋아요·반응 수 비공개 등 이용 환경 전반의 보호장치가 추가적으로 도입됨. 메타는 틱톡·유튜브 등 경쟁 플랫폼에도 유사한 조치 도입을 촉구하며 업계 전반의 청소년 SNS 이용 환경 변화를 유도함.🔗메타, '청소년 SNS 중독' 美소송서 23조원 지급 합의…셧다운제 도입 <mark>네이버, 음원 플랫폼 '바이브' 8년 만에 서비스 종료</mark> 네이버가 2018년 출시한 음원 스트리밍 플랫폼 ‘바이브’를 12월 31일 종료하며, 11월 27일부터 신규 가입과 정기 결제를 중단할 예정임. 네이버는 지난해 네이버플러스 멤버십에 스포티파이를 추가한 데 이어 바이브 서비스…",
+      "platforms": [
+        "인스타그램",
+        "유튜브",
+        "네이버",
+        "메타",
+        "틱톡"
+      ],
+      "category": "뉴스클리핑",
+      "date": "2026-08-31",
       "is_pinned": false,
       "is_new": false,
-      "url": "https://lounge-board.kakao.com/bulletin/100978?serviceType=KAKAOMOMENT",
+      "url": "https://blog.nasmedia.co.kr/entry/20260824-news-clipping",
+      "highlights": [
+        {
+          "platform": "메타",
+          "headline": "메타, 청소년 SNS 이용 제한 강화…플랫폼 전반으로 확대되나"
+        },
+        {
+          "platform": "네이버",
+          "headline": "네이버, 음원 플랫폼 '바이브' 8년 만에 서비스 종료"
+        },
+        {
+          "platform": "인스타그램",
+          "headline": "인스타그램, 릴스 편집 기능 '퍼스트 드래프트' 출시 예정"
+        },
+        {
+          "platform": "틱톡",
+          "headline": "틱톡, K컬처 확산 넘어 경제효과 확대"
+        },
+        {
+          "platform": "챗GPT",
+          "headline": "오픈AI, 챗GPT 광고 '제외 타기팅' 테스트"
+        },
+        {
+          "platform": "카카오톡",
+          "headline": "카카오, 카카오톡·전화로 AI 서비스 제공 예정"
+        },
+        {
+          "platform": "구글",
+          "headline": "구글, 한국 대학생 대상 제미나이 유료 멤버십 무료 제공…AI 이용자 선점 경쟁"
+        },
+        {
+          "platform": "카카오",
+          "headline": "카카오, '선물하기' 독점 구도 흔들"
+        },
+        {
+          "platform": "토스",
+          "headline": "…10대는 토스 이용 확대"
+        },
+        {
+          "platform": "유튜브",
+          "headline": "유튜브 쇼핑, 국내 홈쇼핑 4사로 제휴 확대"
+        }
+      ],
+      "platform": "나스미디어 뉴스클리핑"
+    },
+    {
+      "id": 25560,
+      "title": "[공지] 일주일 방문 미션(협력광고) - 상품 담기/상품 좋아요 누르기 미션 데이터 반영 지연 안내 (8/30~8/31)",
+      "excerpt": "안녕하세요, 토스애즈입니다. 일주일 방문 미션(협력광고) 상품의 데이터 반영 지연을 안내드려요. 08/30 (일) ~ 8/31 (월) 집행한 '상품 담기', '상품 좋아요 누르기' 미션의 집행 비용이 실제보다 적게 집계되었을 가능성이 있어요.※ '상품 구경하기' 미션의 집행 비용은 지연없이 정상적으로 집계되고 있어요.(09/01 업데이트) 기존 9/1 (월) 오전 업데이트로 안내드렸으나 집계가 지연되고 있습니다. 정확한 정산 금액은 9/2 (화) 비즈머니 또는 세금계산서를 통해 확인해 주세요.일주일 방문 미션(협력광고) 캠페인 성과",
+      "category": "공지",
+      "date": "2026-08-31",
+      "is_pinned": false,
+      "is_new": false,
+      "url": "https://tossads.toss.im/notice/25560",
+      "platform": "토스애즈"
+    },
+    {
+      "id": 100981,
+      "title": "9월 15일 모먼트 성과형 광고의 카카오톡 게재지면이 개선되어 안내드립니다.",
+      "category": "공지/이벤트",
+      "date": "2026-08-31",
+      "is_pinned": false,
+      "is_new": false,
+      "url": "https://lounge-board.kakao.com/bulletin/100981?serviceType=KAKAOMOMENT",
       "platform": "카카오모먼트"
+    },
+    {
+      "id": 25552,
+      "title": "[사전 안내] 버튼누르기 광고 개편 안내 (9/17 오픈)",
+      "excerpt": "안녕하세요, 토스애즈입니다.버튼누르기 광고 상품이 기존의 일 단위 집행 방식에서 원하는 트래픽을 구매할 수 있는 상품으로 개편됩니다.9월 17일(목)부터 토스애즈 플랫폼에서 부킹하실 수 있습니다.이런 점이 좋아집니다180만 원부터, 발생한 트래픽 만큼만 과금됩니다.트래픽 기준 최소 10만~최대 100만까지, 10만 단위로 원하는 만큼 집행할 수 있습니다.캠페인 성격에 맞춰 예산을 조절해보세요.캠페인에 적합한 시간을 직접 고르실 수 있습니다.3시간 단위로, 총 8개 슬롯으로 세분화 됩니다. 출근길(06~09시), 저녁 골든타임(18~",
+      "category": "공지",
+      "date": "2026-08-28",
+      "is_pinned": false,
+      "is_new": false,
+      "url": "https://tossads.toss.im/notice/25552",
+      "platform": "토스애즈"
     },
     {
       "id": "/entry/2608adissue",
@@ -1801,13 +2368,24 @@
       "platform": "나스미디어 광고상품업데이트"
     },
     {
-      "id": 100976,
-      "title": "[심사] 디스플레이 광고(보장형 상품 제외) 심사 운영시간 변경 안내 (9/7)",
-      "category": "정책/심사",
-      "date": "2026-08-26",
+      "id": 25550,
+      "title": "신규 기능 상품보고서 제공 안내",
+      "excerpt": "안녕하세요, 토스애즈입니다.2026년 8월 27일부터 카탈로그 광고의 성과를 상품 단위로 확인할 수 있는 상품 보고서를 제공합니다.제공 일정2026년 8월 27일제공 내용그동안 캠페인·광고세트·소재 단위까지 제공되던 광고 성과를 상품(SKU) 단위까지 확인하실 수 있습니다.상품별 노출과 클릭, 구매 성과를 함께 비교하여 광고 효율이 높은 상품과 낮은 상품을 구분하실 수 있습니다.카탈로그를 연동하여 집행 중인 광고에 적용됩니다.확인 방법디스플레이 광고 대시보드의 캠페인·광고세트 탭에서 '보고서' 아이콘을 확인하세요. 아이콘을 선택하시",
+      "category": "공지",
+      "date": "2026-08-27",
       "is_pinned": false,
       "is_new": false,
-      "url": "https://lounge-board.kakao.com/bulletin/100976?serviceType=KAKAOMOMENT",
+      "url": "https://tossads.toss.im/notice/25550",
+      "platform": "토스애즈"
+    },
+    {
+      "id": 100978,
+      "title": "[상품] 카카오 선물하기 홈 CPT 비즈보드 등록 소재 규격 변경 안내",
+      "category": "상품/서비스",
+      "date": "2026-08-27",
+      "is_pinned": false,
+      "is_new": false,
+      "url": "https://lounge-board.kakao.com/bulletin/100978?serviceType=KAKAOMOMENT",
       "platform": "카카오모먼트"
     },
     {
@@ -1835,6 +2413,27 @@
       "platform": "나스미디어 광고상품업데이트"
     },
     {
+      "id": 25540,
+      "title": "광고 소재 규격 통일 안내",
+      "excerpt": "안녕하세요, 토스애즈입니다. 광고 상품별로 상이하게 운영되던 소재 규격을 정리하여 안내드립니다. 변경 내용상품마다 조금씩 다르게 운영되던 이미지 최소 사이즈 기준을 정리하였습니다. 대부분의 지면은 기존보다 최소 사이즈가 완화되었습니다.최소 사이즈 이상의 소재를 등록하시면 플랫폼에서 자동으로 다운사이징하여 노출합니다. 지면별로 소재를 각각 제작하지 않으셔도 됩니다.캠페인 등록 시 변경된 규격을 확인하실 수 있으며, 지면별 상세 규격은 토스 애즈 가이드 의 각 상품의 소재 가이드에서 확인하실 수 있습니다.주요 변경 사항광고 유형소재기존",
+      "category": "공지",
+      "date": "2026-08-26",
+      "is_pinned": true,
+      "is_new": false,
+      "url": "https://tossads.toss.im/notice/25540",
+      "platform": "토스애즈"
+    },
+    {
+      "id": 100976,
+      "title": "[심사] 디스플레이 광고(보장형 상품 제외) 심사 운영시간 변경 안내 (9/7)",
+      "category": "정책/심사",
+      "date": "2026-08-26",
+      "is_pinned": false,
+      "is_new": false,
+      "url": "https://lounge-board.kakao.com/bulletin/100976?serviceType=KAKAOMOMENT",
+      "platform": "카카오모먼트"
+    },
+    {
       "id": 100974,
       "title": "[상품] 상품 카탈로그 전체 오픈 및 변경 안내 (9/1)",
       "category": "상품/서비스",
@@ -1845,6 +2444,53 @@
       "platform": "카카오모먼트"
     },
     {
+      "id": "/entry/20260817-news-clipping",
+      "title": "2026년 8월 17일주 뉴스클리핑",
+      "excerpt": "한 주 간의 <mark>디지털 미디어와 마케팅</mark> 관련 주요 뉴스를 모아 전해드립니다. <mark>카카오, 카카오AI·카카오X로 인적분할</mark><mark>…AI·투자 사업 분리</mark> 카카오가 카카오톡·AI·광고·커머스 사업을 담당하는 카카오AI와 주요 계열사 투자·관리 및 신사업 발굴을 맡는 카카오X로 인적분할을 결정함. AI 사업에 자원을 집중하는 동시에 사업별 가치 재평가를 통해 ‘카카오 디스카운트’ 해소에 나설 계획임. 2027년 1월 분할 완료와 양사 재상장을 추진하며 투자 재원 확보와 자사주 매입·소각 등 주주환원 계획도 병행함. 🔗카카오, 인적분할 결의…‘두 개의 엔진’으로 AI 시대 고속 성장 이끈다 <mark>네이버, 플레이스 검색광고에 AI 기반 'ADVoost 플레이스' BETA 출시 예정</mark> 네이버가 자동입찰·자동 타겟팅·자동 소재 생성을 지원하는 플레이스검색광고 기능 ‘ADVoost 플레이스’를 9월 중 광고주센터에 우선 적용할 예정임. ADVoost는 스마트플레이스에 등록된 업체 정보를 기반으로 광고 소재를 자동 생성…",
+      "platforms": [
+        "네이버",
+        "카카오톡",
+        "카카오",
+        "X"
+      ],
+      "category": "뉴스클리핑",
+      "date": "2026-08-24",
+      "is_pinned": false,
+      "is_new": false,
+      "url": "https://blog.nasmedia.co.kr/entry/20260817-news-clipping",
+      "highlights": [
+        {
+          "platform": "카카오",
+          "headline": "카카오, 카카오AI·카카오X로 인적분할"
+        },
+        {
+          "platform": "네이버",
+          "headline": "네이버, 플레이스 검색광고에 AI 기반 'ADVoost 플레이스' BETA 출시 예정"
+        },
+        {
+          "platform": "틱톡",
+          "headline": "틱톡, 연내 한국에 '틱톡샵' 론칭"
+        },
+        {
+          "platform": "메타",
+          "headline": "메타, 맥용 '메타 AI' 앱 출시"
+        },
+        {
+          "platform": "챗GPT",
+          "headline": "챗GPT, 2030 모바일 앱 이용 증가율 1위 기록"
+        },
+        {
+          "platform": "유튜브",
+          "headline": "유튜브·넷플릭스, 크리에이터 콘텐츠 확보 경쟁 심화…독점 계약 확대"
+        },
+        {
+          "platform": "OTT",
+          "headline": "OTT, 검증된 구작 IP 활용"
+        }
+      ],
+      "platform": "나스미디어 뉴스클리핑"
+    },
+    {
       "id": 100968,
       "title": "[공지] 카카오비즈니스 이용약관 개정 안내 (2026/8/31)",
       "category": "공지/이벤트",
@@ -1853,6 +2499,17 @@
       "is_new": false,
       "url": "https://lounge-board.kakao.com/bulletin/100968?serviceType=KAKAOMOMENT",
       "platform": "카카오모먼트"
+    },
+    {
+      "id": 25538,
+      "title": "잠재고객 모으기 캠페인 변경 사항 안내 (’외부 URL’ 캠페인 입찰·타겟팅 변경 및 소개 화면 필수 등록, ‘고객 수집 양식’ 소개 화면 개편)",
+      "excerpt": "안녕하세요, 토스애즈입니다.2026년 9월 15일(화) 오후 3시부터 잠재고객 모으기 캠페인의 세팅 방식이 변경됩니다.‘외부 URL 사용’ 캠페인은 입찰 방식과 타겟팅이 변경되고 소개 화면 등록이 필수가 되며, ‘토스 양식 사용’ 캠페인은 고객 수집 양식의 소개 화면이 개편됩니다.기존에 운영 중이신 캠페인과 고객 수집 양식은 그대로 유지되지만, 9월 15일 이후에는 이전 버전으로 새로 만드시거나 제출하실 수 없으니 아래 내용을 미리 확인해 주시기 바랍니다.변경 일시2026년 9월 15일(화) 오후 3시변경 사항 한눈에 보기구분외부 ",
+      "category": "공지",
+      "date": "2026-08-22",
+      "is_pinned": true,
+      "is_new": false,
+      "url": "https://tossads.toss.im/notice/25538",
+      "platform": "토스애즈"
     },
     {
       "id": "https://www.facebook.com/business/news/meta-ai-for-small-businesses",
@@ -1875,16 +2532,6 @@
       "platform": "네이버 광고"
     },
     {
-      "id": 100967,
-      "title": "[카카오비즈니스] '카카오광고' 서비스 운영정책 개정 사전공지 (9/28)",
-      "category": "공지/이벤트",
-      "date": "2026-08-18",
-      "is_pinned": false,
-      "is_new": false,
-      "url": "https://lounge-board.kakao.com/bulletin/100967?serviceType=KAKAOMOMENT",
-      "platform": "카카오모먼트"
-    },
-    {
       "id": 33601,
       "title": "‘카탈로그 판매’ 캠페인 소재 신규 UI 추가 안내",
       "category": "디스플레이 광고",
@@ -1905,6 +2552,110 @@
       "platform": "네이버 광고"
     },
     {
+      "id": 33513,
+      "title": "클립 지면 광고 랜딩페이지 노출 방식 테스트 안내 (바텀시트 적용)",
+      "category": "디스플레이 광고",
+      "date": "2026-08-18",
+      "is_pinned": false,
+      "is_new": false,
+      "url": "https://ads.naver.com/notice/33513",
+      "excerpt": "안녕하세요. 네이버 디스플레이 광고 운영자입니다. 클립 서비스의 콘텐츠와 광고 간 일관된 사용성을 제공하여 이용자 만족도를 높이고자 네이버 클립 지면에서 광고 클릭 시 연결되는 랜딩페이지 노출 방식에 대한 테스트를 진행합니다. 테스트 기간 동안 클립 지면에 노출되는 광고는 클릭 시 랜딩페이지가 화면 전체로 전환되지 않고, 보고 있던 화면 위로 하단에서 올라오는 '바텀시트' 형태로 노출됩니다. (네이버 클립 서비스 내 일반 콘텐츠의 스티커(태그) 클릭 시 적용되어 있는 방식과 동일합니다.) ​ 네이버 디스플레이 광고를 운영 중인 광고",
+      "platform": "네이버 광고"
+    },
+    {
+      "id": "/entry/20260810-news-clipping",
+      "title": "2026년 8월 10일주 뉴스클리핑",
+      "excerpt": "한 주 간의 <mark>디지털 미디어와 마케팅</mark> 관련 주요 뉴스를 모아 전해드립니다. <mark>구글, 국내 모바일 앱 MAU 네이버 첫 추월…AI 검색 확산에 검색시장 지형 변화</mark> 구글이 지난달 앱 MAU 4,702만 명을 기록하며 네이버(4,684만 명)를 앞서 2021년 통계 집계 이후 처음으로 1위를 기록함. 제미나이와 AI 검색 기능 강화 등이 구글 이용자 증가에 영향을 미친 것으로 분석됨. 다만 DAU는 네이버가 2,675만 명으로 구글(1,732만 명)을 크게 앞섰고, 1인당 월평균 사용 시간도 네이버가 약 6배 높은 것으로 나타나 실제 이용 빈도와 체류 측면에서는 네이버의 우위가 이어지고 있음. 🔗구글, 국내 이용자수 네이버 첫 추월…포털 지형 흔드나 <mark>인스타그램, 10년 만에 영문 워드마크 변경</mark> 인스타그램이 2016년 이후 약 10년 만에 영문 워드마크를 변경함. 기존 필기체 형태와 브랜드 정체성은 유지하면서 글자의 곡선을 강조해 보다 선명하고 현대적인 디자인으로 다듬음. 이번 변화는 영문 워드마크에 한정되며 분…",
+      "platforms": [
+        "인스타그램",
+        "네이버",
+        "구글"
+      ],
+      "category": "뉴스클리핑",
+      "date": "2026-08-18",
+      "is_pinned": false,
+      "is_new": false,
+      "url": "https://blog.nasmedia.co.kr/entry/20260810-news-clipping",
+      "highlights": [
+        {
+          "platform": "네이버",
+          "headline": "구글, 국내 모바일 앱 MAU 네이버 첫 추월…AI 검색 확산에 검색시장 지형 변화"
+        },
+        {
+          "platform": "인스타그램",
+          "headline": "인스타그램, 10년 만에 영문 워드마크 변경"
+        },
+        {
+          "platform": "당근",
+          "headline": "당근, 맞춤형 광고 강화…로컬 데이터 기반 광고 플랫폼 확대"
+        },
+        {
+          "platform": "유튜브",
+          "headline": "유튜브, 2027년부터 수익 창출 기준 상향"
+        },
+        {
+          "platform": "메타",
+          "headline": "메타, 라이브 방송부터 상품 구매까지 연결"
+        },
+        {
+          "platform": "틱톡",
+          "headline": "틱톡샵, 미국 온라인 쇼핑 시장서 급성장"
+        },
+        {
+          "platform": "배민",
+          "headline": "배민, 패션 카테고리 강화"
+        },
+        {
+          "platform": "OTT",
+          "headline": "글로벌 OTT, K예능 서바이벌 투자 확대"
+        }
+      ],
+      "platform": "나스미디어 뉴스클리핑"
+    },
+    {
+      "id": 25524,
+      "title": "기존 캠페인 종료 안내 (디스플레이 광고 개편 전 버전, 도달률 높이기)",
+      "excerpt": "안녕하세요, 토스애즈입니다.“디스플레이 광고 개편 전 버전”으로 운영 중인 캠페인과 “도달률 높이기” 목표로 운영 중인 캠페인이2026년 9월 8일(화) 종료될 예정입니다.1. 종료 일시2026년 9월 8일(화) 오후 7시종료 일시 이후, 대상 캠페인은 집행이 자동 중단됩니다.집행 중단 이후에는 해당 캠페인을 다시 운영할 수 없습니다.2. 운영 종료 대상1) “디스플레이 광고 개편 전” 버전으로 운영 중인 캠페인2026년 7월 1일 디스플레이 광고 개편 이전에 생성된 캠페인을 의미합니다.[캠페인 생성 > 광고세트 설정] 화면이 아래",
+      "category": "공지",
+      "date": "2026-08-18",
+      "is_pinned": false,
+      "is_new": false,
+      "url": "https://tossads.toss.im/notice/25524",
+      "platform": "토스애즈"
+    },
+    {
+      "id": 25522,
+      "title": "직접 타겟팅 '타겟 최적화' 기능 종료 안내",
+      "excerpt": "안녕하세요, 토스애즈입니다.디스플레이 광고 광고세트의 직접 타겟팅에서 설정하실 수 있었던 '타겟 최적화' 기능의 제공이 종료될 예정입니다.토스가 자동으로 타겟을 탐색하는 기능을, 더 고도화된 '오토 타겟팅'으로 일원화하기 위한 변경입니다.이에 따라 8월 27일(목)부터 '타겟 최적화'를 새롭게 설정하실 수 없으니, 아래 상세 내용을 참고해주시길 바랍니다.1. 종료 일시8월 27일(목) 오후 7시2. 신규 타겟팅 설정종료 일시 이후 직접 타겟팅 설정 시 '타겟 최적화' 기능을 사용할 수 없습니다.8월 26일(수)까지는 기존과 동일하게",
+      "category": "공지",
+      "date": "2026-08-18",
+      "is_pinned": false,
+      "is_new": false,
+      "url": "https://tossads.toss.im/notice/25522",
+      "platform": "토스애즈"
+    },
+    {
+      "id": 100967,
+      "title": "[카카오비즈니스] '카카오광고' 서비스 운영정책 개정 사전공지 (9/28)",
+      "category": "공지/이벤트",
+      "date": "2026-08-18",
+      "is_pinned": false,
+      "is_new": false,
+      "url": "https://lounge-board.kakao.com/bulletin/100967?serviceType=KAKAOMOMENT",
+      "platform": "카카오모먼트"
+    },
+    {
+      "id": 25520,
+      "title": "라이브 마켓 CTA 클릭 수 / 클릭자 수 이벤트 집계 방식 개선 안내",
+      "excerpt": "안녕하세요, 토스애즈입니다.라이브 마켓 CTA 클릭 수/클릭자 수 이벤트 집계 방식이 개선되어 안내드립니다.[적용일]  26. 8. 18.(화) 00시 ~[변경 내용]기존 하나의 이벤트로 집계되던 CTA 클릭 수/클릭자 수 이벤트 집계 방식이 방송 상태(방송중 / 방송 종료)에 따라 별도의 이벤트로 분리되어 집계됩니다.방송중라이브 보고 랜덤 포인트 받기 CTA 클릭라이브 보고 랜덤 포인트 받기 CTA 클릭자 수방송 종료지난 방송 보러가기 CTA 클릭 수 지난 방송 보러가기 CTA 클릭자 수집계 기준 자체는 기존과 동일하며, 집계 방",
+      "category": "공지",
+      "date": "2026-08-14",
+      "is_pinned": false,
+      "is_new": false,
+      "url": "https://tossads.toss.im/notice/25520",
+      "platform": "토스애즈"
+    },
+    {
       "id": 100964,
       "title": "[상품] 프로필 풀뷰 상품 노출 변경사항 안내",
       "category": "상품/서비스",
@@ -1913,6 +2664,111 @@
       "is_new": false,
       "url": "https://lounge-board.kakao.com/bulletin/100964?serviceType=KAKAOMOMENT",
       "platform": "카카오모먼트"
+    },
+    {
+      "id": 25508,
+      "title": "동영상 캠페인 iOS 재생 수 집계 방식 개선 안내",
+      "excerpt": "안녕하세요, 토스애즈입니다.동영상 캠페인의 iOS 재생 수 집계 방식이 개선되어 안내드립니다.변경 내용iOS 환경에서 영상 광고의 재생 수가 보다 정교하게 집계됩니다.집계 기준 자체는 기존과 동일하며, 집계 방식만 개선됩니다.이에 따라 재생 수가 일부 낮아진 것처럼 보일 수 있습니다.영향 범위현재 운영 중이거나 앞으로 운영하는 동영상 캠페인에 적용됩니다.이미 종료된 캠페인의 지표에는 변화가 없습니다.적용 일정이번 주부터 순차 적용되며, 주 내 전체 반영될 예정입니다.지표가 실제로 감소한 것이 아니라 집계 방식이 정교해지면서 나타나는",
+      "category": "공지",
+      "date": "2026-08-13",
+      "is_pinned": false,
+      "is_new": false,
+      "url": "https://tossads.toss.im/notice/25508",
+      "platform": "토스애즈"
+    },
+    {
+      "id": 33495,
+      "title": "[신규 노출 영역] 네이버 모바일 페이 > 머니스토리 안내 (8/19)",
+      "category": "디스플레이 광고",
+      "date": "2026-08-12",
+      "is_pinned": false,
+      "is_new": false,
+      "url": "https://ads.naver.com/notice/33495",
+      "excerpt": "안녕하세요, 네이버 디스플레이 광고 운영자입니다. 네이버 모바일 페이 > 머니스토리 지면에 성과형 광고가 노출될 예정입니다. 이용자가 경제·재테크 관련 콘텐츠를 이용하는 자연스러운 흐름 속에서 광고가 노출되어, 광고 성과 향상에 도움이 될 것으로 기대합니다. 자세한 내용은 아래를 참고해 주시기 바랍니다. ​ ​ ■ 노출 시점 2026년 8월 19일(수) ~ * 노출 시점은 내부 사정에 따라 변동될 수 있습니다. ​ ■ 노출 영역 및 적용 상품 안내 ​ 1. 네이버 모바일 페이 > 머니스토리 > 인기탭 리스트 - 게재 위치 : 네이버",
+      "platform": "네이버 광고"
+    },
+    {
+      "id": 33492,
+      "title": "디스플레이 광고 도달 보고서 제공 안내",
+      "category": "디스플레이 광고",
+      "date": "2026-08-12",
+      "is_pinned": false,
+      "is_new": false,
+      "url": "https://ads.naver.com/notice/33492",
+      "excerpt": "안녕하세요, 네이버 디스플레이 광고 운영자입니다. ​ 네이버 디스플레이 광고 플랫폼에서 캠페인과 광고그룹 단위의 '도달' 지표를 확인할 수 있는 '도달 보고서' 제공합니다. 도달 보고서를 통해 집행 중인 광고가 얼마나 많은 사용자에게 노출되었는지 확인하실 수 있으며, 캠페인의 도달 성과를 파악하는 데 활용하실 수 있습니다. 모든 광고주님께서는 아래 상세 내용을 확인하시고 광고 운영에 참고하시기 바랍니다. ​ ​ ■ 적용 일자 - 2026년 8월 12일(수) ​ ■ 도달 보고서 안내 도달 보고서는 광고가 도달한 사용자 규모를 확인할 ",
+      "platform": "네이버 광고"
+    },
+    {
+      "id": 33469,
+      "title": "[디스플레이 광고] 시리즈 > 작품 하단 성과형 광고 유형 추가 안내",
+      "category": "디스플레이 광고",
+      "date": "2026-08-12",
+      "is_pinned": false,
+      "is_new": false,
+      "url": "https://ads.naver.com/notice/33469",
+      "excerpt": "안녕하세요, 네이버 디스플레이 광고 운영자입니다. ​ 시리즈 이용 고객층에게 효과적으로 광고를 노출할 수 있도록, 시리즈 > 작품 하단 영역에 노출 가능한 성과형 광고 유형이 확대되어 안내드립니다. 기존에는 이미지 배너(1250x560) 단일 유형만 노출 가능했으나, 2026년 8월 19일(수) 부터 아래와 같은 성과형 광고 유형이 추가됩니다. • 16:9 네이티브 이미지 피드 광고 • 16:9 네이티브 동영상 피드 광고 • 피드 컬렉션형 광고 ​ ■ 적용일정 - 2026년 8월 19일(수) 순차 적용 ​ ■ 변경 사항 시리즈 작품",
+      "platform": "네이버 광고"
+    },
+    {
+      "id": "/entry/20260803-news-clipping",
+      "title": "2026년 8월 3일주 뉴스클리핑",
+      "excerpt": "한 주 간의 <mark>디지털 미디어와 마케팅</mark> 관련 주요 뉴스를 모아 전해드립니다. <mark>네이버·카카오, 2분기 호실적 속 AI 수익화 격돌</mark> 네이버·카카오가 올해 2분기 나란히 성장세를 기록하며 AI 사업의 본격적인 수익화 단계 진입을 선언함. 네이버는 AI 탭과 AI 브리핑 광고를 앞세운 '실행형 AI'를 통해 광고 및 쇼핑 사업화에 집중하고 있음. 반면 카카오는 카카오톡 기반으로 이용자 의도를 파악해 거래로 연결하는 '의도경제' 서비스를 확장 중임. 🔗'검색·결제' vs '톡'…AI 수익화 길 갈렸다 <mark>네이버, '채널 검색' 출시</mark><mark>…</mark><mark>AI 기반 숏폼 생태계 확장</mark> 네이버가 숏폼 창작자의 채널 정보와 콘텐츠를 한데 모아 보여주는 '채널 검색' 서비스를 출시함. 이는 이용자의 개별 콘텐츠 관심을 창작자 탐색과 소비로 이어지게 하여 선순환 생태계를 구축하려는 전략으로, '클립 AI 브리핑' 연계로 창작자 노출을 3배 늘린 데 이어 연내 'AI탭'에도 동영상 활용을 확대할 계획임. …",
+      "platforms": [
+        "네이버",
+        "카카오톡",
+        "카카오"
+      ],
+      "category": "뉴스클리핑",
+      "date": "2026-08-10",
+      "is_pinned": false,
+      "is_new": false,
+      "url": "https://blog.nasmedia.co.kr/entry/20260803-news-clipping",
+      "highlights": [
+        {
+          "platform": "네이버",
+          "headline": "네이버·카카오, 2분기 호실적 속 AI 수익화 격돌"
+        },
+        {
+          "platform": "유튜브",
+          "headline": "카페24, 아시아 최초 유튜브 크리에이터 파트너십 API 연동"
+        },
+        {
+          "platform": "당근",
+          "headline": "당근, '동네걷기' 출시 1년"
+        },
+        {
+          "platform": "챗GPT",
+          "headline": "오픈AI, 챗GPT 무료 이용자에 ‘GPT-5.6 루나’ 무제한 제공"
+        },
+        {
+          "platform": "카카오",
+          "headline": "카카오, 카나나-오 음성 생성 고도화…자연어로 말투·감정까지 제어"
+        },
+        {
+          "platform": "카카오페이",
+          "headline": "카카오페이, 마이데이터 기반 AI 금융 에이전트 ‘AI코치’ 출시"
+        },
+        {
+          "platform": "틱톡",
+          "headline": "디즈니플러스, 틱톡 숏폼 콘텐츠 유통 확대"
+        },
+        {
+          "platform": "OTT",
+          "headline": "…OTT·소셜미디어 경계 허문다"
+        }
+      ],
+      "platform": "나스미디어 뉴스클리핑"
+    },
+    {
+      "id": 25492,
+      "title": "[중요] 일주일 방문 미션(협력광고) 오픈 안내",
+      "excerpt": "안녕하세요, 토스애즈입니다.2026년 8월 10일, 토스 애즈에 신규 일주일 방문 미션(협력광고) 상품이 오픈됩니다.상품 안내1. 오픈 일정2026년 8월 10일 오후 6시8월 10일 오후 6시부터 일주일 방문 미션(협력광고) 상품 집행을 원하시는 경우 캠페인을 생성할 수 있습니다.올리브영과 함께하는 협력 광고 모델로 올리브영에 입점한 브랜드만 집행할 수 있습니다.2. 일주일 방문 미션(협력미션) 상품 소개일주일 방문 미션(협력광고)는 상품 좋아요 누르기, 장바구니 담기, 구경하기 같은 미션을 통해 사용자의 인게이지먼트를 올릴 수 ",
+      "category": "공지",
+      "date": "2026-08-10",
+      "is_pinned": true,
+      "is_new": false,
+      "url": "https://tossads.toss.im/notice/25492",
+      "platform": "토스애즈"
     },
     {
       "id": 100960,
@@ -1933,6 +2789,47 @@
       "is_new": false,
       "url": "https://lounge-board.kakao.com/bulletin/100951?serviceType=KAKAOMOMENT",
       "platform": "카카오모먼트"
+    },
+    {
+      "id": "/entry/20260727-news-clipping",
+      "title": "2026년 7월 27일주 뉴스클리핑",
+      "excerpt": "한 주 간의 <mark>디지털 미디어와 마케팅</mark> 관련 주요 뉴스를 모아 전해드립니다. <mark>구글, 24시간 스스로 일하는 AI 에이전트 '제미나이 스파크' 국내 출시</mark> 구글이 이용자를 대신해 복잡한 작업을 처음부터 끝까지 수행하는 AI 에이전트 ‘제미나이 스파크’를 국내에 출시함. 스마트폰이나 노트북을 사용하지 않는 동안에도 작업을 이어가며, 지메일·구글 독스·스프레드시트 등과 연동해 이메일 정리와 문서 작성 등을 자동 처리함. 🔗\"화면 꺼져도 홀로 일한다\"…구글, 24시간 자율 AI '제미나이 스파크' 韓 출격 <mark>네이버, AI 브리핑 파파고·스마트렌즈로 확대</mark><mark>…검색부터 실행까지 연결</mark> 네이버가 AI 브리핑을 파파고와 스마트렌즈에 확대 적용하며 이미지·텍스트 기반 검색과 자사 서비스 간 연계를 강화함. 파파고에서는 번역과 함께 상품·맛집 정보를, 스마트렌즈에서는 이미지 속 장소·상품 정보를 요약해 제공하며 관련 콘텐츠와 구매·예약 경로까지 연결함. 🔗\"여행지서 사진 한 장이면 번역 끝\"…네이버, 'AI …",
+      "platforms": [
+        "네이버",
+        "구글"
+      ],
+      "category": "뉴스클리핑",
+      "date": "2026-08-03",
+      "is_pinned": false,
+      "is_new": false,
+      "url": "https://blog.nasmedia.co.kr/entry/20260727-news-clipping",
+      "highlights": [
+        {
+          "platform": "구글",
+          "headline": "구글, 24시간 스스로 일하는 AI 에이전트 '제미나이 스파크' 국내 출시"
+        },
+        {
+          "platform": "네이버",
+          "headline": "네이버, AI 브리핑 파파고·스마트렌즈로 확대"
+        },
+        {
+          "platform": "카카오",
+          "headline": "카카오, 카카오맵과 카나나 결합"
+        },
+        {
+          "platform": "챗GPT",
+          "headline": "오픈AI, 챗GPT 활성이용자 10억명 돌파"
+        },
+        {
+          "platform": "메타",
+          "headline": "…메타·삼성과 삼파전"
+        },
+        {
+          "platform": "OTT",
+          "headline": "글로벌 OTT, 웹툰 넘어 대문호 원작으로"
+        }
+      ],
+      "platform": "나스미디어 뉴스클리핑"
     },
     {
       "id": 100949,
@@ -1983,6 +2880,103 @@
       "platform": "메타 for Business"
     },
     {
+      "id": "/entry/20260720-news-clipping",
+      "title": "2026년 7월 20일주 뉴스클리핑",
+      "excerpt": "한 주 간의 <mark>디지털 미디어와 마케팅</mark> 관련 주요 뉴스를 모아 전해드립니다. <mark>삼성전자, 갤럭시 언팩 2026에서 AI 기반 신제품 공개…구글·넷플릭스와 협업</mark> 삼성이 갤럭시 언팩 2026에서 AI 기반 신제품을 공개하며 실행형 AI 경험을 강화함. 구글 제미나이와 넷플릭스 등 주요 서비스와의 협업을 확대하며 AI 활용성과 앱 생태계 연동을 강화함. AI 경쟁이 모델 성능을 넘어 플랫폼 협업과 생태계 중심으로 확대되는 흐름. 🔗말 한마디에 40개 앱 움직인다…'대화' 넘어 '실행' 나선 폰AI <mark>네이버페이, AI 기반 'Npay 연금' 출시…맞춤형 자산관리 서비스 확대 </mark> 네이버페이가 국민연금·퇴직연금·개인연금을 통합 조회하고 AI 기반 맞춤형 연금 관리 서비스 'Npay 연금'을 출시함. AI가 이용자 데이터를 분석해 노후 준비 수준을 진단하고 추가 납입, 수익률 개선 등 개인별 관리 방안을 제안함. 금융 데이터를 활용한 초개인화 자산관리 서비스 확대로 AI 금융 경쟁력 강화에 나서는 전략으로 해석됨.🔗네이버페…",
+      "platforms": [
+        "네이버페이",
+        "네이버",
+        "구글"
+      ],
+      "category": "뉴스클리핑",
+      "date": "2026-07-27",
+      "is_pinned": false,
+      "is_new": false,
+      "url": "https://blog.nasmedia.co.kr/entry/20260720-news-clipping",
+      "highlights": [
+        {
+          "platform": "구글",
+          "headline": "삼성전자, 갤럭시 언팩 2026에서 AI 기반 신제품 공개…구글·넷플릭스와 협업"
+        },
+        {
+          "platform": "네이버페이",
+          "headline": "네이버페이, AI 기반 'Npay 연금' 출시…맞춤형 자산관리 서비스 확대"
+        },
+        {
+          "platform": "틱톡",
+          "headline": "틱톡, 국내 기업 대상 일본 틱톡샵 지원…글로벌 커머스 확대"
+        },
+        {
+          "platform": "카카오톡",
+          "headline": "카카오, 카카오톡 외부 서비스 연동 확대…에이전트 AI 플랫폼 전환 가속"
+        },
+        {
+          "platform": "유튜브",
+          "headline": "유튜브, AI 저품질 콘텐츠 수익 제한…창작 중심 수익 정책 강화"
+        },
+        {
+          "platform": "OTT",
+          "headline": "OTT, 광고형 요금제 안착…광고 플랫폼 전환 본격화"
+        },
+        {
+          "platform": "쿠팡",
+          "headline": "쿠팡플레이, 맨시티전 '팀 K리그' 명단 공개…스포츠 독점 콘텐츠 경쟁력 강화"
+        }
+      ],
+      "platform": "나스미디어 뉴스클리핑"
+    },
+    {
+      "id": 100932,
+      "title": "[상품] 매출 성장의 치트키, 카카오비즈 멤버십 주요 혜택 안내",
+      "category": "상품/서비스",
+      "date": "2026-07-27",
+      "is_pinned": false,
+      "url": "https://lounge-board.kakao.com/bulletin/100932?serviceType=KAKAOMOMENT",
+      "platform": "카카오모먼트",
+      "is_new": false
+    },
+    {
+      "id": 100936,
+      "title": "[상품] 카카오톡 브랜드픽 집행 기준 확대 및 등록 화면 개선 안내 (07/28)",
+      "category": "상품/서비스",
+      "date": "2026-07-24",
+      "is_pinned": false,
+      "url": "https://lounge-board.kakao.com/bulletin/100936?serviceType=KAKAOMOMENT",
+      "platform": "카카오모먼트",
+      "is_new": false
+    },
+    {
+      "id": 33083,
+      "title": "경기도 안양시 만안구 지역체계 변경에 따른 광고주 안내",
+      "category": "디스플레이 광고",
+      "date": "2026-07-23",
+      "is_pinned": false,
+      "is_new": false,
+      "url": "https://ads.naver.com/notice/33083",
+      "excerpt": "안녕하세요. 네이버 디스플레이 광고 운영자입니다. 보다 정확한 지역 타겟팅 제공을 위해 행정안전부 기준 행정구역 정보를 반영하여 아래 지역 정보가 업데이트될 예정입니다. 광고주 여러분께서는 아래 내용을 확인하시어 광고 운영에 참고하시기 바랍니다. (▶ 행정안전부 안내 사항 참고) ​ ​ ■ 변경 일시 - 2026년 7월 24일(금) * 상기 일정은 당사 사정에 의해 변경될 수 있습니다. 일정 변경 시 본 공지 사항을 통해 다시 안내드리겠습니다. ■ 변경 내용 - 안양8동·안양9동 행정동 폐지 및 명학동·병목안동 행정동 신설 시/도 ",
+      "platform": "네이버 광고"
+    },
+    {
+      "id": 100933,
+      "title": "상품 카탈로그 광고 카카오톡 노출 지원 범위 확대 안내 (7/28)",
+      "category": "상품/서비스",
+      "date": "2026-07-22",
+      "is_pinned": false,
+      "url": "https://lounge-board.kakao.com/bulletin/100933?serviceType=KAKAOMOMENT",
+      "platform": "카카오모먼트",
+      "is_new": false
+    },
+    {
+      "id": 100930,
+      "title": "[상품] 카카오 선물하기 홈 CPT 랜딩 URL 변경사항 안내 (7/28)",
+      "category": "상품/서비스",
+      "date": "2026-07-22",
+      "is_pinned": false,
+      "url": "https://lounge-board.kakao.com/bulletin/100930?serviceType=KAKAOMOMENT",
+      "platform": "카카오모먼트",
+      "is_new": false
+    },
+    {
       "id": "/entry/2607adissue-navermapads",
       "title": "오프라인 방문을 유도하는 네이버지도 신규 광고상품 - 버블키워드패키지, 팝업스토어 솔루션",
       "excerpt": "🗺️ 지도에서 발견한 브랜드, 방문까지 이어지다지도 서비스는 이제 길 안내를 넘어 장소를 발견하고 경험하는 플랫폼으로 확장하고 있습니다. 이용자는 특정 장소를 검색할 때 외에도 지도를 둘러보는 과정에서 새로운 매장과 브랜드를 발견하고, 상세 정보를 확인한 뒤 저장·길찾기·예약·방문으로 행동을 이어가는데요.이러한 변화에 맞춰 네이버지도는 지난 4월, 이용자의 장소 탐색 여정에 맞춘 광고 상품과 솔루션 두 가지를 선보였습니다. '버블키워드 패키지'는 지도 이용 과정에서 브랜드를 발견하고 관련 장소를 탐색하도록 유도하며, '팝업스토어 솔루션'은 탐색한 장보의 정보와 경험을 구체적으로 제공해 실제 방문 행동으로 연결합니다.즉, 발견 - 탐색 - 행동으로 이어지는 단계마다 브랜드 접점을 마련한 건데요. 네이버지..",
@@ -1998,6 +2992,76 @@
       "platform": "나스미디어 광고상품업데이트"
     },
     {
+      "id": 100926,
+      "title": "[시스템] 메시지 광고 친구 추가 지표 집계 기준 변경 안내(7/29)",
+      "category": "시스템/개선",
+      "date": "2026-07-21",
+      "is_pinned": false,
+      "url": "https://lounge-board.kakao.com/bulletin/100926?serviceType=KAKAOMOMENT",
+      "platform": "카카오모먼트",
+      "is_new": false
+    },
+    {
+      "id": "/entry/20260713-news-clipping",
+      "title": "2026년 7월 13일주 뉴스클리핑",
+      "excerpt": "한 주 간의 <mark>디지털 미디어와 마케팅</mark> 관련 주요 뉴스를 모아 전해드립니다. <mark>네이버, 밴드 광고 지면 확대</mark><mark>…</mark><mark>앱 내 광고 노출 영역 확장</mark> 네이버가 7월 16일부터 밴드 앱 내 신규 광고 지면과 광고 상품을 추가함. 게시글 댓글 하단과 앱 종료 화면까지 광고 노출 범위를 확대하며 이용자 접점을 넓힘. 플랫폼 내 광고 인벤토리 확대를 통한 광고 경쟁력 및 수익성 강화 행보로 해석됨.🔗네이버, '밴드'에 광고판 넓히고 AI 입힌다…광고 수익화 기대감 '쑥' <mark>네이버, AI탭 이용자 1천만명 돌파</mark><mark>…</mark><mark>실행형 AI 에이전트 고도화</mark> 네이버 AI탭 이용자가 1천만명을 돌파하고, 정식 출시 이후 이용자 검색 활용도가 크게 확대됨. AI 브리핑·스마트렌즈와의 연동 강화와 분야별 AI 에이전트 도입을 통해 실행형 AI 검색 생태계 확대 추진. 🔗정보 탐색 넘어 실행까지…네이버 AI탭 이용자 1천만명 돌파 <mark>구글, 검색에 AI 이미</mark>…",
+      "platforms": [
+        "네이버"
+      ],
+      "category": "뉴스클리핑",
+      "date": "2026-07-20",
+      "is_pinned": false,
+      "is_new": false,
+      "url": "https://blog.nasmedia.co.kr/entry/20260713-news-clipping",
+      "highlights": [
+        {
+          "platform": "네이버",
+          "headline": "네이버, 밴드 광고 지면 확대"
+        },
+        {
+          "platform": "구글",
+          "headline": "구글, 검색에 AI 이미지 생성 기능 도입…AI 검색 경험 확대"
+        },
+        {
+          "platform": "인스타그램",
+          "headline": "메타, 인스타그램 연동 AI 이미지 생성 기능 사흘 만에 중단"
+        },
+        {
+          "platform": "당근",
+          "headline": "당근, 전국 거래 확대…이커머스 시장 공략 본격화"
+        },
+        {
+          "platform": "카카오톡",
+          "headline": "카카오, AI 기반 선물 추천 강화…카카오톡 커머스 접점 확대"
+        },
+        {
+          "platform": "OTT",
+          "headline": "OTT 시장, 콘텐츠 경쟁 넘어 AI 기반 플랫폼 경쟁 본격화"
+        }
+      ],
+      "platform": "나스미디어 뉴스클리핑"
+    },
+    {
+      "id": 100927,
+      "title": "'전남광주통합특별시'신설에 따른 모먼트 타겟팅 및 Open API 변동 사항 안내",
+      "category": "시스템/개선",
+      "date": "2026-07-20",
+      "is_pinned": false,
+      "url": "https://lounge-board.kakao.com/bulletin/100927?serviceType=KAKAOMOMENT",
+      "platform": "카카오모먼트",
+      "is_new": false
+    },
+    {
+      "id": 100925,
+      "title": "보고서 당일 실시간 조회 지원 안내",
+      "category": "공지/이벤트",
+      "date": "2026-07-15",
+      "is_pinned": false,
+      "url": "https://lounge-board.kakao.com/bulletin/100925?serviceType=KAKAOMOMENT",
+      "platform": "카카오모먼트",
+      "is_new": false
+    },
+    {
       "id": 32858,
       "title": "[복구완료] 디지털옥외광고(DOOH) 소재 생성 불가 안내",
       "category": "디지털옥외광고",
@@ -2006,6 +3070,64 @@
       "is_new": false,
       "url": "https://ads.naver.com/notice/32858",
       "platform": "네이버 광고"
+    },
+    {
+      "id": 100923,
+      "title": "픽셀&SDK 지표에 모델링된 전환 반영 안내(정확한 전환 측정을 위한 모델링적용)",
+      "category": "공지/이벤트",
+      "date": "2026-07-14",
+      "is_pinned": false,
+      "url": "https://lounge-board.kakao.com/bulletin/100923?serviceType=KAKAOMOMENT",
+      "platform": "카카오모먼트",
+      "is_new": false
+    },
+    {
+      "id": "/entry/20260706-news-clipping",
+      "title": "2026년 7월 6일주 뉴스클리핑",
+      "excerpt": "한 주 간의 <mark>디지털 미디어와 마케팅</mark> 관련 주요 뉴스를 모아 전해드립니다. <mark>네이버, AI 브리핑 광고 도입...AI 검색 광고 시장 본격화</mark> 네이버가 AI 브리핑 광고를 도입하며 생성형 AI 검색의 수익화 모델 확대에 나섬. AI 기반 광고 자동화와 문맥형 광고 노출을 통해 검색 광고 시장의 패러다임 전환을 시도하는 모습임. 광고 효율 제고와 새로운 수익원 확보를 노린 전략으로 해석됨. 🔗네이버 AI 답변에 광고 붙는다…수익화보다 신뢰가 숙제 <mark>네이버, AI탭 중심 '문제 해결형 검색' 전환...AI 검색 광고·창작자 지원 확대</mark> 네이버가 AI탭을 중심으로 검색을 정보 탐색에서 예약·구매 등 실행까지 연결하는 문제 해결형 서비스로 전환하는 데 나섬. 검색 횟수나 체류 시간보다 거래와 재방문 등 '체류 가치'를 핵심 지표로 삼으며 AI 기반 검색 생태계 재편을 추진하는 모습임.🔗\"클릭수·체류시간보다 중요한 것\" 뭐길래…확 달라진 네이버 'AI 검색' [2026 한경 AX 서밋] <mark>카카오, 카카오톡 AI</mark>…",
+      "platforms": [
+        "네이버"
+      ],
+      "category": "뉴스클리핑",
+      "date": "2026-07-13",
+      "is_pinned": false,
+      "is_new": false,
+      "url": "https://blog.nasmedia.co.kr/entry/20260706-news-clipping",
+      "highlights": [
+        {
+          "platform": "네이버",
+          "headline": "네이버, AI 브리핑 광고 도입...AI 검색 광고 시장 본격화"
+        },
+        {
+          "platform": "카카오톡",
+          "headline": "카카오, 카카오톡 AI 에이전트 고도화...장소 추천"
+        },
+        {
+          "platform": "메타",
+          "headline": "메타 스레드, MAU 5억명 돌파...광고 수익화 기반 확대"
+        },
+        {
+          "platform": "구글",
+          "headline": "구글, AI 생성 광고 라벨 도입...AI 제작 여부 공개"
+        },
+        {
+          "platform": "오픈AI",
+          "headline": "오픈AI, 차세대 음성 AI 'GPT 라이브' 공개...실시간 대화"
+        },
+        {
+          "platform": "챗GPT",
+          "headline": "챗GPT, 상반기 신규 설치 1위...국내 모바일 앱 시장서 AI 서비스 존재감 확대"
+        },
+        {
+          "platform": "쿠팡",
+          "headline": "쿠팡플레이, 광고 제거 '프리미엄 서비스' 도입"
+        },
+        {
+          "platform": "유튜브",
+          "headline": "넷플릭스·유튜브·디즈니, 월드컵 중계권 경쟁 참전…라이브 스포츠 확보전 본격화"
+        }
+      ],
+      "platform": "나스미디어 뉴스클리핑"
     },
     {
       "id": "https://www.facebook.com/business/news/muse-image-for-businesses",
@@ -2018,6 +3140,41 @@
       "platform": "메타 for Business"
     },
     {
+      "id": "/entry/20260629-news-clipping",
+      "title": "2026년 6월 29일주 뉴스클리핑",
+      "excerpt": "한 주 간의 <mark>디지털 미디어와 마케팅</mark> 관련 주요 뉴스를 모아 전해드립니다. <mark>카카오TV 서비스 종료...카톡 숏폼으로 광고·커머스 접점 확대 예정 </mark> 카카오TV가 9년 만에 서비스를 종료함. 콘텐츠 시장이 OTT·숏폼 중심으로 재편되면서 자체 동영상 플랫폼으로서 입지가 약해진 것이 배경으로 해석됨. 카카오톡 내 숏폼 콘텐츠를 확대 배치해 이용자 체류 시간과 광고·커머스 접점을 늘리고, 카카오톡 자체를 콘텐츠 소비 플랫폼으로 전환할 전망임. 🔗카카오TV 9년 만에 퇴장...카톡 숏폼으로 새판 짠다 <mark>네이버, 올 상반기 국내 검색엔진 점유율 1위...'AI탭' 성과 두각 </mark> 네이버가 올해 상반기 국내 검색엔진 점유율 64.39%를 기록하며 1위를 차지함. 2024년 상반기보다 6.54%P 높아진 수치로, 'AI탭' 서비스가 점유율 상승에 기여한 것으로 해석됨. 네이버를 중심으로 AI 검색 경험이 고도화되면서, 향후 국내 검색 시장에서는 'AI 검색의 효용성'이 더욱 중요한 경쟁 요소가 될 전망임. 🔗구글 맹추격에도…",
+      "platforms": [
+        "네이버",
+        "카카오톡",
+        "카카오",
+        "OTT"
+      ],
+      "category": "뉴스클리핑",
+      "date": "2026-07-06",
+      "is_pinned": false,
+      "is_new": false,
+      "url": "https://blog.nasmedia.co.kr/entry/20260629-news-clipping",
+      "highlights": [
+        {
+          "platform": "카카오",
+          "headline": "카카오TV 서비스 종료...카톡 숏폼으로 광고·커머스 접점 확대 예정"
+        },
+        {
+          "platform": "네이버",
+          "headline": "네이버, 올 상반기 국내 검색엔진 점유율 1위...'AI탭' 성과 두각"
+        },
+        {
+          "platform": "메타",
+          "headline": "메타, AI 기반 SNS 앱 '포켓' 출시...SNS 생태계 확장 행보"
+        },
+        {
+          "platform": "OTT",
+          "headline": "웨이브, OTT 중 1인당 월평균 사용 시간 1위...출석 이벤트 상시 운영"
+        }
+      ],
+      "platform": "나스미디어 뉴스클리핑"
+    },
+    {
       "id": "/business/ko/blog/tiktok-growth-max-mini-series",
       "title": "틱톡 Growth Max로 마이크로 시리즈를 제작하고 확장하세요",
       "excerpt": "틱톡에서 통합 콘텐츠와 광고 접근 방식을 통해 에피소드형 스토리텔링을 추가적인 성장으로 전환하세요.",
@@ -2027,6 +3184,50 @@
       "is_new": false,
       "url": "https://ads.tiktok.com/business/ko/blog/tiktok-growth-max-mini-series",
       "platform": "틱톡 for Business"
+    },
+    {
+      "id": "/entry/20260622-news-clipping",
+      "title": "2026년 6월 22일주 뉴스클리핑",
+      "excerpt": "한 주 간의 <mark>디지털 미디어와 마케팅</mark> 관련 주요 뉴스를 모아 전해드립니다. <mark>네이버, AI탭 정식 출시…검색창 중심 실행형 AI 에이전트 확대</mark> 네이버가 생성형 AI 기반 대화형 검색 서비스 ‘AI탭’을 전체 사용자 대상으로 정식 출시하며 모바일·PC 검색창에서 AI 검색 접근성을 확대함. 베타 출시 2개월 만에 누적 사용자 400만 명을 기록한 가운데, 장소 탐색·지도 확인·실시간 예약까지 연결하며 검색을 실행형 AI 에이전트로 확장하려는 전략적 행보로 해석됨🔗네이버, 대화형 검색 'AI탭' 정식 출시… 5,000만 사용자의 일상으로 <mark>네이버, AI 브리핑 검색광고 도입…하반기 AI 수익화 본격화</mark> 네이버가 7월 21일부터 AI 브리핑 지면에 검색광고를 노출하며 AI 서비스 기반 수익화에 본격 시동을 걺. 광고 에이전트가 검색어와 AI 브리핑 문맥을 분석해 적합한 상품 광고를 연결하는 방식으로, AI 브리핑 커버리지 확대와 함께 검색광고 지면을 AI 검색 영역으로 확장하려는 전략으로 해석됨🔗네이버 AI 브리핑…",
+      "platforms": [
+        "네이버"
+      ],
+      "category": "뉴스클리핑",
+      "date": "2026-06-29",
+      "is_pinned": false,
+      "is_new": false,
+      "url": "https://blog.nasmedia.co.kr/entry/20260622-news-clipping",
+      "highlights": [
+        {
+          "platform": "네이버",
+          "headline": "네이버, AI탭 정식 출시…검색창 중심 실행형 AI 에이전트 확대"
+        },
+        {
+          "platform": "카카오",
+          "headline": "카카오, 커머스 카탈로그 광고 출시…톡딜·선물하기 판매자 광고 집행 지원"
+        },
+        {
+          "platform": "유튜브",
+          "headline": "유튜브, 쇼츠 UX 개편…몰입형 시청·상호작용 강화"
+        },
+        {
+          "platform": "틱톡",
+          "headline": "틱톡, 쇼핑·여행·금융 기능 확대…숏폼 넘어 슈퍼앱 전환 가속"
+        },
+        {
+          "platform": "챗GPT",
+          "headline": "크리테오, 챗GPT 광고 한국 영업 확대…대화형 AI 광고 접점 확장"
+        },
+        {
+          "platform": "메타",
+          "headline": "메타, 저가형 AI 안경 출시…자체 브랜드로 웨어러블 AI 경쟁 대응"
+        },
+        {
+          "platform": "OTT",
+          "headline": "OTT, 숏폼 서비스 확대…콘텐츠 탐색에서 본편 시청 연결 강화"
+        }
+      ],
+      "platform": "나스미디어 뉴스클리핑"
     },
     {
       "id": "https://www.facebook.com/business/news/cannes-2026-cross-ai-threshold",
@@ -2306,6 +3507,68 @@
       "platform": "카카오모먼트"
     },
     {
+      "id": "/business/ko/blog/lead-generation-dfo-solution",
+      "title": "고품질 리드를 만드는 가장 확실한 방법, TikTok Lead Generation",
+      "excerpt": "단순 수집을 넘어 최종 전환까지, CPL 절감과 고품질 리드 확보를 동시에 실현하는 DFO 기술로 TikTok Lead Ads 최적화의 미래를 경험하세요!",
+      "category": "공지사항",
+      "date": "2026-02-27",
+      "is_pinned": false,
+      "is_new": false,
+      "url": "https://ads.tiktok.com/business/ko/blog/lead-generation-dfo-solution",
+      "platform": "틱톡 for Business"
+    },
+    {
+      "id": "/entry/2602adissue",
+      "title": "2026년 2월 - 토스, 플랫폼 대시보드 '인사이트 팁' 오픈",
+      "excerpt": "2026년 2월 디지털 미디어 애드 이슈월간 디지털 미디어 주요 업데이트를 전해드립니다.#토스토스, 플랫폼 대시보드 '인사이트 팁' 오픈토스가 플랫폼 대시보드에 인사이트 팁 기능을 새로 오픈했습니다. 이번 업데이트는 캠페인 진행 시 KPI를 더 효율적으로 달성할 수 있도록, 실행 가능한 형태의 인사이트를 제공하는 것이 핵심입니다.캠페인·세트가 인사이트 제공 조건을 충족하면 대시보드에 노출되고, 광고그룹을 최적화하는 데 도움이 되는 콘텐츠를 우선순위에 따라 안내해주는 방식이에요. 또한 최소 1주 이상 데이터가 쌓인 캠페인은 팁 적용 전·후 기간의 성과 변화를 함께 확인할 수 있어, 추천을 적용했을 때 실제로 무엇이 달라졌는지를 대시보드 내에서 바로 비교할 수 있도록 설계됐습니다.원문 리포트가 궁금하신가요?..",
+      "platforms": [
+        "토스"
+      ],
+      "category": "광고 상품 업데이트",
+      "date": "2026-02-20",
+      "is_pinned": false,
+      "is_new": false,
+      "url": "https://blog.nasmedia.co.kr/entry/2602adissue",
+      "platform": "나스미디어 광고상품업데이트"
+    },
+    {
+      "id": "/entry/2601adissue",
+      "title": "2026년 1월 - 네이버 크림(KREAM) DA 출시 및 게재 지면 추가 외",
+      "excerpt": "2026년 1월 디지털 미디어 애드 이슈 월간 디지털 미디어 상품 이슈와 주요 업데이트를 전해드립니다. 📢주요 이슈 - 네이버네이버, 크림(KREAM) DA 상품 출시 및 게재 지면 추가네이버는 지난 11월, 크림(KREAM) DA 상품을 새로 출시했습니다. 크림은 MAU 400만 명 규모의 탄탄한 유저 풀을 기반으로 연간 1,290만 건 수준의 활발한 거래가 이뤄지는 고관여 커머스 플랫폼인데요. 크림에 따르면, 크림의 핵심 유저층은 30~40대 남성 중심이며, 이들은 구매력이 높은 타겟층으로 남성 타겟 브랜드 집행에 적합합니다. 이용 패턴은 월요일과 일요일에 이용률이 높고, 주요 이용 시간대는 오후 6시~새벽 1시로 확인되었습니다. 이에 따라 30~40대 ..",
+      "platforms": [
+        "네이버",
+        "카카오",
+        "당근",
+        "구글",
+        "토스"
+      ],
+      "category": "광고 상품 업데이트",
+      "date": "2026-01-20",
+      "is_pinned": false,
+      "is_new": false,
+      "url": "https://blog.nasmedia.co.kr/entry/2601adissue",
+      "platform": "나스미디어 광고상품업데이트"
+    },
+    {
+      "id": "/entry/2512adissue",
+      "title": "2025년 12월 - 유튜브 마스트헤드(Masthead) 가격 변동 외",
+      "excerpt": "2025년 12월 디지털 미디어 애드 이슈월간 디지털 미디어 주요 업데이트를 전해드립니다.#구글 #메타 #카카오 #토스 #X#구글1. 유튜브 마스트헤드 가격 변동구글이 2026년부터 유튜브 마스트헤드(Masthead) 광고 상품의 가격을 인상한다고 밝혔습니다. CPM 마스트헤드는 기존 2,800원에서 3,000원으로 상향되며, CPH 마스트헤드 역시 1시간 기준 최저 집행 금액이 3,335만 원에서 3,800만 원으로 조정됩니다. 다만 CPM 마스트헤드의 타겟팅 추가 비용과 유튜브 셀렉트(Youtube Select) 상품의 가격은 기존과 동일하게 유지됩니다.광고 형식변경 전변경 후CPM MastheadCPM 2,800원CPM 3,000원CPH Masthead최저집행금액 33,350,000원 (1시..",
+      "platforms": [
+        "유튜브",
+        "카카오",
+        "메타",
+        "구글",
+        "토스",
+        "X"
+      ],
+      "category": "광고 상품 업데이트",
+      "date": "2025-12-23",
+      "is_pinned": false,
+      "is_new": false,
+      "url": "https://blog.nasmedia.co.kr/entry/2512adissue",
+      "platform": "나스미디어 광고상품업데이트"
+    },
+    {
       "id": 16756291,
       "title": "2025년에 출시된 Google Ads 관련 주요 기능",
       "excerpt": "2025년에 Google은 광고주의 마케팅 실적을 전례 없는 방식으로 향상시키도록 설계된 강력하고 혁신적인 새 AI 기능을 Google Ads에 출시하여 광고주의 빠른 성장을 도왔습니다. Meridian과 같은 최첨단 측정 솔루션, AI Max와 같은 강력한 광고 도구, 워크플로를 간소화하는 에이전트형 솔루션을 통해 Google은 광고주가 발견에서 구매 결정에 이르는 전체 여정에서 소비자에게 도달할 수 있도록 지원하는 획기적인 솔루션을 구축하고 출시했습니다. 올해 출시된 주요 기능을 자세히 살펴보고, 이러한 기능으로 고객 여정의 모",
@@ -2315,6 +3578,16 @@
       "is_new": false,
       "url": "https://support.google.com/google-ads/answer/16756291?hl=ko",
       "platform": "구글 애즈"
+    },
+    {
+      "id": 100644,
+      "title": "[공지] 카카오 Conversion API 오픈 안내",
+      "category": "공지/이벤트",
+      "date": "2025-11-20",
+      "is_pinned": true,
+      "url": "https://lounge-board.kakao.com/bulletin/100644?serviceType=KAKAOMOMENT",
+      "platform": "카카오모먼트",
+      "is_new": false
     },
     {
       "id": 16719772,
@@ -2350,6 +3623,17 @@
       "platform": "구글 애즈"
     },
     {
+      "id": "/business/ko/blog/pangle-event-2025",
+      "title": "게임 비즈니스의 해답, 인스파이어 라운지 2025에서!",
+      "excerpt": "마케팅부터 수익화까지, 게임 비즈니스의 모든 해답을 G-STAR 시즌 인스파이어 라운지 2025에서 만나보세요!",
+      "category": "공지사항",
+      "date": "2025-10-27",
+      "is_pinned": false,
+      "is_new": false,
+      "url": "https://ads.tiktok.com/business/ko/blog/pangle-event-2025",
+      "platform": "틱톡 for Business"
+    },
+    {
       "id": 16598240,
       "title": "조치 필요: 전화 유도 광고에서 전화번호 확장 소재로 전환",
       "excerpt": "전화 유도 광고(통화 전용 광고)가 지원 중단됩니다. 전화 통화를 통해 발생한 가치 있는 리드를 계속 생성하려면 반응형 검색 광고(RSA) 내에서 전화번호 확장 소재를 사용하도록 전환해야 합니다.\n전화 유도 광고가 전화번호 확장 소재를 활용하는 반응형 검색 광고로 대체됩니다. 반응형 검색 광고(RSA)는 Google AI를 사용하여 광고가 사용자의 니즈에 대응하는 동시에 브랜드의 고유한 특성을 강조합니다. RSA는 여러 광고 제목과 내용 입력란의 다양한 조합을 자동으로 테스트하여 특정 검색어와 사용자에 대해 가장 뛰어난 실적을 낼 ",
@@ -2383,6 +3667,17 @@
       "platform": "구글 애즈"
     },
     {
+      "id": "/business/ko/blog/korea-us-cross-border",
+      "title": "틱톡 '코리아-US 크로스보더' 런칭: 한국 법인만으로 미국 틱톡샵 입점 가능!",
+      "excerpt": "어렵고 멀게만 느껴졌던 미국 시장 진출, 복잡한 절차 없이 간편하게 진행할 수 있는 솔루션을 소개합니다. 글로벌 진출을 위한 핵심 팁, 지금 확인해 보세요!",
+      "category": "공지사항",
+      "date": "2025-06-19",
+      "is_pinned": false,
+      "is_new": false,
+      "url": "https://ads.tiktok.com/business/ko/blog/korea-us-cross-border",
+      "platform": "틱톡 for Business"
+    },
+    {
       "id": 16323381,
       "title": "이제 디맨드젠 캠페인에서 YouTube 후속 조회수 최적화를 사용할 수 있습니다",
       "excerpt": "YouTube 채널의 도달범위를 늘리고 싶으신가요? 디맨드젠 캠페인을 사용하면 YouTube 참여 캠페인 목표를 선택하여 신규 구독을 유도할 수 있습니다. 이제 참여 캠페인의 일환으로 후속 조회수를 늘리기 위해 최적화하는 전략이 출시됩니다. 후속 조회수는 사용자가 광고를 본 후 YouTube 채널의 동영상을 더 많이 시청할 때 발생합니다. 이 최적화는 YouTube 채널의 동영상을 자연스럽게 계속 시청할 가능성이 가장 큰 시청자에게 도달하는 것을 목표로 합니다.\n이제 디맨드젠 캠페인 내에서 YouTube 후속 조회수에 맞게 최적화하",
@@ -2392,6 +3687,28 @@
       "is_new": false,
       "url": "https://support.google.com/google-ads/answer/16323381?hl=ko",
       "platform": "구글 애즈"
+    },
+    {
+      "id": "/business/ko/blog/introducing-search-ads-campaign",
+      "title": "검색 광고 캠페인 소개",
+      "excerpt": "틱톡의 강력한 검색 기능을 활용해 가장 중요한 순간에 구매 의도가 높은 오디언스와 연결하세요.",
+      "category": "공지사항",
+      "date": "2025-06-03",
+      "is_pinned": false,
+      "is_new": false,
+      "url": "https://ads.tiktok.com/business/ko/blog/introducing-search-ads-campaign",
+      "platform": "틱톡 for Business"
+    },
+    {
+      "id": "/business/ko/blog/automotive-marketing-101",
+      "title": "틱톡 자동차 광고 소개",
+      "excerpt": "자동차 광고주를 위해 특별히 설계된 완전히 새로운 성과 솔루션을 활용하여 구매 의도가 높은 구매자에게 적합한 차량을 연결해 보세요.",
+      "category": "공지사항",
+      "date": "2025-06-03",
+      "is_pinned": false,
+      "is_new": false,
+      "url": "https://ads.tiktok.com/business/ko/blog/automotive-marketing-101",
+      "platform": "틱톡 for Business"
     },
     {
       "id": 16290177,
@@ -2447,6 +3764,17 @@
       "is_new": false,
       "url": "https://support.google.com/google-ads/answer/16127398?hl=ko",
       "platform": "구글 애즈"
+    },
+    {
+      "id": "/business/ko/blog/out-of-phone",
+      "title": "TikTok Out of Phone: 이제 틱톡 캠페인이 눈앞에 펼쳐집니다!",
+      "excerpt": "빌보드부터 영화관까지, 틱톡의 즐거움과 창의력을 오프라인에서도 만나보세요",
+      "category": "공지사항",
+      "date": "2025-03-03",
+      "is_pinned": false,
+      "is_new": false,
+      "url": "https://ads.tiktok.com/business/ko/blog/out-of-phone",
+      "platform": "틱톡 for Business"
     },
     {
       "id": 15967262,
