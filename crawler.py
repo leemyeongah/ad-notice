@@ -68,7 +68,7 @@ def _week_label(now):
 
 # Slack에는 "딱 중요한 것만" 보낸다. 제목 키워드로 중요도 점수를 매겨 높은 순으로 SLACK_MAX_ITEMS건만 보내고,
 # 나머지는 "외 N건은 대시보드에서"로 묶는다. (점수는 대략적인 기준이라 대기열을 직접 손봐도 됨)
-SLACK_MAX_ITEMS = 5
+SLACK_MAX_ITEMS = 4
 PRIORITY_RULES = [
     # (점수, 키워드들) - 캠페인 세팅을 바꿔야 하거나 집행에 바로 영향 주는 공지가 가장 높음
     (5, ["종료", "중단", "폐지", "필수", "조치", "전환 안내", "차단"]),
@@ -124,12 +124,14 @@ def select_slack_targets(pending, now=None):
     return candidates[:SLACK_MAX_ITEMS], max(0, len(candidates) - SLACK_MAX_ITEMS), later
 
 
-CLIPPING_SLACK_HEADLINES = 3
+CLIPPING_SLACK_HEADLINES = 0  # Slack에 업계 소식(뉴스클리핑) 넣지 않음 (2026-12-22 요청). 다시 켜려면 숫자만 바꾸면 됨
 
 
 def select_clipping(pending, now=None):
     """나스미디어 뉴스클리핑은 개별 소식 대신 '📰 업계 소식' 한 단락으로 헤드라인 몇 줄만 붙인다.
     발송 주차(월~일) 시작일 이후에 올라온 가장 최근 클리핑 1건 (보통 월요일에 지난주분이 올라옴)."""
+    if CLIPPING_SLACK_HEADLINES <= 0:
+        return None
     now = now or datetime.now(KST)
     week_start, _ = _week_range(now)
     sent = load_sent_urls()
@@ -257,7 +259,11 @@ SOURCES = [
 LEGACY_PLATFORM_NAMES = {"네이버 GFA": "네이버 광고"}
 
 # Slack 노이즈: 매주 반복되는 단순 키워드그룹 추가 공지 등은 대시보드에만 두고 Slack에서는 뺀다.
-SLACK_EXCLUDED_TITLE_PATTERNS = [re.compile(r"신제품검색.*키워드그룹")]
+SLACK_EXCLUDED_TITLE_PATTERNS = [
+    re.compile(r"신제품검색.*키워드그룹"),
+    # 네이버 쇼핑 계열 광고(쇼핑검색광고/ADVoost 쇼핑/쇼핑 고객 확장 캠페인)는 운영 대상이 아니라 Slack에서 제외 (2026-12-22 요청)
+    re.compile(r"쇼핑검색광고|ADVoost 쇼핑|쇼핑 고객 확장"),
+]
 
 # 새로 처음 잡힌 소식이라도 오래된 글(카테고리/매체를 새로 추가했을 때 과거 글이 한꺼번에 잡히는 경우 등)은
 # Slack 대기열에 넣지 않는다. 화요일 실행 기준 직전 주 월요일(8일 전)까지 + 여유분.
