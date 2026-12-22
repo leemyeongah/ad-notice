@@ -124,6 +124,34 @@ def select_slack_targets(pending, now=None):
     return candidates[:SLACK_MAX_ITEMS], max(0, len(candidates) - SLACK_MAX_ITEMS), later
 
 
+CLIPPING_SLACK_HEADLINES = 3
+
+
+def select_clipping(pending, now=None):
+    """나스미디어 뉴스클리핑은 개별 소식 대신 '📰 업계 소식' 한 단락으로 헤드라인 몇 줄만 붙인다.
+    발송 주차(월~일) 시작일 이후에 올라온 가장 최근 클리핑 1건 (보통 월요일에 지난주분이 올라옴)."""
+    now = now or datetime.now(KST)
+    week_start, _ = _week_range(now)
+    sent = load_sent_urls()
+    clips = [n for n in pending if n.get("platform") == CLIPPING_PLATFORM
+             and (n.get("date") or "") >= week_start and n.get("url") not in sent and n.get("highlights")]
+    return max(clips, key=lambda n: n["date"]) if clips else None
+
+
+def _clipping_section(clip):
+    lines = []
+    for h in clip.get("highlights", []):
+        headline = (h.get("headline") or "").strip()
+        if not headline or headline.startswith("…"):
+            continue
+        lines.append(f"• [{h['platform']}] {headline}")
+        if len(lines) >= CLIPPING_SLACK_HEADLINES:
+            break
+    if not lines:
+        return ""
+    return f"📰 업계 소식 (<{clip['url']}|나스미디어 뉴스클리핑>)\n" + "\n".join(lines)
+
+
 def _slack_item_line(n):
     mark = "⚠️ " if is_important_title(n["title"]) else ""
     return f"• {mark}<{n['url']}|[{n['platform']}]> {n['title']}"
@@ -149,7 +177,7 @@ def _slack_allowed(n):
     return True
 
 
-def notify_slack(newly_added, skipped_count=0):
+def notify_slack(newly_added, skipped_count=0, clipping=None):
     """고른 소식(select_slack_targets 결과)을 Slack으로 보낸다. 성공하면 True."""
     if not SLACK_WEBHOOK_URL or not newly_added:
         return False
@@ -168,6 +196,10 @@ def notify_slack(newly_added, skipped_count=0):
         sections.append("🆕 신상품\n" + "\n".join(_slack_item_line(n) for n in launch))
     if updates:
         sections.append("🚩 업데이트\n" + "\n".join(_slack_item_line(n) for n in updates))
+    if clipping:
+        clip_text = _clipping_section(clipping)
+        if clip_text:
+            sections.append(clip_text)
 
     text = (
         f"*📌 매체 신규 소식 {period} {len(targets)}건*\n\n"

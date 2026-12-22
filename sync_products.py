@@ -255,7 +255,9 @@ def run():
     carried_over = 0
     for p in products:
         prev_link = prev_by_name.get(p["platform"], {}).get("link", "")
-        if not p["link"] and prev_link:
+        # 시트에 폴더 링크만 걸려 있으면 미리보기가 안 되므로, 이전에 찾아둔 파일(PDF) 링크가 있으면 그걸 유지한다.
+        downgraded_to_folder = "/folders/" in p["link"] and "/file/d/" in prev_link
+        if prev_link and (not p["link"] or downgraded_to_folder):
             p["link"] = prev_link
             carried_over += 1
     if carried_over:
