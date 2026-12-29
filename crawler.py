@@ -113,13 +113,14 @@ def select_slack_targets(pending, now=None):
     - 발송 주차(직전 월~일)보다 뒤 날짜 글은 다음 주 발송분으로 남겨둔다
     - 중요도 높은 순으로 SLACK_MAX_ITEMS건"""
     now = now or datetime.now(KST)
-    _, week_end = _week_range(now)
+    # 발송일(보통 화요일)까지 올라온 글은 이번에 같이 보낸다. (월요일에 올라온 신상품 공지를 한 주 묵히지 않도록)
+    cutoff = now.date().isoformat()
     sent = load_sent_urls()
     candidates, later = [], []
     for n in pending:
         if not _slack_allowed(n) or n.get("url") in sent:
             continue
-        (later if (n.get("date") or "") > week_end else candidates).append(n)
+        (later if (n.get("date") or "") > cutoff else candidates).append(n)
     candidates.sort(key=lambda n: (priority_score(n), n.get("date") or ""), reverse=True)
     return candidates[:SLACK_MAX_ITEMS], max(0, len(candidates) - SLACK_MAX_ITEMS), later
 
