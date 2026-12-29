@@ -1,7 +1,17 @@
 {
-  "generated_at": "2026-12-29T11:18:34+09:00",
+  "generated_at": "2026-12-29T16:18:38+09:00",
   "new_count": 20,
   "notices": [
+    {
+      "id": 101167,
+      "title": "[Open API] 고객데이터 유형(fileType) APPSFLYER 추가 안내",
+      "category": "시스템/개선",
+      "date": "2026-12-29",
+      "is_pinned": false,
+      "is_new": true,
+      "url": "https://lounge-board.kakao.com/bulletin/101167?serviceType=KAKAOMOMENT",
+      "platform": "카카오모먼트"
+    },
     {
       "id": 36352,
       "title": "2026년 12월 세무일자의 세금계산서 발행일 안내",
@@ -14,13 +24,23 @@
       "platform": "네이버 광고"
     },
     {
-      "id": 101167,
-      "title": "[Open API] 고객데이터 유형(fileType) APPSFLYER 추가 안내",
-      "category": "시스템/개선",
-      "date": "2026-12-29",
+      "id": 101168,
+      "title": "[상품] '카카오맵 스플래시', '카카오맵 플로팅 배너' 보장형상품 출시(1/5)",
+      "category": "상품/서비스",
+      "date": "2026-12-28",
       "is_pinned": false,
       "is_new": true,
-      "url": "https://lounge-board.kakao.com/bulletin/101167?serviceType=KAKAOMOMENT",
+      "url": "https://lounge-board.kakao.com/bulletin/101168?serviceType=KAKAOMOMENT",
+      "platform": "카카오모먼트"
+    },
+    {
+      "id": 101165,
+      "title": "[시스템] 카카오모먼트 좌측 메뉴(LNB) 동선 개선 안내(1/5)",
+      "category": "시스템/개선",
+      "date": "2026-12-28",
+      "is_pinned": false,
+      "is_new": true,
+      "url": "https://lounge-board.kakao.com/bulletin/101165?serviceType=KAKAOMOMENT",
       "platform": "카카오모먼트"
     },
     {
@@ -71,26 +91,6 @@
       "platform": "나스미디어 뉴스클리핑"
     },
     {
-      "id": 101168,
-      "title": "[상품] '카카오맵 스플래시', '카카오맵 플로팅 배너' 보장형상품 출시(1/5)",
-      "category": "상품/서비스",
-      "date": "2026-12-28",
-      "is_pinned": false,
-      "is_new": true,
-      "url": "https://lounge-board.kakao.com/bulletin/101168?serviceType=KAKAOMOMENT",
-      "platform": "카카오모먼트"
-    },
-    {
-      "id": 101165,
-      "title": "[시스템] 카카오모먼트 좌측 메뉴(LNB) 동선 개선 안내(1/5)",
-      "category": "시스템/개선",
-      "date": "2026-12-28",
-      "is_pinned": false,
-      "is_new": true,
-      "url": "https://lounge-board.kakao.com/bulletin/101165?serviceType=KAKAOMOMENT",
-      "platform": "카카오모먼트"
-    },
-    {
       "id": 36188,
       "title": "[안내] 카탈로그 아이템 세트 홍보문구 저장 제한 표현 추가 안내",
       "category": "전체",
@@ -132,6 +132,16 @@
       "is_new": false,
       "url": "https://tossads.toss.im/notice/26358",
       "platform": "토스애즈"
+    },
+    {
+      "id": 101162,
+      "title": "라운지AI 실시간 자동답변 오픈 안내 (12/21)",
+      "category": "시스템/개선",
+      "date": "2026-12-21",
+      "is_pinned": false,
+      "is_new": false,
+      "url": "https://lounge-board.kakao.com/bulletin/101162?serviceType=KAKAOMOMENT",
+      "platform": "카카오모먼트"
     },
     {
       "id": 36237,
@@ -209,16 +219,6 @@
       "platform": "토스애즈"
     },
     {
-      "id": 101162,
-      "title": "라운지AI 실시간 자동답변 오픈 안내 (12/21)",
-      "category": "시스템/개선",
-      "date": "2026-12-21",
-      "is_pinned": false,
-      "is_new": false,
-      "url": "https://lounge-board.kakao.com/bulletin/101162?serviceType=KAKAOMOMENT",
-      "platform": "카카오모먼트"
-    },
-    {
       "id": 101161,
       "title": "[상품] 받은 선물 개편에 따른 디스플레이 광고 유형 확대 안내 (12/22)",
       "category": "상품/서비스",
@@ -226,6 +226,16 @@
       "is_pinned": false,
       "is_new": false,
       "url": "https://lounge-board.kakao.com/bulletin/101161?serviceType=KAKAOMOMENT",
+      "platform": "카카오모먼트"
+    },
+    {
+      "id": 101160,
+      "title": "[시스템] 카카오톡 채널 정보성 메시지 전환 데이터 활용 종료 (12/30)",
+      "category": "시스템/개선",
+      "date": "2026-12-17",
+      "is_pinned": false,
+      "is_new": false,
+      "url": "https://lounge-board.kakao.com/bulletin/101160?serviceType=KAKAOMOMENT",
       "platform": "카카오모먼트"
     },
     {
@@ -238,16 +248,6 @@
       "url": "https://ads.naver.com/notice/35978",
       "excerpt": "안녕하세요. 네이버애즈 운영자입니다. ​ 2026년 12월 16일(수) 네이버 비즈니스 아이디가 출시되었으며, 네이버애즈에서도 비즈니스 아이디를 단체 아이디와 동일하게 이용하실 수 있습니다. 기존 네이버 아이디와 단체 아이디로 이용 중이신 광고주·파트너사께서는 별도로 하실 일이 없으며, 기존 이용 방식에도 변경이 없습니다. ​ 비즈니스 아이디로 이용하시는 경우 참고하실 수 있도록 안내드립니다. 비즈니스 아이디의 상세 내용은 네이버 회원정보 고객센터 도움말에서 확인하실 수 있습니다. ​ 이용 안내 구분 내용 회원 가입 비즈니스 아이디",
       "platform": "네이버 광고"
-    },
-    {
-      "id": 101160,
-      "title": "[시스템] 카카오톡 채널 정보성 메시지 전환 데이터 활용 종료 (12/30)",
-      "category": "시스템/개선",
-      "date": "2026-12-17",
-      "is_pinned": false,
-      "is_new": false,
-      "url": "https://lounge-board.kakao.com/bulletin/101160?serviceType=KAKAOMOMENT",
-      "platform": "카카오모먼트"
     },
     {
       "id": 36144,
@@ -294,6 +294,16 @@
       "platform": "네이버 광고"
     },
     {
+      "id": 101156,
+      "title": "[시스템오류] 일부 광고 보고서 집계 누락 및 광고비 과금 재처리 안내",
+      "category": "오류/장애",
+      "date": "2026-12-15",
+      "is_pinned": false,
+      "is_new": false,
+      "url": "https://lounge-board.kakao.com/bulletin/101156?serviceType=KAKAOMOMENT",
+      "platform": "카카오모먼트"
+    },
+    {
       "id": 26332,
       "title": "집행 중 소재 수정 기능 안내",
       "excerpt": "집행 중인 소재를 끄지 않고 수정할 수 있어요심사 제출한 소재를 수정하는 방식이 바뀌어요.소재를 새로 만들지 않아도, 문구·이미지·연결 페이지를 바로 수정해 심사받을 수 있어요.수정한 내용이 승인되기 전까지는 지금 노출 중인 내용이 그대로 노출돼요.변경 일시2026년 12월 22일(화)변경 사항 요약구분현재변경 후심사 제출한 소재 수정수정 불가소재 수정 후 재심사 신청 가능심사 중 노출새 소재가 승인될 때까지 노출 없음가장 최근 승인받은 내용으로 계속 노출소재 화면소재 하나의 내용만 확인'원본 소재'와 '수정한 소재' 탭으로 나눠 ",
@@ -303,16 +313,6 @@
       "is_new": false,
       "url": "https://tossads.toss.im/notice/26332",
       "platform": "토스애즈"
-    },
-    {
-      "id": 101156,
-      "title": "[시스템오류] 일부 광고 보고서 집계 누락 및 광고비 과금 재처리 안내",
-      "category": "오류/장애",
-      "date": "2026-12-15",
-      "is_pinned": false,
-      "is_new": false,
-      "url": "https://lounge-board.kakao.com/bulletin/101156?serviceType=KAKAOMOMENT",
-      "platform": "카카오모먼트"
     },
     {
       "id": 36115,
@@ -398,6 +398,16 @@
       "platform": "카카오모먼트"
     },
     {
+      "id": 101143,
+      "title": "[공지] 카카오비즈니스 이용약관 개정 안내(12/17)",
+      "category": "공지/이벤트",
+      "date": "2026-12-10",
+      "is_pinned": false,
+      "is_new": false,
+      "url": "https://lounge-board.kakao.com/bulletin/101143?serviceType=KAKAOMOMENT",
+      "platform": "카카오모먼트"
+    },
+    {
       "id": 35996,
       "title": "파워링크 파비콘 UI 변경 테스트 안내",
       "category": "전체",
@@ -437,16 +447,6 @@
       "is_new": false,
       "url": "https://tossads.toss.im/notice/26318",
       "platform": "토스애즈"
-    },
-    {
-      "id": 101143,
-      "title": "[공지] 카카오비즈니스 이용약관 개정 안내(12/17)",
-      "category": "공지/이벤트",
-      "date": "2026-12-10",
-      "is_pinned": false,
-      "is_new": false,
-      "url": "https://lounge-board.kakao.com/bulletin/101143?serviceType=KAKAOMOMENT",
-      "platform": "카카오모먼트"
     },
     {
       "id": 35979,
@@ -497,6 +497,16 @@
       "is_pinned": false,
       "is_new": true,
       "url": "https://lounge-board.kakao.com/bulletin/101121?serviceType=KAKAOMOMENT",
+      "platform": "카카오모먼트"
+    },
+    {
+      "id": 101138,
+      "title": "[카카오모먼트] 대시보드 / 보고서 집계 기준(광고 집행일) 선택 기능 추가 안내",
+      "category": "공지/이벤트",
+      "date": "2026-12-07",
+      "is_pinned": false,
+      "is_new": true,
+      "url": "https://lounge-board.kakao.com/bulletin/101138?serviceType=KAKAOMOMENT",
       "platform": "카카오모먼트"
     },
     {
@@ -570,16 +580,6 @@
       "platform": "나스미디어 뉴스클리핑"
     },
     {
-      "id": 101138,
-      "title": "[카카오모먼트] 대시보드 / 보고서 집계 기준(광고 집행일) 선택 기능 추가 안내",
-      "category": "공지/이벤트",
-      "date": "2026-12-07",
-      "is_pinned": false,
-      "is_new": true,
-      "url": "https://lounge-board.kakao.com/bulletin/101138?serviceType=KAKAOMOMENT",
-      "platform": "카카오모먼트"
-    },
-    {
       "id": 35877,
       "title": "검색광고 '반응수' 지표 제공 종료 안내",
       "category": "전체",
@@ -588,6 +588,16 @@
       "is_new": false,
       "url": "https://ads.naver.com/notice/35877",
       "platform": "네이버 광고"
+    },
+    {
+      "id": 101134,
+      "title": "[계산서] 2026년 11월 세금계산서 발행 및 수정발행 안내",
+      "category": "회계",
+      "date": "2026-12-03",
+      "is_pinned": false,
+      "is_new": true,
+      "url": "https://lounge-board.kakao.com/bulletin/101134?serviceType=KAKAOMOMENT",
+      "platform": "카카오모먼트"
     },
     {
       "id": 35824,
@@ -638,16 +648,6 @@
       "is_new": false,
       "url": "https://ads.naver.com/notice/35882",
       "platform": "네이버 광고"
-    },
-    {
-      "id": 101134,
-      "title": "[계산서] 2026년 11월 세금계산서 발행 및 수정발행 안내",
-      "category": "회계",
-      "date": "2026-12-03",
-      "is_pinned": false,
-      "is_new": true,
-      "url": "https://lounge-board.kakao.com/bulletin/101134?serviceType=KAKAOMOMENT",
-      "platform": "카카오모먼트"
     },
     {
       "id": 35807,
@@ -710,6 +710,26 @@
       "is_new": false,
       "url": "https://tossads.toss.im/notice/26218",
       "platform": "토스애즈"
+    },
+    {
+      "id": 101131,
+      "title": "[상품] 동영상 네이티브 4:5 비율 소재 추가 지원 안내",
+      "category": "상품/서비스",
+      "date": "2026-11-30",
+      "is_pinned": false,
+      "is_new": true,
+      "url": "https://lounge-board.kakao.com/bulletin/101131?serviceType=KAKAOMOMENT",
+      "platform": "카카오모먼트"
+    },
+    {
+      "id": 101130,
+      "title": "[상품] 디스플레이 광고 > 프로필 URL 채널 연동 기능 변경 안내 (12/2)",
+      "category": "상품/서비스",
+      "date": "2026-11-30",
+      "is_pinned": false,
+      "is_new": true,
+      "url": "https://lounge-board.kakao.com/bulletin/101130?serviceType=KAKAOMOMENT",
+      "platform": "카카오모먼트"
     },
     {
       "id": 35801,
@@ -775,26 +795,6 @@
       "platform": "토스애즈"
     },
     {
-      "id": 101131,
-      "title": "[상품] 동영상 네이티브 4:5 비율 소재 추가 지원 안내",
-      "category": "상품/서비스",
-      "date": "2026-11-30",
-      "is_pinned": false,
-      "is_new": true,
-      "url": "https://lounge-board.kakao.com/bulletin/101131?serviceType=KAKAOMOMENT",
-      "platform": "카카오모먼트"
-    },
-    {
-      "id": 101130,
-      "title": "[상품] 디스플레이 광고 > 프로필 URL 채널 연동 기능 변경 안내 (12/2)",
-      "category": "상품/서비스",
-      "date": "2026-11-30",
-      "is_pinned": false,
-      "is_new": true,
-      "url": "https://lounge-board.kakao.com/bulletin/101130?serviceType=KAKAOMOMENT",
-      "platform": "카카오모먼트"
-    },
-    {
       "id": 35727,
       "title": "2026년 11월 세무일자의 세금계산서 발행일 안내",
       "category": "전체",
@@ -835,17 +835,6 @@
       "platform": "네이버 광고"
     },
     {
-      "id": 26184,
-      "title": "앱 설치 유도하기 랜딩 URL의 앱 스킴 설정 기준 변경 안내",
-      "excerpt": "안녕하세요, 토스애즈입니다.2026년 11월 26일(목) 오후 3시부터 앱 설치 유도하기 소재의 랜딩 URL에서 앱 스킴 설정이 필수에서 권장으로 바뀌었습니다.지금까지는 앱 스킴을 설정한 MMP 트래킹 링크만 등록하실 수 있었지만, 앞으로는 앱 스킴을 설정하지 않은 MMP 트래킹 링크로도 광고를 집행하실 수 있습니다.기존에 등록하신 소재는 별도 조치 없이 그대로 집행됩니다.변경 일시2026년 11월 26일(목) 오후 3시변경 사항 한눈에 보기구분기존11월 26일 이후소재에 입력하는 링크랜딩 URL 1개 (MMP 트래킹 링크)랜딩 U",
-      "category": "공지",
-      "date": "2026-11-26",
-      "is_pinned": false,
-      "is_new": false,
-      "url": "https://tossads.toss.im/notice/26184",
-      "platform": "토스애즈"
-    },
-    {
       "id": 101129,
       "title": "[상품] 상품 카탈로그>URL 설정에 따른 카카오쇼핑 지면 노출 안내 (12/2)",
       "category": "상품/서비스",
@@ -864,6 +853,17 @@
       "is_new": true,
       "url": "https://lounge-board.kakao.com/bulletin/101127?serviceType=KAKAOMOMENT",
       "platform": "카카오모먼트"
+    },
+    {
+      "id": 26184,
+      "title": "앱 설치 유도하기 랜딩 URL의 앱 스킴 설정 기준 변경 안내",
+      "excerpt": "안녕하세요, 토스애즈입니다.2026년 11월 26일(목) 오후 3시부터 앱 설치 유도하기 소재의 랜딩 URL에서 앱 스킴 설정이 필수에서 권장으로 바뀌었습니다.지금까지는 앱 스킴을 설정한 MMP 트래킹 링크만 등록하실 수 있었지만, 앞으로는 앱 스킴을 설정하지 않은 MMP 트래킹 링크로도 광고를 집행하실 수 있습니다.기존에 등록하신 소재는 별도 조치 없이 그대로 집행됩니다.변경 일시2026년 11월 26일(목) 오후 3시변경 사항 한눈에 보기구분기존11월 26일 이후소재에 입력하는 링크랜딩 URL 1개 (MMP 트래킹 링크)랜딩 U",
+      "category": "공지",
+      "date": "2026-11-26",
+      "is_pinned": false,
+      "is_new": false,
+      "url": "https://tossads.toss.im/notice/26184",
+      "platform": "토스애즈"
     },
     {
       "id": 26164,
@@ -954,6 +954,16 @@
       "platform": "카카오모먼트"
     },
     {
+      "id": 101116,
+      "title": "[상품] 카카오 비즈보드 오픈채팅 CPT 상품 정식 출시 안내",
+      "category": "상품/서비스",
+      "date": "2026-11-19",
+      "is_pinned": false,
+      "is_new": true,
+      "url": "https://lounge-board.kakao.com/bulletin/101116?serviceType=KAKAOMOMENT",
+      "platform": "카카오모먼트"
+    },
+    {
       "id": "/entry/2611adissue",
       "title": "2026년 11월 - 네이버 광고주센터 '네이버애즈(N Ads)'로 개편 외",
       "excerpt": "2026년 11월 디지털 미디어 애드 이슈 월간 디지털 미디어 상품 이슈와 주요 업데이트를 전해드립니다. 📢주요 이슈네이버 광고주센터 '네이버애즈(N Ads)'로 개편네이버가 광고주센터를 '네이버애즈(N Ads)'로 개편하고 AI 기반 광고 운영 지원 기능을 강화했습니다. 기존 광고주센터의 URL과 계정·로그인 정보, 진행 중인 광고 및 예산 설정은 그대로 유지하면서 광고 운영의 편의성을 높이는 신규 기능 3종을 도입했는데요.먼저 '맞춤 추천' 기능은 광고 운영 과정에서 발생하는 이슈를 진단하고 성과 개선 방안을 추진합니다. 광고 성과와 운영 상태를 분석해 개선이 필요한 부분을 안내하고, 추천 내용을 확인한 뒤 '실행하기' 버튼을 누르면 ..",
@@ -971,16 +981,6 @@
       "is_new": false,
       "url": "https://blog.nasmedia.co.kr/entry/2611adissue",
       "platform": "나스미디어 광고상품업데이트"
-    },
-    {
-      "id": 101116,
-      "title": "[상품] 카카오 비즈보드 오픈채팅 CPT 상품 정식 출시 안내",
-      "category": "상품/서비스",
-      "date": "2026-11-19",
-      "is_pinned": false,
-      "is_new": true,
-      "url": "https://lounge-board.kakao.com/bulletin/101116?serviceType=KAKAOMOMENT",
-      "platform": "카카오모먼트"
     },
     {
       "id": 35577,
@@ -1054,17 +1054,6 @@
       "platform": "나스미디어 뉴스클리핑"
     },
     {
-      "id": 26094,
-      "title": "잠재고객 모으기 ‘리드폼’ (구.고객 수집 양식) 관리·심사 방식 변경 안내",
-      "excerpt": "잠재고객 모으기 ‘리드폼’(구. 고객 수집 양식) 관리·심사 방식이 바뀌어요잠재고객 모으기 캠페인(토스 리드폼)에서 리드폼을 관리하고 심사하는 방식이 바뀌어요.리드폼을 소재와 따로 만들고 심사받을 수 있고, 리드폼 하나를 여러 소재에 연결해 쓸 수 있어요.지금 집행 중인 캠페인과 소재는 그대로 유지돼요. 다만 일부 임시 저장 소재는 리드폼을 다시 연결해야 하니 아래 내용을 미리 확인해주세요.※ 이번 변경과 함께 '고객 수집 양식'의 이름이 '리드폼'으로 바뀌어요.변경 일시2026년 11월 26일(목) 오후 7시변경 사항 요약구분현재",
-      "category": "공지",
-      "date": "2026-11-13",
-      "is_pinned": true,
-      "is_new": false,
-      "url": "https://tossads.toss.im/notice/26094",
-      "platform": "토스애즈"
-    },
-    {
       "id": 101110,
       "title": "[행사] 카카오 비즈니스 페어 2026 참가 신청 안내",
       "category": "공지/이벤트",
@@ -1083,6 +1072,17 @@
       "is_new": false,
       "url": "https://lounge-board.kakao.com/bulletin/101111?serviceType=KAKAOMOMENT",
       "platform": "카카오모먼트"
+    },
+    {
+      "id": 26094,
+      "title": "잠재고객 모으기 ‘리드폼’ (구.고객 수집 양식) 관리·심사 방식 변경 안내",
+      "excerpt": "잠재고객 모으기 ‘리드폼’(구. 고객 수집 양식) 관리·심사 방식이 바뀌어요잠재고객 모으기 캠페인(토스 리드폼)에서 리드폼을 관리하고 심사하는 방식이 바뀌어요.리드폼을 소재와 따로 만들고 심사받을 수 있고, 리드폼 하나를 여러 소재에 연결해 쓸 수 있어요.지금 집행 중인 캠페인과 소재는 그대로 유지돼요. 다만 일부 임시 저장 소재는 리드폼을 다시 연결해야 하니 아래 내용을 미리 확인해주세요.※ 이번 변경과 함께 '고객 수집 양식'의 이름이 '리드폼'으로 바뀌어요.변경 일시2026년 11월 26일(목) 오후 7시변경 사항 요약구분현재",
+      "category": "공지",
+      "date": "2026-11-13",
+      "is_pinned": true,
+      "is_new": false,
+      "url": "https://tossads.toss.im/notice/26094",
+      "platform": "토스애즈"
     },
     {
       "id": 26092,
@@ -1155,16 +1155,6 @@
       "platform": "틱톡 for Business"
     },
     {
-      "id": 34852,
-      "title": "[안내] 디스플레이 광고 지역 타겟팅 행정구역 변경 안내 (대구 달성군 구지읍, 경기 평택시 고덕1·2동 등)",
-      "category": "디스플레이 광고",
-      "date": "2026-11-05",
-      "is_pinned": false,
-      "is_new": false,
-      "url": "https://ads.naver.com/notice/34852",
-      "platform": "네이버 광고"
-    },
-    {
       "id": 101096,
       "title": "[공지] 픽셀,SDK 도메인 변경에 따른 업데이트 요청 안내(~12/31)",
       "category": "공지/이벤트",
@@ -1173,6 +1163,16 @@
       "is_new": false,
       "url": "https://lounge-board.kakao.com/bulletin/101096?serviceType=KAKAOMOMENT",
       "platform": "카카오모먼트"
+    },
+    {
+      "id": 34852,
+      "title": "[안내] 디스플레이 광고 지역 타겟팅 행정구역 변경 안내 (대구 달성군 구지읍, 경기 평택시 고덕1·2동 등)",
+      "category": "디스플레이 광고",
+      "date": "2026-11-05",
+      "is_pinned": false,
+      "is_new": false,
+      "url": "https://ads.naver.com/notice/34852",
+      "platform": "네이버 광고"
     },
     {
       "id": "/business/ko/blog/pangle-event-2026",
@@ -1517,6 +1517,26 @@
       "platform": "네이버 광고"
     },
     {
+      "id": 101057,
+      "title": "[상품] 카카오톡 서브 디바이스 내 광고 노출 확대 안내 (10/19)",
+      "category": "상품/서비스",
+      "date": "2026-10-12",
+      "is_pinned": false,
+      "is_new": false,
+      "url": "https://lounge-board.kakao.com/bulletin/101057?serviceType=KAKAOMOMENT",
+      "platform": "카카오모먼트"
+    },
+    {
+      "id": 101055,
+      "title": "[안내] 10월 카카오비즈니스 세미나 일정",
+      "category": "공지/이벤트",
+      "date": "2026-10-12",
+      "is_pinned": false,
+      "is_new": false,
+      "url": "https://lounge-board.kakao.com/bulletin/101055?serviceType=KAKAOMOMENT",
+      "platform": "카카오모먼트"
+    },
+    {
       "id": 34656,
       "title": "[안내] 디지털옥외광고 신규 송출 매체(IPTV) 추가 안내",
       "category": "디지털옥외광고",
@@ -1566,26 +1586,6 @@
         }
       ],
       "platform": "나스미디어 뉴스클리핑"
-    },
-    {
-      "id": 101057,
-      "title": "[상품] 카카오톡 서브 디바이스 내 광고 노출 확대 안내 (10/19)",
-      "category": "상품/서비스",
-      "date": "2026-10-12",
-      "is_pinned": false,
-      "is_new": false,
-      "url": "https://lounge-board.kakao.com/bulletin/101057?serviceType=KAKAOMOMENT",
-      "platform": "카카오모먼트"
-    },
-    {
-      "id": 101055,
-      "title": "[안내] 10월 카카오비즈니스 세미나 일정",
-      "category": "공지/이벤트",
-      "date": "2026-10-12",
-      "is_pinned": false,
-      "is_new": false,
-      "url": "https://lounge-board.kakao.com/bulletin/101055?serviceType=KAKAOMOMENT",
-      "platform": "카카오모먼트"
     },
     {
       "id": 25708,
@@ -1703,16 +1703,6 @@
       "platform": "카카오모먼트"
     },
     {
-      "id": 34573,
-      "title": "(수정5) 네이버 디지털옥외광고 10~12월 광고비 100% 환급 이벤트",
-      "category": "디지털옥외광고",
-      "date": "2026-10-02",
-      "is_pinned": true,
-      "is_new": false,
-      "url": "https://ads.naver.com/notice/34573",
-      "platform": "네이버 광고"
-    },
-    {
       "id": 101042,
       "title": "[상품] 비즈니스폼 랜딩 유형 및 비즈니스폼 연동 관리 지원 종료 안내(11/3)",
       "category": "상품/서비스",
@@ -1721,6 +1711,16 @@
       "is_new": false,
       "url": "https://lounge-board.kakao.com/bulletin/101042?serviceType=KAKAOMOMENT",
       "platform": "카카오모먼트"
+    },
+    {
+      "id": 34573,
+      "title": "(수정5) 네이버 디지털옥외광고 10~12월 광고비 100% 환급 이벤트",
+      "category": "디지털옥외광고",
+      "date": "2026-10-02",
+      "is_pinned": true,
+      "is_new": false,
+      "url": "https://ads.naver.com/notice/34573",
+      "platform": "네이버 광고"
     },
     {
       "id": 34475,
@@ -1804,17 +1804,6 @@
       "platform": "나스미디어 뉴스클리핑"
     },
     {
-      "id": "/business/ko/blog/premier-agency-partners",
-      "title": "최고의 대행사를 더욱 돋보이게 — 'Premier Agency Partner'를 소개합니다",
-      "excerpt": "TikTok 에이전시 배지 프로그램을 2단계로 개편하여, 우수한 성과와 전문성을 갖춘 대행사의 차별화된 경쟁력을 부각합니다.",
-      "category": "공지사항",
-      "date": "2026-09-28",
-      "is_pinned": false,
-      "is_new": false,
-      "url": "https://ads.tiktok.com/business/ko/blog/premier-agency-partners",
-      "platform": "틱톡 for Business"
-    },
-    {
       "id": 101035,
       "title": "카카오모먼트 Open API 변경 사항 안내 (9/28)",
       "category": "시스템/개선",
@@ -1833,6 +1822,17 @@
       "is_new": false,
       "url": "https://lounge-board.kakao.com/bulletin/101026?serviceType=KAKAOMOMENT",
       "platform": "카카오모먼트"
+    },
+    {
+      "id": "/business/ko/blog/premier-agency-partners",
+      "title": "최고의 대행사를 더욱 돋보이게 — 'Premier Agency Partner'를 소개합니다",
+      "excerpt": "TikTok 에이전시 배지 프로그램을 2단계로 개편하여, 우수한 성과와 전문성을 갖춘 대행사의 차별화된 경쟁력을 부각합니다.",
+      "category": "공지사항",
+      "date": "2026-09-28",
+      "is_pinned": false,
+      "is_new": false,
+      "url": "https://ads.tiktok.com/business/ko/blog/premier-agency-partners",
+      "platform": "틱톡 for Business"
     },
     {
       "id": 34386,
@@ -1888,25 +1888,6 @@
       "platform": "토스애즈"
     },
     {
-      "id": "/entry/2609adissue",
-      "title": "2026년 9월 - 네이버 모바일 광고주센터 리뉴얼 외",
-      "excerpt": "2026년 9월 디지털 미디어 애드 이슈 월간 디지털 미디어 상품 이슈와 주요 업데이트를 전해드립니다. 📢주요 이슈네이버, 모바일 광고주센터 리뉴얼 및 검색·디스플레이 광고 관리 지원네이버가 9월 16일 모바일 광고주센터를 리뉴얼하며 모바일 광고 관리 범위를 확대했습니다. 기존에는 모바일에서 일부 검색광고 관리가 가능했다면, 리뉴얼 이후에는 검색광고뿐 아니라 디스플레이 광고까지 모바일에서 통합 관리할 수 있습니다.새로운 모바일 통합 광고주센터에서는 광고 현황을 확인하고 캠페인 ON/OFF, 예산·입찰가 수정, 캠페인 검색 등 주요 운영 기능을 이용할 수 있습니다. 또한 대시보드에서 비즈머니 잔액과 광고비 집중 사용 캠페인, 공지사항 등을 확인할 수 ..",
-      "platforms": [
-        "네이버",
-        "카카오",
-        "당근",
-        "메타",
-        "구글",
-        "토스"
-      ],
-      "category": "광고 상품 업데이트",
-      "date": "2026-09-22",
-      "is_pinned": false,
-      "is_new": false,
-      "url": "https://blog.nasmedia.co.kr/entry/2609adissue",
-      "platform": "나스미디어 광고상품업데이트"
-    },
-    {
       "id": 101021,
       "title": "카카오비즈니스 이용약관 개정 안내 (9/29, 10/22)",
       "category": "공지/이벤트",
@@ -1925,6 +1906,25 @@
       "is_new": false,
       "url": "https://lounge-board.kakao.com/bulletin/101015?serviceType=KAKAOMOMENT",
       "platform": "카카오모먼트"
+    },
+    {
+      "id": "/entry/2609adissue",
+      "title": "2026년 9월 - 네이버 모바일 광고주센터 리뉴얼 외",
+      "excerpt": "2026년 9월 디지털 미디어 애드 이슈 월간 디지털 미디어 상품 이슈와 주요 업데이트를 전해드립니다. 📢주요 이슈네이버, 모바일 광고주센터 리뉴얼 및 검색·디스플레이 광고 관리 지원네이버가 9월 16일 모바일 광고주센터를 리뉴얼하며 모바일 광고 관리 범위를 확대했습니다. 기존에는 모바일에서 일부 검색광고 관리가 가능했다면, 리뉴얼 이후에는 검색광고뿐 아니라 디스플레이 광고까지 모바일에서 통합 관리할 수 있습니다.새로운 모바일 통합 광고주센터에서는 광고 현황을 확인하고 캠페인 ON/OFF, 예산·입찰가 수정, 캠페인 검색 등 주요 운영 기능을 이용할 수 있습니다. 또한 대시보드에서 비즈머니 잔액과 광고비 집중 사용 캠페인, 공지사항 등을 확인할 수 ..",
+      "platforms": [
+        "네이버",
+        "카카오",
+        "당근",
+        "메타",
+        "구글",
+        "토스"
+      ],
+      "category": "광고 상품 업데이트",
+      "date": "2026-09-22",
+      "is_pinned": false,
+      "is_new": false,
+      "url": "https://blog.nasmedia.co.kr/entry/2609adissue",
+      "platform": "나스미디어 광고상품업데이트"
     },
     {
       "id": "/entry/20260914-news-clipping",
@@ -2436,16 +2436,6 @@
       "platform": "토스애즈"
     },
     {
-      "id": 33851,
-      "title": "동영상 광고 전환수 집계 반영 안내",
-      "category": "디스플레이 광고",
-      "date": "2026-08-31",
-      "is_pinned": false,
-      "is_new": false,
-      "url": "https://ads.naver.com/notice/33851",
-      "platform": "네이버 광고"
-    },
-    {
       "id": 100981,
       "title": "9월 15일 모먼트 성과형 광고의 카카오톡 게재지면이 개선되어 안내드립니다.",
       "category": "공지/이벤트",
@@ -2454,6 +2444,16 @@
       "is_new": false,
       "url": "https://lounge-board.kakao.com/bulletin/100981?serviceType=KAKAOMOMENT",
       "platform": "카카오모먼트"
+    },
+    {
+      "id": 33851,
+      "title": "동영상 광고 전환수 집계 반영 안내",
+      "category": "디스플레이 광고",
+      "date": "2026-08-31",
+      "is_pinned": false,
+      "is_new": false,
+      "url": "https://ads.naver.com/notice/33851",
+      "platform": "네이버 광고"
     },
     {
       "id": 25552,
@@ -2478,6 +2478,16 @@
       "platform": "토스애즈"
     },
     {
+      "id": 100978,
+      "title": "[상품] 카카오 선물하기 홈 CPT 비즈보드 등록 소재 규격 변경 안내",
+      "category": "상품/서비스",
+      "date": "2026-08-27",
+      "is_pinned": false,
+      "is_new": false,
+      "url": "https://lounge-board.kakao.com/bulletin/100978?serviceType=KAKAOMOMENT",
+      "platform": "카카오모먼트"
+    },
+    {
       "id": "/entry/2608adissue",
       "title": "2026년 8월 - 토스 신규 네이티브 광고 상품 출시 외",
       "excerpt": "2026년 8월 디지털 미디어 애드 이슈 월간 디지털 미디어 상품 이슈와 주요 업데이트를 전해드립니다. 📢주요 이슈토스, 탐색 흐름에 맞춘 신규 네이티브 광고 출시토스가 쇼핑 앱·앱·혜택 등 이용자가 특정 목적을 가지고 탐색하는 지면에 자연스럽게 광고를 노출하는 신규 네이티브 광고 상품을 출시했습니다. 정해진 배너 영역에 광고를 보여주는 방식에서 벗어나, 사용자가 상품을 찾거나 앱을 둘러보고 혜택을 비교하는 흐름 속에서 관련 광고를 제안하는 것이 특징입니다.신규 상품은 구매 유도, 앱 설치, 잠재고객 확보 등 광고 목적에 따라 활용할 수 있습니다. '오토 타겟팅'을 통해 토스에 축적된 결제·자산·행동 데이터를 기반으로 전환 가능성이 높은 이..",
@@ -2498,16 +2508,6 @@
       "platform": "나스미디어 광고상품업데이트"
     },
     {
-      "id": 100978,
-      "title": "[상품] 카카오 선물하기 홈 CPT 비즈보드 등록 소재 규격 변경 안내",
-      "category": "상품/서비스",
-      "date": "2026-08-27",
-      "is_pinned": false,
-      "is_new": false,
-      "url": "https://lounge-board.kakao.com/bulletin/100978?serviceType=KAKAOMOMENT",
-      "platform": "카카오모먼트"
-    },
-    {
       "id": 25540,
       "title": "광고 소재 규격 통일 안내",
       "excerpt": "안녕하세요, 토스애즈입니다. 광고 상품별로 상이하게 운영되던 소재 규격을 정리하여 안내드립니다. 변경 내용상품마다 조금씩 다르게 운영되던 이미지 최소 사이즈 기준을 정리하였습니다. 대부분의 지면은 기존보다 최소 사이즈가 완화되었습니다.최소 사이즈 이상의 소재를 등록하시면 플랫폼에서 자동으로 다운사이징하여 노출합니다. 지면별로 소재를 각각 제작하지 않으셔도 됩니다.캠페인 등록 시 변경된 규격을 확인하실 수 있으며, 지면별 상세 규격은 토스 애즈 가이드 의 각 상품의 소재 가이드에서 확인하실 수 있습니다.주요 변경 사항광고 유형소재기존",
@@ -2517,6 +2517,16 @@
       "is_new": false,
       "url": "https://tossads.toss.im/notice/25540",
       "platform": "토스애즈"
+    },
+    {
+      "id": 100976,
+      "title": "[심사] 디스플레이 광고(보장형 상품 제외) 심사 운영시간 변경 안내 (9/7)",
+      "category": "정책/심사",
+      "date": "2026-08-26",
+      "is_pinned": false,
+      "is_new": false,
+      "url": "https://lounge-board.kakao.com/bulletin/100976?serviceType=KAKAOMOMENT",
+      "platform": "카카오모먼트"
     },
     {
       "id": 33666,
@@ -2541,16 +2551,6 @@
       "is_new": false,
       "url": "https://blog.nasmedia.co.kr/entry/2608adissue-naveradvoostmax",
       "platform": "나스미디어 광고상품업데이트"
-    },
-    {
-      "id": 100976,
-      "title": "[심사] 디스플레이 광고(보장형 상품 제외) 심사 운영시간 변경 안내 (9/7)",
-      "category": "정책/심사",
-      "date": "2026-08-26",
-      "is_pinned": false,
-      "is_new": false,
-      "url": "https://lounge-board.kakao.com/bulletin/100976?serviceType=KAKAOMOMENT",
-      "platform": "카카오모먼트"
     },
     {
       "id": 100974,
@@ -2734,6 +2734,16 @@
       "platform": "토스애즈"
     },
     {
+      "id": 100967,
+      "title": "[카카오비즈니스] '카카오광고' 서비스 운영정책 개정 사전공지 (9/28)",
+      "category": "공지/이벤트",
+      "date": "2026-08-18",
+      "is_pinned": false,
+      "is_new": false,
+      "url": "https://lounge-board.kakao.com/bulletin/100967?serviceType=KAKAOMOMENT",
+      "platform": "카카오모먼트"
+    },
+    {
       "id": 33601,
       "title": "‘카탈로그 판매’ 캠페인 소재 신규 UI 추가 안내",
       "category": "디스플레이 광고",
@@ -2752,16 +2762,6 @@
       "is_new": false,
       "url": "https://ads.naver.com/notice/33552",
       "platform": "네이버 광고"
-    },
-    {
-      "id": 100967,
-      "title": "[카카오비즈니스] '카카오광고' 서비스 운영정책 개정 사전공지 (9/28)",
-      "category": "공지/이벤트",
-      "date": "2026-08-18",
-      "is_pinned": false,
-      "is_new": false,
-      "url": "https://lounge-board.kakao.com/bulletin/100967?serviceType=KAKAOMOMENT",
-      "platform": "카카오모먼트"
     },
     {
       "id": 25520,
@@ -3096,6 +3096,16 @@
       "is_new": false
     },
     {
+      "id": 100926,
+      "title": "[시스템] 메시지 광고 친구 추가 지표 집계 기준 변경 안내(7/29)",
+      "category": "시스템/개선",
+      "date": "2026-07-21",
+      "is_pinned": false,
+      "url": "https://lounge-board.kakao.com/bulletin/100926?serviceType=KAKAOMOMENT",
+      "platform": "카카오모먼트",
+      "is_new": false
+    },
+    {
       "id": "/entry/2607adissue-navermapads",
       "title": "오프라인 방문을 유도하는 네이버지도 신규 광고상품 - 버블키워드패키지, 팝업스토어 솔루션",
       "excerpt": "🗺️ 지도에서 발견한 브랜드, 방문까지 이어지다지도 서비스는 이제 길 안내를 넘어 장소를 발견하고 경험하는 플랫폼으로 확장하고 있습니다. 이용자는 특정 장소를 검색할 때 외에도 지도를 둘러보는 과정에서 새로운 매장과 브랜드를 발견하고, 상세 정보를 확인한 뒤 저장·길찾기·예약·방문으로 행동을 이어가는데요.이러한 변화에 맞춰 네이버지도는 지난 4월, 이용자의 장소 탐색 여정에 맞춘 광고 상품과 솔루션 두 가지를 선보였습니다. '버블키워드 패키지'는 지도 이용 과정에서 브랜드를 발견하고 관련 장소를 탐색하도록 유도하며, '팝업스토어 솔루션'은 탐색한 장보의 정보와 경험을 구체적으로 제공해 실제 방문 행동으로 연결합니다.즉, 발견 - 탐색 - 행동으로 이어지는 단계마다 브랜드 접점을 마련한 건데요. 네이버지..",
@@ -3109,16 +3119,6 @@
       "is_new": false,
       "url": "https://blog.nasmedia.co.kr/entry/2607adissue-navermapads",
       "platform": "나스미디어 광고상품업데이트"
-    },
-    {
-      "id": 100926,
-      "title": "[시스템] 메시지 광고 친구 추가 지표 집계 기준 변경 안내(7/29)",
-      "category": "시스템/개선",
-      "date": "2026-07-21",
-      "is_pinned": false,
-      "url": "https://lounge-board.kakao.com/bulletin/100926?serviceType=KAKAOMOMENT",
-      "platform": "카카오모먼트",
-      "is_new": false
     },
     {
       "id": "/entry/20260713-news-clipping",
@@ -3181,16 +3181,6 @@
       "is_new": false
     },
     {
-      "id": 32858,
-      "title": "[복구완료] 디지털옥외광고(DOOH) 소재 생성 불가 안내",
-      "category": "디지털옥외광고",
-      "date": "2026-07-14",
-      "is_pinned": false,
-      "is_new": false,
-      "url": "https://ads.naver.com/notice/32858",
-      "platform": "네이버 광고"
-    },
-    {
       "id": 100923,
       "title": "픽셀&SDK 지표에 모델링된 전환 반영 안내(정확한 전환 측정을 위한 모델링적용)",
       "category": "공지/이벤트",
@@ -3199,6 +3189,16 @@
       "url": "https://lounge-board.kakao.com/bulletin/100923?serviceType=KAKAOMOMENT",
       "platform": "카카오모먼트",
       "is_new": false
+    },
+    {
+      "id": 32858,
+      "title": "[복구완료] 디지털옥외광고(DOOH) 소재 생성 불가 안내",
+      "category": "디지털옥외광고",
+      "date": "2026-07-14",
+      "is_pinned": false,
+      "is_new": false,
+      "url": "https://ads.naver.com/notice/32858",
+      "platform": "네이버 광고"
     },
     {
       "id": "/entry/20260706-news-clipping",
