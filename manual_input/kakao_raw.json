@@ -22,6 +22,36 @@
       "isNewBadge": false
     },
     {
+      "id": 101167,
+      "title": "[Open API] 고객데이터 유형(fileType) APPSFLYER 추가 안내",
+      "pin": false,
+      "displayStartAt": "2026-12-29T00:00:00",
+      "category": {
+        "name": "시스템/개선"
+      },
+      "isNewBadge": true
+    },
+    {
+      "id": 101168,
+      "title": "[상품] '카카오맵 스플래시', '카카오맵 플로팅 배너' 보장형상품 출시(1/5)",
+      "pin": false,
+      "displayStartAt": "2026-12-28T00:00:00",
+      "category": {
+        "name": "상품/서비스"
+      },
+      "isNewBadge": true
+    },
+    {
+      "id": 101165,
+      "title": "[시스템] 카카오모먼트 좌측 메뉴(LNB) 동선 개선 안내(1/5)",
+      "pin": false,
+      "displayStartAt": "2026-12-28T00:00:00",
+      "category": {
+        "name": "시스템/개선"
+      },
+      "isNewBadge": true
+    },
+    {
       "id": 101162,
       "title": "라운지AI 실시간 자동답변 오픈 안내 (12/21)",
       "pin": false,
@@ -29,7 +59,7 @@
       "category": {
         "name": "시스템/개선"
       },
-      "isNewBadge": true
+      "isNewBadge": false
     },
     {
       "id": 101161,
@@ -39,7 +69,7 @@
       "category": {
         "name": "상품/서비스"
       },
-      "isNewBadge": true
+      "isNewBadge": false
     },
     {
       "id": 101160,
@@ -49,7 +79,7 @@
       "category": {
         "name": "시스템/개선"
       },
-      "isNewBadge": true
+      "isNewBadge": false
     },
     {
       "id": 101156,
@@ -68,26 +98,6 @@
       "displayStartAt": "2026-12-11T00:00:00",
       "category": {
         "name": "상품/서비스"
-      },
-      "isNewBadge": false
-    },
-    {
-      "id": 101147,
-      "title": "[시스템] 행정구역 타겟팅 변동사항 안내(2027/1/12)",
-      "pin": false,
-      "displayStartAt": "2026-12-11T00:00:00",
-      "category": {
-        "name": "시스템/개선"
-      },
-      "isNewBadge": false
-    },
-    {
-      "id": 101143,
-      "title": "[공지] 카카오비즈니스 이용약관 개정 안내(12/17)",
-      "pin": false,
-      "displayStartAt": "2026-12-10T00:00:00",
-      "category": {
-        "name": "공지/이벤트"
       },
       "isNewBadge": false
     }

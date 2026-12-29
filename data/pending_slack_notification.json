@@ -122,5 +122,15 @@
     "is_new": false,
     "url": "https://tossads.toss.im/notice/26410",
     "platform": "토스애즈"
+  },
+  {
+    "id": 101168,
+    "title": "[상품] '카카오맵 스플래시', '카카오맵 플로팅 배너' 보장형상품 출시(1/5)",
+    "category": "상품/서비스",
+    "date": "2026-12-28",
+    "is_pinned": false,
+    "is_new": true,
+    "url": "https://lounge-board.kakao.com/bulletin/101168?serviceType=KAKAOMOMENT",
+    "platform": "카카오모먼트"
   }
 ]
